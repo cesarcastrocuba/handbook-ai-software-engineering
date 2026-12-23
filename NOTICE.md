@@ -1,4 +1,4 @@
-# Licensing and attribution — handbook template
+# Licensing and attribution — AI Software Engineering Handbook
 
 This template is part of HandbookForge (formerly part of the Handbook Hub) and keeps its dual-license
 split:
