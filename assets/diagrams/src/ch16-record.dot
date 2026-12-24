@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Conversation,\ntrial, numbers"]; d [label="Draft by\nthe agent"]; m [class="focal", label="Each claim:\nmeasured, source\nor assumed"]; p [label="Person decides\nand signs"]; r [label="Record in the\nrepository"]; f [label="Agents and people\nfollow it"]; c -> d -> m -> p -> r -> f;
+}

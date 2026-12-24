@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Code and\noperation"]; e [label="Extracted\nstructure"]; m [class="focal", label="Model as text:\nintended\narchitecture"]; d [label="Difference"]; v [label="Views for\ndifferent readers"]; c -> e -> d; m -> d; m -> v; d -> m [style=dashed, label="correct one\nof the two"];
+}

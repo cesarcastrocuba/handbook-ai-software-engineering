@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Problem with\nqualities and\nlimits"]; o [label="Options, also\n'do nothing'"]; e [class="focal", label="Evidence:\nmeasure, try,\nask"]; c [label="Comparison by\nscenario"]; d [label="Person decides"]; p -> o -> e -> c -> d; c -> p [style=dashed, label="wrong question"];
+}

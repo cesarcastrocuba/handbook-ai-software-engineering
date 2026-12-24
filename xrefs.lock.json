@@ -64,6 +64,21 @@
       "title": "19.7 AI Economics and Trade-offs",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_7"
     },
+    "SA:4.7": {
+      "number": "4.7",
+      "title": "4.7 Architecture Fitness Functions",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_7"
+    },
+    "SA:6": {
+      "number": "6",
+      "title": "6. Architecture Evaluation",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch06-architecture-evaluation.html#sec_ch_6"
+    },
+    "SA:6.2": {
+      "number": "6.2",
+      "title": "6.2 Scenario-Based Evaluation Methods",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch06-architecture-evaluation.html#sec_6_2"
+    },
     "SEC:17": {
       "number": "17",
       "title": "17. Application and API Security Architecture",
@@ -113,6 +128,11 @@
       "number": "7",
       "title": "7. Static and Composition Analysis",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch07-static-and-composition-analysis.html#sec-static-composition-analysis"
+    },
+    "SW:1.4": {
+      "number": "1.4",
+      "title": "1.4 Trade-off Analysis",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch01-software-architecture-foundations.html#sec-trade-off-analysis"
     },
     "SW:10.6": {
       "number": "10.6",
@@ -234,15 +254,30 @@
       "title": "22.1 Documentation Close to the Code",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-docs-close-to-code"
     },
+    "SW:22.2": {
+      "number": "22.2",
+      "title": "22.2 Diagrams as Code and the C4 Model",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-diagrams-c4"
+    },
     "SW:22.3": {
       "number": "22.3",
       "title": "22.3 Decision Records in the Repository",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-decision-records"
     },
+    "SW:22.4": {
+      "number": "22.4",
+      "title": "22.4 Generated and Tested Documentation",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-generated-docs"
+    },
     "SW:23.1": {
       "number": "23.1",
       "title": "23.1 Evolutionary Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolutionary-architecture"
+    },
+    "SW:23.2": {
+      "number": "23.2",
+      "title": "23.2 Technical Debt: Identify, Classify, Prioritize",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-technical-debt"
     },
     "SW:24.3": {
       "number": "24.3",
@@ -254,6 +289,11 @@
       "title": "24.4 Delivery Performance and Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-delivery-performance"
     },
+    "SW:24.5": {
+      "number": "24.5",
+      "title": "24.5 Facilitating Architecture Decisions in Teams",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-facilitating-decisions"
+    },
     "SW:25": {
       "number": "25",
       "title": "25. AI in Software Architecture",
@@ -263,6 +303,11 @@
       "number": "3",
       "title": "3. Quality Attribute Tactics",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch03-quality-attribute-tactics.html#sec-quality-attribute-tactics"
+    },
+    "SW:3.1": {
+      "number": "3.1",
+      "title": "3.1 From Quality Scenarios to Tactics",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch03-quality-attribute-tactics.html#sec-scenarios-to-tactics"
     },
     "SW:3.2": {
       "number": "3.2",
@@ -284,10 +329,20 @@
       "title": "5.5 Functional Core, Imperative Shell",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-functional-core-imperative-shell"
     },
+    "SW:5.6": {
+      "number": "5.6",
+      "title": "5.6 Mapping the Architecture to the Code Structure",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-architecture-code-mapping"
+    },
     "SW:6.2": {
       "number": "6.2",
       "title": "6.2 Designing Module Interfaces",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch06-modularity.html#sec-module-interfaces"
+    },
+    "SW:6.3": {
+      "number": "6.3",
+      "title": "6.3 Enforcing Boundaries",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch06-modularity.html#sec-enforcing-boundaries"
     },
     "SW:7": {
       "number": "7",

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="One short cut,\nwith a reason"]; f [label="Found as an\nexample"]; c [class="focal", label="Copied by\nagents, weekly"]; m [label="Seems to be the\nrule here"]; e [label="Intended design\nis the exception"]; g [label="Check in the\npipeline"]; s -> f -> c -> m -> e; g -> c [style=dashed, label="stops here"];
+}

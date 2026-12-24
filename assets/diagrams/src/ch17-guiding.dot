@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; g [class="focal", label="Template, example,\nport ready to use"]; r [label="Right place"]; b [label="Barrier: rule\nwith a message"]; w [label="Wrong place"]; t -> g -> r; t -> b [style=dashed]; b -> g [style=dashed, label="points back"]; b -> w [style=invis];
+}

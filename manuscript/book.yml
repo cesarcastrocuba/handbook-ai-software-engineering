@@ -16,6 +16,8 @@ chapters:
   - chapters/ch13-context-engineering-for-codebases.qmd
   - chapters/ch14-verification-first-development.qmd
   - chapters/ch15-code-review-and-ownership-of-generated-code.qmd
+  - chapters/ch16-architecture-work-with-agents.qmd
+  - chapters/ch17-guarding-the-architecture-against-generated-code.qmd
 back: []
 appendices: []
 references: []
