@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="Number\nof calls"]; i [label="Input\nper call"]; o [label="Output\nper call"]; p [label="Price of\nthe model"]; k [class="focal", label="Cost per\nsolved concern"]; v [label="Value per\nconcern"]; n -> k; i -> k; o -> k; p -> k; k -> v [dir=both, style=dashed, label="compare"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pull request:\nred, 3 critical\ncases"]; r [label="Rerun: red"]; s [label="Rerun: red"]; t [class="focal", label="Fourth run:\ngreen"]; m [label="Merged"]; c [label="Wrong deadline\nfor 1,150\ncustomers"]; n [label="All runs count,\none rerun"]; p -> r -> s -> t -> m -> c; t -> n [style=dashed, label="correction"];
+}

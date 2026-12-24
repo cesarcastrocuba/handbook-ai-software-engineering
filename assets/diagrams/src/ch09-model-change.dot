@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="New model\nannounced"]; e [label="Evaluation:\nall cases"]; a [label="Adjust prompt\nto the model"]; s [class="focal", label="Shadow and\nsmall share"]; r [label="Release per\nfunction"]; o [label="Old bundle ready\nto switch back"]; n -> e -> a -> s -> r; r -> o [style=dashed]; a -> e [style=dashed, constraint=false];
+}

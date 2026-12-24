@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ h [class="focal", label="Stored steps:\nproposal, decision,\nresult"]; w [label="Working state"]; c [label="Context for\nthe model"]; k [label="Checkpoint:\nsafe place to\ncontinue"]; n [label="New process\nafter failure"]; h -> w -> c; h -> k; k -> n; n -> w [style=dashed];
+}

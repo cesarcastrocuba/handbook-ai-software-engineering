@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Case: question,\nfacts, expected,\nforbidden"]; p [label="Port with\nthe real model"]; o [label="Outcome\nand text"]; k [label="Checks in code"]; j [class="focal", label="Judge, compared\nwith people"]; r [label="Rate per group\nwith range"]; c -> p -> o; o -> k -> r; o -> j -> r;
+}

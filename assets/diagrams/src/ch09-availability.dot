@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Component"]; g [class="focal", label="One guard:\ntimeout, one retry,\ncircuit breaker"]; a [label="Main model"]; b [label="Second model,\nown quota"]; w [label="Without model:\nfacts, form,\nperson"]; c -> g -> a; g -> b [style=dashed, label="open"]; b -> w [style=dashed]; g -> w [style=dashed];
+}

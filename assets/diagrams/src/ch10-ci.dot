@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pull request:\n120 cases,\n6 minutes"]; n [label="Night: all\n620 cases,\n3 runs"]; r [label="Before release:\nall, plus secret\ncases"]; g [class="focal", label="Gate with a\nwritten rule"]; t [label="Trend per\nbundle"]; p -> g; r -> g; n -> t; t -> g [style=dashed];
+}

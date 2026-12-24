@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="One question"]; r [label="Runtime:\n3 attempts"]; g [label="Gateway:\n3 attempts"]; l [label="Library:\n3 attempts"]; s [class="focal", label="Supplier:\n27 calls"]; f [label="Quota used up,\nfallback too"]; n [label="One place,\none retry,\n10% limit"]; q -> r -> g -> l -> s -> f; f -> n [style=dashed, label="correction"];
+}

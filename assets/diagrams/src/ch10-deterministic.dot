@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Test"]; f [label="Fixed answers\nat the port"]; c [label="Component:\nrules, state,\noutcomes"]; a [label="Adapter"]; r [class="focal", label="Recorded and\ndamaged answers\nof the supplier"]; t -> f -> c; t -> r -> a;
+}

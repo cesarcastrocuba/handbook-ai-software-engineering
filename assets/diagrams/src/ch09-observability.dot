@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Question"]; t [class="focal", label="Trace with\none identity"]; f [label="Facts loaded:\n3 spans"]; m [label="Model call:\nbundle, tokens,\nreason for end"]; c [label="Checks: which\nfailed"]; o [label="Outcome and\nreaction of\nthe user"]; q -> t; t -> f; t -> m; t -> c; t -> o;
+}

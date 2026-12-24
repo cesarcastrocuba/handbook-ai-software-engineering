@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ u [label="Unit tests:\nno model,\nmilliseconds"]; c [label="Contract and\nadapter tests:\nrecorded answers"]; e [class="focal", label="Evaluations:\nreal model,\nrates"]; s [label="Few journeys\nthrough the\nwhole system"]; o [label="Observation\nin operation"]; u -> c -> e -> s -> o; o -> e [style=dashed, label="new cases"];
+}

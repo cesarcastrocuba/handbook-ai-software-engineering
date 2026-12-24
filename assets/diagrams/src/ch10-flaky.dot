@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Red"]; w [class="focal", label="Which cases,\nhow often?"]; d [label="Real decline:\nrepair"]; v [label="Case is on the\nedge: sharpen or\nseveral runs"]; i [label="Infrastructure:\nrepeat, count"]; r -> w; w -> d; w -> v; w -> i;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ u [label="Rights of\nthe user"]; a [label="Rights of\nthe agent"]; s [label="Tools allowed in\nthis state"]; i [class="focal", label="Permitted step"]; b [label="Sandbox: files,\nnetwork, time"]; l [label="Record"]; u -> i; a -> i; s -> i; i -> b -> l;
+}
