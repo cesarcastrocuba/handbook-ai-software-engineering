@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Agents of\nall teams"]; g [class="focal", label="Tool catalogue:\nchecked, versioned,\nwith owner"]; d [label="Service\ncatalogue"]; k [label="Decisions and\nstandards"]; o [label="Logs and traces,\nmasked"]; i [label="Issues"]; a -> g; g -> d; g -> k; g -> o; g -> i;
+}

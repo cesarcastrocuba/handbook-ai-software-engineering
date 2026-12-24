@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; e [class="focal", label="Fresh environment:\ncode, tools,\ntest data"]; n [label="Network: list of\npermitted hosts"]; p [label="Pull request"]; x [label="Environment\nis deleted"]; l [label="Log is kept"]; t -> e -> p; e -> n [style=dashed]; e -> x; e -> l;
+}

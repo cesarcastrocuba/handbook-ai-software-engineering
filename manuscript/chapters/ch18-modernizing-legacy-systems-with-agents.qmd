@@ -46,8 +46,8 @@ descriptions.
 **What it includes.** From small to large: functions, files, modules, system. Each description names
 the lines it relies on. Deterministic tools supply calls and data access, and the agent supplies
 meaning. Several agents work in parallel on separate parts. The result is a map: which module does
-what, which data does it touch, what calls it? Uncertain passages are marked. {SW:24.2} describes
-the recovery of an architecture.
+what, which data does it touch, what calls it? Uncertain passages are marked. {SW:23.3} describes
+work with legacy code.
 
 **Why it is needed.** A person who reads 84,000 lines has forgotten the first by the time they reach
 the last. An agent has too, incidentally. But it writes notes and does not complain.
@@ -152,7 +152,7 @@ not.
 **What it includes.** Feathers coined the term and the attitude: first capture, then change. Give
 inputs, note outputs, accept them as expectation. Agents write such tests in large numbers and find
 inputs that reach new branches. The coverage is measured. Unusual results are marked, not corrected:
-"Is −0.01 intended?" {SW:24.3} describes the method and seams for old code.
+"Is −0.01 intended?" {SW:23.3} describes the method and seams for old code.
 
 **Why it is needed.** In an old system, today's behaviour is the specification, because everything
 else has been lost. This also holds true for the errors: somebody has built a spreadsheet that
@@ -211,7 +211,7 @@ Grouping them was once a week of dull work, and it is now an hour.
 **What it includes.** Shadow operation: the new version calculates along, and its answer is only
 compared. Then a small share of the traffic. A switch that leads back within seconds. Watching the
 figures of the business, not only errors. The old system remains able to run for as long as the
-longest cycle of the business takes, which is often a year. {SW:21.4} describes progressive
+longest cycle of the business takes, which is often a year. {SW:21.5} describes progressive
 delivery.
 
 **Why it is needed.** The old version is usually switched off when the project ends, in order to
@@ -270,7 +270,7 @@ it became an emergency. Its price has now fallen to a level at which one can sim
 **What it includes.** What can be described exactly is done by a tool for code transformation: fast,
 repeatable, the same everywhere. An agent can write this transformation. What varies in form or
 needs understanding is done by the agent itself. Often, the combination is best: 80% by the
-transformation, the remainder by agents, the last 2% by people. {SW:24.4} describes automated
+transformation, the remainder by agents, the last 2% by people. {SW:23.4} describes automated
 refactoring.
 
 **Why it is needed.** A transformation makes the same error everywhere, and one finds it. An agent
@@ -360,7 +360,7 @@ from now on.
 **What it includes.** First find all accesses, including those past the interface: direct database
 queries, exports, spreadsheets. An agent finds those in the code, the logs of the database find the
 others. Then route everything through the facade, without changing behaviour. Fowler called the
-pattern the strangler fig, after the plant that grows around its host tree. {SW:24.1} describes it.
+pattern the strangler fig, after the plant that grows around its host tree. {SW:11.5} describes it.
 
 **Why it is needed.** This step brings no new function and is hard to sell. It is the one that makes
 all others possible. Without it, the new system is a second system.
@@ -389,7 +389,7 @@ One that has delivered three slices and is cancelled leaves three slices.
 **What it includes.** At any time, one side is the authority, and it writes. The other one receives
 copies, through events or changes from the database. The direction changes for each slice at one
 point in time, with a comparison before and after. Writing in both places without an authority is
-avoided. A daily report counts differences. {SW:11} treats data distribution.
+avoided. A daily report counts differences. {SW:11.4} treats the decomposition of data.
 
 **Why it is needed.** Code can be taken back in a minute. Data that both sides have changed
 differently for a week cannot. Most of the stories that begin with "the migration at that time" are
@@ -406,7 +406,7 @@ anew.
 business has changed or the structure prevents what is needed. Drop what nobody uses. For large
 translations, rules and structure are first described and then implemented, instead of line by line.
 Solovyeva and colleagues showed for database procedures in 2025 that models profit from examples and
-structured context. {SW:24.5} treats the choice.
+structured context. {SW:23.5} treats large changes and deprecation.
 
 **Why it is needed.** Agents can translate Cobol into Java that looks like Cobol. Nobody has gained
 anything, except that now nobody from either world can read it.
@@ -480,7 +480,7 @@ entitled to club points.
 **What it includes.** Go through the list of the last five years: outdated libraries, manual
 exports, missing tests, languages without successors. Evaluate them according to risk, maintenance
 costs and brake on new features. Many small ones often beat one large one. The risk of doing nothing
-belongs in the calculation: end of support, retirement, security. {SW:24.5} describes prioritizing.
+belongs in the calculation: end of support, retirement, security. {SW:23.2} describes prioritizing.
 
 **Why it is needed.** The decisions of earlier years were right, at the prices of earlier years.
 Nobody reopens them of their own accord.
@@ -582,8 +582,8 @@ new module has 22,000 lines. The time for a new kind of price fell from seven we
 In the comparison of 14,000 cases, there were 2,900 differences with 23 causes: 14 errors in the
 new, six intended corrections and three misunderstandings among the experts themselves.
 
-**Failure scenario.** The recording had not reached 412 branches of the old code. Agents examined
-them. For 393, they found an explanation: old countries, closed stores, former partners. For 19, no
+**Failure scenario.** The recording had not reached 436 branches of the old code. Agents examined
+them. For 417, they found an explanation: old countries, closed stores, former partners. For 19, no
 use could be found, neither in the recording nor in the logs of the last six months. The report
 classified them as "very likely dead". The list was in the appendix of a document of 60 pages. The
 department had been sent it for approval, in the week before the holidays. Nobody asked about it,

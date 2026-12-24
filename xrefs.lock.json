@@ -109,15 +109,65 @@
       "title": "10. Securing AI-Assisted Development",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-securing-ai-assisted-development"
     },
+    "SSD:10.1": {
+      "number": "10.1",
+      "title": "10.1 Risks of Code Assistants and Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-ai-assistant-risks"
+    },
+    "SSD:10.3": {
+      "number": "10.3",
+      "title": "10.3 Context, Prompt and Credential Hygiene",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-ai-context-hygiene"
+    },
+    "SSD:10.4": {
+      "number": "10.4",
+      "title": "10.4 Provenance of Generated Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-ai-provenance"
+    },
+    "SSD:11.1": {
+      "number": "11.1",
+      "title": "11.1 A Taxonomy of Supply Chain Attacks",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch11-software-supply-chain-threats.html#sec-supply-chain-taxonomy"
+    },
     "SSD:12": {
       "number": "12",
       "title": "12. Dependency Management",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch12-dependency-management.html#sec-dependency-management"
     },
+    "SSD:12.2": {
+      "number": "12.2",
+      "title": "12.2 Pinning, Lock Files and Private Registries",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch12-dependency-management.html#sec-pinning-registries"
+    },
+    "SSD:12.3": {
+      "number": "12.3",
+      "title": "12.3 Updating at Speed",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch12-dependency-management.html#sec-updating-at-speed"
+    },
+    "SSD:12.4": {
+      "number": "12.4",
+      "title": "12.4 Dependency Confusion and Typosquatting",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch12-dependency-management.html#sec-dependency-confusion"
+    },
+    "SSD:12.5": {
+      "number": "12.5",
+      "title": "12.5 Open Source Policy",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch12-dependency-management.html#sec-open-source-policy"
+    },
     "SSD:15": {
       "number": "15",
       "title": "15. Securing the CI/CD System",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-securing-cicd"
+    },
+    "SSD:15.2": {
+      "number": "15.2",
+      "title": "15.2 Runner Isolation and Ephemeral Builders",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-runner-isolation"
+    },
+    "SSD:15.4": {
+      "number": "15.4",
+      "title": "15.4 Protecting Source Control",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-protecting-source-control"
     },
     "SSD:5": {
       "number": "5",
@@ -144,10 +194,15 @@
       "title": "10.7 Schema Evolution and Data Migration",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html#sec-schema-evolution"
     },
-    "SW:11": {
-      "number": "11",
-      "title": "11. Decomposition and Service Granularity",
-      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch11-decomposition.html#sec-decomposition"
+    "SW:11.4": {
+      "number": "11.4",
+      "title": "11.4 Decomposing Data",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch11-decomposition.html#sec-decomposing-data"
+    },
+    "SW:11.5": {
+      "number": "11.5",
+      "title": "11.5 Incremental Migration Patterns",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch11-decomposition.html#sec-migration-patterns"
     },
     "SW:12": {
       "number": "12",
@@ -249,11 +304,6 @@
       "title": "21.2 Configuration and Environment Parity",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-configuration"
     },
-    "SW:21.4": {
-      "number": "21.4",
-      "title": "21.4 Trunk-Based Development and Continuous Delivery",
-      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
-    },
     "SW:21.5": {
       "number": "21.5",
       "title": "21.5 Feature Flags and Progressive Delivery",
@@ -289,15 +339,20 @@
       "title": "23.2 Technical Debt: Identify, Classify, Prioritize",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-technical-debt"
     },
-    "SW:24.1": {
-      "number": "24.1",
-      "title": "24.1 Conway's Law and the Inverse Conway Maneuver",
-      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-conways-law"
+    "SW:23.3": {
+      "number": "23.3",
+      "title": "23.3 Working with Legacy Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-legacy-code"
     },
-    "SW:24.2": {
-      "number": "24.2",
-      "title": "24.2 Team Topologies and Cognitive Load",
-      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-team-topologies"
+    "SW:23.4": {
+      "number": "23.4",
+      "title": "23.4 Refactoring at Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-refactoring-at-scale"
+    },
+    "SW:23.5": {
+      "number": "23.5",
+      "title": "23.5 Large-Scale Change and Deprecation",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-large-scale-change"
     },
     "SW:24.3": {
       "number": "24.3",

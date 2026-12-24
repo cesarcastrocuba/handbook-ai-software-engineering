@@ -457,8 +457,8 @@ architecture.
 
 **What it includes.** A template for a new endpoint with test, rights and telemetry. A command that
 creates a module. Ports and building blocks that are easy to use. Whoever takes this path has 80%
-done and does not violate anything. {SW:21} and platform teams speak of paved roads. The effort for
-the correct way is measured now and then: if it takes longer than the wrong one, it loses.
+done and does not violate anything. Platform teams speak of paved roads. The effort for the correct
+way is measured now and then: if it takes longer than the wrong one, it loses.
 
 **Why it is needed.** If the correct solution needs five files and the wrong one a line, then in the
 long run, there will be many lines. This is not a question of discipline.

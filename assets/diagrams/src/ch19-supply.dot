@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Agent wants\na package"]; r [class="focal", label="Internal register:\nknown, old enough,\npermitted licence"]; b [label="In the build"]; n [label="Refused, with\nan alternative"]; h [label="Person checks\nnew packages"]; a -> r -> b; r -> n; n -> h [style=dashed]; h -> r [style=dashed];
+}

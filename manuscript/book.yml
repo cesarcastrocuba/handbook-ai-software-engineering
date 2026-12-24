@@ -19,6 +19,7 @@ chapters:
   - chapters/ch16-architecture-work-with-agents.qmd
   - chapters/ch17-guarding-the-architecture-against-generated-code.qmd
   - chapters/ch18-modernizing-legacy-systems-with-agents.qmd
+  - chapters/ch19-the-developer-platform-for-agents.qmd
 back: []
 appendices: []
 references: []
