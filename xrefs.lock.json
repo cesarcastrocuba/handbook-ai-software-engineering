@@ -51,15 +51,60 @@
       "title": "20. Security Architecture for AI Systems",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-systems-security"
     },
+    "SEC:20.2": {
+      "number": "20.2",
+      "title": "20.2 Securing Models, Data and Retrieval",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-securing-models-retrieval"
+    },
+    "SEC:20.3": {
+      "number": "20.3",
+      "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:9.5": {
+      "number": "9.5",
+      "title": "9.5 Identity for AI Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-ai-agent-identity"
+    },
     "SSD:10": {
       "number": "10",
       "title": "10. Securing AI-Assisted Development",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-securing-ai-assisted-development"
     },
+    "SW:12": {
+      "number": "12",
+      "title": "12. API and Interface Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-design"
+    },
+    "SW:12.4": {
+      "number": "12.4",
+      "title": "12.4 Evolution and Versioning",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-evolution"
+    },
+    "SW:14.5": {
+      "number": "14.5",
+      "title": "14.5 Event Schemas and Evolution",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch14-messaging-events.html#sec-event-schemas"
+    },
+    "SW:16.5": {
+      "number": "16.5",
+      "title": "16.5 Consumer-Driven Contract Testing",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-contract-testing"
+    },
+    "SW:2.2": {
+      "number": "2.2",
+      "title": "2.2 Cohesion, Coupling and Connascence",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch02-design-principles.html#sec-cohesion-coupling"
+    },
     "SW:21": {
       "number": "21",
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
+    },
+    "SW:21.5": {
+      "number": "21.5",
+      "title": "21.5 Feature Flags and Progressive Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-feature-flags"
     },
     "SW:25": {
       "number": "25",
@@ -70,6 +115,11 @@
       "number": "5.2",
       "title": "5.2 Hexagonal Architecture (Ports and Adapters)",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-hexagonal-architecture"
+    },
+    "SW:5.5": {
+      "number": "5.5",
+      "title": "5.5 Functional Core, Imperative Shell",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-functional-core-imperative-shell"
     },
     "SW:7": {
       "number": "7",

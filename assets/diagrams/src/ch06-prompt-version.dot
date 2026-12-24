@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ e [label="Edit in the\nrepository"]; r [label="Review and\nevaluation"]; b [class="focal", label="Bundle: prompt,\nmodel, parameters,\nschema"]; p [label="Release and\nswitch back"]; a [label="Every answer\nrecords the\nversion"]; e -> r -> b -> p -> a; a -> e [style=dashed, label="cases"];
+}

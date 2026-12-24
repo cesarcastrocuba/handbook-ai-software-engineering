@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Sources: order,\nhistory, passages,\nprofile"]; f [label="Select and\nfilter by rights"]; b [class="focal", label="Builder with\na budget"]; r [label="Rendered\ncontext"]; m [label="Model"]; l [label="Record: what was\nincluded, what\nwas left out"]; s -> f -> b -> r -> m; b -> l;
+}

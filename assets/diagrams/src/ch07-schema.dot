@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Text or image"]; m [class="focal", label="Model with\nschema"]; f [label="Form guaranteed:\nfields, types,\npermitted values"]; c [label="Content open:\nis the value true?"]; k [label="Checks in code"]; o [label="Typed object"]; t -> m; m -> f -> o; m -> c -> k -> o;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Cases with\nexpected results"]; m [label="Measure"]; o [class="focal", label="Optimizer varies\nprompt and examples"]; h [label="Held-back cases:\nstill better?"]; p [label="Person reads\nthe result"]; b [label="New bundle"]; c -> m -> o; o -> m [style=dashed, constraint=false, label="hundreds of runs"]; o -> h -> p -> b;
+}

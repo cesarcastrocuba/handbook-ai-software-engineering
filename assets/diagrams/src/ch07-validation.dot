@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="Output"]; c [label="Complete?"]; s [label="Structure\nvalid?"]; e [label="Values exist\nand belong\ntogether?"]; b [label="Business\nrules?"]; u [class="focal", label="Used"]; r [label="Ask again once,\nwith the error"]; p [label="Reject, count,\nperson"]; o -> c -> s -> e -> b -> u; s -> r [style=dashed]; r -> p [style=dashed]; e -> p [style=dashed]; b -> p [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pull request:\none sentence"]; t [label="Rendered\ntext"]; e [label="Evaluation:\nbefore and after"]; d [class="focal", label="Changed answers,\nside by side"]; r [label="Reviewer from\nthe domain\nand engineer"]; g [label="Gradual\nrelease"]; p -> t -> r; p -> e -> d -> r; r -> g;
+}

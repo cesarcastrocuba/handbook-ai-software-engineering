@@ -6,6 +6,8 @@ chapters:
   - chapters/ch03-what-the-evidence-says.qmd
   - chapters/ch04-principles-and-an-engineering-ai-stance.qmd
   - chapters/ch05-model-backed-components-and-boundaries.qmd
+  - chapters/ch06-prompts-and-context-as-software-artifacts.qmd
+  - chapters/ch07-structured-output-tools-and-contracts.qmd
 back: []
 appendices: []
 references: []

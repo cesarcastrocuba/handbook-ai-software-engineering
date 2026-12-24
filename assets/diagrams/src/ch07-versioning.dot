@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Change"]; d [label="Description or\nname of a field"]; v [label="New value or\nnew field"]; r [label="Removed or\nchanged meaning"]; e [label="Evaluation\nof the callers"]; n [class="focal", label="New value: every\nreader decides"]; m [label="New version,\nold one remains\nfor a time"]; c -> d -> e; c -> v -> n; c -> r -> m;
+}
