@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Always loaded:\nname and one\nsentence"]; m [class="focal", label="Matches the task:\nfull instructions"]; s [label="Scripts and\ntemplates used"]; c [label="Shared catalogue\nwith owners"]; d -> m -> s; c -> d [style=dashed];
+}

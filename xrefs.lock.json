@@ -184,6 +184,21 @@
       "title": "21.5 Feature Flags and Progressive Delivery",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-feature-flags"
     },
+    "SW:22.1": {
+      "number": "22.1",
+      "title": "22.1 Documentation Close to the Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-docs-close-to-code"
+    },
+    "SW:22.3": {
+      "number": "22.3",
+      "title": "22.3 Decision Records in the Repository",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-decision-records"
+    },
+    "SW:24.3": {
+      "number": "24.3",
+      "title": "24.3 Code Ownership and Repository Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-code-ownership"
+    },
     "SW:25": {
       "number": "25",
       "title": "25. AI in Software Architecture",
@@ -209,6 +224,11 @@
       "title": "5.5 Functional Core, Imperative Shell",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-functional-core-imperative-shell"
     },
+    "SW:6.2": {
+      "number": "6.2",
+      "title": "6.2 Designing Module Interfaces",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch06-modularity.html#sec-module-interfaces"
+    },
     "SW:7": {
       "number": "7",
       "title": "7. Design Patterns in Architectural Context",
@@ -218,6 +238,11 @@
       "number": "8",
       "title": "8. Strategic Domain-Driven Design",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-strategic-ddd"
+    },
+    "SW:8.2": {
+      "number": "8.2",
+      "title": "8.2 Ubiquitous Language",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-ubiquitous-language"
     },
     "SW:9.6": {
       "number": "9.6",

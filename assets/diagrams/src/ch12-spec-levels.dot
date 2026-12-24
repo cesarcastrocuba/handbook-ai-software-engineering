@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ f [label="Spec-first:\nwritten for\nthe task"]; a [class="focal", label="Spec-anchored:\nkept and changed\nwith the code"]; s [label="Spec-as-source:\ncode is generated,\nonly text is edited"]; f -> a -> s;
+}

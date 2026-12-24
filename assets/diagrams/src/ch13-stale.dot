@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Line: 'refunds still\nuse client v1'"]; r [label="v1 replaced for\nrefunds in March"]; a [class="focal", label="Agents follow\nthe line for\n5 weeks"]; b [label="14 places back\non v1"]; f [label="Refunds fail when\nv1 is switched off"]; c [label="Check: no reference\nto removed things"]; w -> r -> a -> b -> f -> c;
+}

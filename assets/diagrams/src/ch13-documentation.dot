@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="AGENTS.md:\nshort map"]; r [class="focal", label="docs/ in the\nrepository"]; d [label="Decisions:\nwhy it is so"]; h [label="How-to: add a\npayment method"]; g [label="Glossary:\nwords of the\ndomain"]; w [label="Outside: wiki,\nchat, heads"]; a -> r; r -> d; r -> h; r -> g; w -> r [style=dashed, label="bring in"];
+}

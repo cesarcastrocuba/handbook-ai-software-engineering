@@ -12,6 +12,8 @@ chapters:
   - chapters/ch09-quality-attributes-of-model-backed-components.qmd
   - chapters/ch10-testing-and-evaluation-in-code.qmd
   - chapters/ch11-from-assistance-to-delegation.qmd
+  - chapters/ch12-specification-driven-development.qmd
+  - chapters/ch13-context-engineering-for-codebases.qmd
 back: []
 appendices: []
 references: []

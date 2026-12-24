@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Specification:\nwhat and why?"]; p [class="focal", label="Plan: how, within\nthis architecture?"]; t [label="Tasks: in which\nsteps?"]; i [label="Implementation\nwith tests"]; r [label="Learned:\ntext is wrong"]; s -> p -> t -> i; i -> r [style=dashed]; r -> s [style=dashed];
+}
