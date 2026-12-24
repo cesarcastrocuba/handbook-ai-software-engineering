@@ -282,8 +282,8 @@ or loaded when required.
 
 **Why it is needed.** It is tempting to generate a tool for every endpoint. In an hour, there are
 90. The model must now know the internal architecture, including the endpoint that is called
-`v2_final` and does something different. {SW:12} describes interfaces for developers. A model is a
-caller of a different kind: it reads everything anew each time and has no colleague to ask.
+    `v2_final` and does something different. {SW:12} describes interfaces for developers. A model is
+    a caller of a different kind: it reads everything anew each time and has no colleague to ask.
 
 ### 7.3.2 Names, Descriptions and Parameters
 

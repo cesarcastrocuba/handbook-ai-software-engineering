@@ -156,8 +156,8 @@ Kiro, as labelled examples, follow this sequence and create a file for each stag
 more important than the tool. For small features, plan and tasks fit on half a page in the same
 file.
 
-**Why it is needed.** If the three are mixed, the business approves the use of a queue, and the
-engineers discover during implementation that gift cards were forgotten. Everybody has read the
+**Why it is needed.** If the three are mixed, the business approves the use of a queue. The
+engineers then discover during implementation that gift cards were forgotten. Everybody has read the
 text, and everybody has read the wrong part.
 
 ### 12.2.2 The Plan Within the Architecture
@@ -288,7 +288,7 @@ mentioned. Agents follow examples more strictly than text, therefore they must b
 
 **Why it is needed.** The third line cost the retailer's team a quarter of an hour. The rule said
 "two hours". The store said, "Nobody will open the door at eight." A rule without an example would
-have been approved and implemented, and it would have produced customers in front of a locked door.
+have been approved and implemented. It would have produced customers in front of a locked door.
 
 ### 12.3.3 Limits and What Is Not Included
 
@@ -420,11 +420,11 @@ business, and there, people have changed.
 
 **Purpose.** It prevents contradictions between texts.
 
-**What it includes.** Rules of the business stand in the specification, architectural decisions in
-their records, ways of working in the instructions of the repository, contracts in their schema.
-Overlaps are replaced by references. Agents receive the relevant excerpt. Old specifications of
-tasks that were not kept are removed from the folder that agents read, because they do not know
-which text is valid.
+**What it includes.** Rules of the business stand in the specification, and architectural decisions
+in their records. Ways of working stand in the instructions of the repository, and contracts in
+their schema. Overlaps are replaced by references. Agents receive the relevant excerpt. Old
+specifications of tasks that were not kept are removed from the folder that agents read, because
+they do not know which text is valid.
 
 **Why it is needed.** In the folder `specs` there are 60 files from two years. Each describes a
 state that was once planned. An agent finds the best match for "collection" and follows it. It is
@@ -517,9 +517,9 @@ is written.
 
 **What it includes.** Each addition brings new words with new ambiguities. At some point, a text
 that is precise enough is as long as the program and harder to check. Before this, one changes to
-the more precise form: examples, tables, schemas, tests. Brooks wrote in 1986 that the hard part of
-building software is the specification, design and testing of the conceptual construct and not the
-labour of representing it. Agents take over the labour. The hard part has remained where it was.
+the more precise form: examples, tables, schemas, tests. Brooks wrote in 1986 about the hard part of
+building software. It is the specification, design and testing of the conceptual construct and not
+the labour of representing it. Agents take over the labour. The hard part has remained where it was.
 
 **Why it is needed.** "If only the specification were complete enough, the rest would happen by
 itself." The complete specification exists. It is called source code.
@@ -615,7 +615,7 @@ year before. In the first three months, 118,000 orders were collected on the sam
 within the promised time. The specification had cost about nine days of work.
 
 **Failure scenario.** In the seventh week of operation, a customer in the north-east was standing in
-front of a closed store, with a message on her phone: "Your order is ready for collection today from
+front of a closed store. On her phone was a message: "Your order is ready for collection today from
 14:00." It was a local holiday, which applied in one region and not in the others. She was not
 alone. In 23 stores, 1,240 orders had been accepted for this day.
 

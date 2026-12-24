@@ -6,7 +6,7 @@ profile: standard
 # 3. What the Evidence Says {#sec-what-the-evidence-says}
 
 "Developers are 55% faster with AI." "Developers are 19% slower with AI." Both sentences come from
-careful experiments, both are quoted in presentations, and both are useless without the rest of the
+careful experiments, and both are quoted in presentations. Both are useless without the rest of the
 story. An engineering leader who wants to decide on tools, training or staff finds plenty of numbers
 and little orientation. The studies differ in people, tasks, tools and year. Many measure what is
 easy to count. This chapter reads the evidence as an engineer reads a measurement: what was
@@ -292,10 +292,10 @@ already been invested in it.
 
 **What it includes.** A study from 2026 compared 401 open-source repositories that had introduced
 agents with 606 similar ones. Commits rose by 36% and added lines by 77%. In this group and in a
-second one with assistants in the editor, warnings from static analysis rose by about 18%, and the
-complexity of the code by about 39%. The gain in speed appeared mainly where agents were the first
-AI tool. Another study observed about 112,000 pull requests over three months. Changes by agents
-survived slightly less long than those by people.
+second one with assistants in the editor, warnings from static analysis rose by about 18%. The
+complexity of the code rose by about 39%. The gain in speed appeared mainly where agents were the
+first AI tool. Another study observed about 112,000 pull requests over three months. Changes by
+agents survived slightly less long than those by people.
 
 **Why it is needed.** Complexity is a loan. It is not repaid by the person who took it out, and it
 does not appear in any sprint report. When the next change takes longer, everybody blames the age of
@@ -413,10 +413,10 @@ an organization.
 **Purpose.** It directs attention from the tool to the conditions.
 
 **What it includes.** DORA describes seven capabilities that go together with greater benefit. Among
-them are a clear policy on AI, healthy internal data that AI can reach, strong version control,
-small batches, a focus on users and a good internal platform. None of them is new. About 90% of the
-respondents used AI at work, so having the tool no longer distinguishes anybody. The difference lies
-in what surrounds it.
+them are a clear policy on AI, healthy internal data that AI can reach and strong version control.
+Small batches, a focus on users and a good internal platform complete the list. None of them is new.
+About 90% of the respondents used AI at work, so having the tool no longer distinguishes anybody.
+The difference lies in what surrounds it.
 
 **Why it is needed.** Two competitors buy the same licence on the same day. One year later, one
 delivers better, and the other has the same problems at higher speed. The licence was never the
@@ -647,8 +647,8 @@ investment in smaller changes and automatic checks.
 
 **Costs and measures.** The experiment cost 31 working days, most of them for the ticket system and
 the evaluation. In 19 cases, people asked to be allowed to use the agent although the coin said no.
-These cases were reported. After the teams had reduced the size of changes, a smaller repetition
-five months later showed a gain of 22%, with a range from 11% to 32%.
+These cases were reported. The teams then reduced the size of changes. A smaller repetition five
+months later showed a gain of 22%, with a range from 11% to 32%.
 
 **Failure scenario.** The appendix of the report contained all collected values. On line 14 stood:
 "Merged pull requests per person and week: +40%." The explanation stood on the following page.

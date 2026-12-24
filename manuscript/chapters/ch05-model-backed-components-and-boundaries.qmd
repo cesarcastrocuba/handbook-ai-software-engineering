@@ -241,9 +241,9 @@ little can be used by everybody.
 
 **Example.** The address check had begun with a direct call. When the platform team introduced the
 gateway, the change took ten minutes. The adapter had one address and one key. The order assistant
-needed nine days for the same step, because the library was used in 14 files, and three of them had
-their own error handling. The two components had been written in the same month by two people of the
-same team.
+needed nine days for the same step. The library was used in 14 files, and three of them had their
+own error handling. The two components had been written in the same month by two people of the same
+team.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The port with holes. The interface is clean, and it has an optional parameter `options: dict` "for
@@ -459,8 +459,8 @@ in prose that nobody can test.
 
 **Example.** The team drew the order assistant with the shell on one sheet. Of 1,900 lines of code,
 1,740 were shell. A visitor from another department was disappointed: "So the AI is only this small
-box in the middle?" The lead engineer kept the sentence. When somebody later proposed that the model
-should decide on goodwill directly, she put the sheet on the table and asked where the box should
+box in the middle?" The lead engineer kept the sentence. Somebody later proposed that the model
+should decide on goodwill directly. She put the sheet on the table and asked where the box should
 go.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

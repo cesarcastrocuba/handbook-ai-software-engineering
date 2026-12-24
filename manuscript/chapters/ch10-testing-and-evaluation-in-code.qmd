@@ -73,11 +73,11 @@ apply this to the next one, which was real.
 
 **Purpose.** It avoids both a pipeline that costs a fortune and one that checks only trivial things.
 
-**What it includes.** In a typical component, there are several hundred unit tests, some dozens of
-adapter tests, a few hundred cases for evaluation and fewer than ten journeys. The distribution
-follows the risk: where a wrong answer is dangerous, there are more cases. Tests that have never
-found anything and secure nothing important are removed. The time for the first feedback stays below
-ten minutes.
+**What it includes.** A typical component has several hundred unit tests and some dozens of adapter
+tests. In addition, there are a few hundred cases for evaluation and fewer than ten journeys. The
+distribution follows the risk: where a wrong answer is dangerous, there are more cases. Tests that
+have never found anything and secure nothing important are removed. The time for the first feedback
+stays below ten minutes.
 
 **Why it is needed.** A team had 900 cases for evaluation and eleven unit tests. Each error in the
 assembly of the context appeared as a small fall in a rate and was sought in the prompt. The

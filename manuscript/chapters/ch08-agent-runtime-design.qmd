@@ -24,7 +24,7 @@ runtime. In the closing case, it remembers everything, and that is exactly the p
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 The model proposes and the runtime disposes. Store each step before and after its execution, give
-each effect a key, limit every loop by code, and treat stored state as data that must survive the
+each effect a key, and limit every loop by code. Treat stored state as data that must survive the
 next release.
 :::
 
@@ -528,7 +528,7 @@ model's opinion.
 **What it includes.** Conditions on the state: return registered, label sent, customer informed. The
 model may propose the end, and the code checks the conditions. If one is missing, the process
 continues with a hint. For open tasks, such as advice, the user confirms. Anthropic describes for
-long-running coding agents that later sessions tend to declare the whole project done too early, and
+long-running coding agents that later sessions tend to declare the whole project done too early. It
 recommends a list of features that starts out as failing. The same helps here.
 
 **Why it is needed.** "I hope I was able to help" is the end of a conversation and says nothing

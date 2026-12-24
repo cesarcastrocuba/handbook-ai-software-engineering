@@ -513,9 +513,9 @@ that cannot be run outside production. Very long procedures with shared state. I
 from agents consists of reading and asking. The first step is then to create an environment in which
 something can be tried.
 
-**Why it is needed.** The older and stranger a system is, the more help one would like, and the less
-it is found in the training data. The model does not say this. It translates the unknown command
-into the most similar one it knows.
+**Why it is needed.** The older and stranger a system is, the more help one would like. It is also
+found less in the training data. The model does not say this. It translates the unknown command into
+the most similar one it knows.
 
 ### 18.5.5 Learning for the Next Time
 

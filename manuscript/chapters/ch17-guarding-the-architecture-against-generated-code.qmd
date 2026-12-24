@@ -355,8 +355,8 @@ In the pull request: rules, new duplicates, change in size, changed contracts. W
 no single change is responsible for. Quarterly: people look at the picture. A check that comes too
 late is only a report. One that comes too early for its duration is circumvented.
 
-**Why it is needed.** If a violation is reported in the weekly report, the code has long been in
-operation and somebody has built on it. The correction costs ten times as much, and so an exception
+**Why it is needed.** A violation in the weekly report comes too late. The code has long been in
+operation, and somebody has built on it. The correction costs ten times as much, and so an exception
 is requested.
 
 ### 17.4.2 Comparing with the State Before
@@ -460,8 +460,8 @@ creates a module. Ports and building blocks that are easy to use. Whoever takes 
 done and does not violate anything. Platform teams speak of paved roads. The effort for the correct
 way is measured now and then: if it takes longer than the wrong one, it loses.
 
-**Why it is needed.** If the correct solution needs five files and the wrong one a line, then in the
-long run, there will be many lines. This is not a question of discipline.
+**Why it is needed.** The correct solution may need five files and the wrong one a line. In the long
+run, there will then be many lines. This is not a question of discipline.
 
 ### 17.5.2 A Structure That Speaks
 
