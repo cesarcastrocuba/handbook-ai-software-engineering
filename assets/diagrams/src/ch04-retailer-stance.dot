@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Rule: payment code\nis written by people"]; c [label="Check: no agent\ncommits in payment/"]; m [label="Refund calculation\nmoves to shared/"]; a [class="focal", label="Agent changes\nshared/money"]; e [label="Partial refunds\nwrong, 11 days"]; n [label="New check: by\neffect, not by folder"]; s -> c -> m -> a -> e -> n; s -> n [style=dashed];
+}

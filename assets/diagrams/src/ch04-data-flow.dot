@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Code, logs,\ntickets, data"]; f [class="focal", label="Classes and\nfilter"]; t [label="Approved tool:\ncontract, region,\nno training"]; o [label="Output: similar to\nforeign code?"]; c [label="Check: licences,\npackages, origin"]; r [label="Repository"]; w -> f -> t -> o -> c -> r;
+}

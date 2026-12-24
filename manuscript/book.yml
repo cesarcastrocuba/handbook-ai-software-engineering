@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-ai-software-engineering-foundations.qmd
   - chapters/ch02-how-models-and-coding-agents-behave.qmd
   - chapters/ch03-what-the-evidence-says.qmd
+  - chapters/ch04-principles-and-an-engineering-ai-stance.qmd
 back: []
 appendices: []
 references: []

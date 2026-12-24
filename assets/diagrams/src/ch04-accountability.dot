@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Change from\nperson or agent"]; q1 [label="What does it do,\nand why is\nit right?"]; q2 [label="What breaks if\nit is wrong?"]; q3 [label="Who is called\nat night?"]; m [class="focal", label="Merged by a\nperson who\nanswers"]; z [label="Back: smaller\nor explained"]; a -> q1 -> q2 -> q3 -> m; q1 -> z [style=dashed, label="no answer"];
+}

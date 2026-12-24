@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="A case nobody\nhas foreseen"]; p [class="focal", label="Five principles"]; d [label="Decision by\nthe engineer"]; r [label="Repeated case:\nbecomes a rule"]; e [label="Rule that matters:\nbuilt into the\nenvironment"]; c -> p -> d -> r -> e;
+}
