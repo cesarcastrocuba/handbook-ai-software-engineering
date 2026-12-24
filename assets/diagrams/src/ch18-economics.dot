@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Before: writing\n55%, knowing 25%,\nproving 20%"]; a [class="focal", label="Now: writing\n15%, knowing 40%,\nproving 45%"]; c [label="Total about\n60% of before"]; q [label="Bottleneck:\npeople who know\nthe business"]; b -> a -> c; a -> q;
+}

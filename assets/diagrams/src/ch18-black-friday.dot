@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Recording:\nJanuary to March"]; b [label="19 branches\nnever reached"]; d [class="focal", label="Marked 'dead'\nand left out"]; s [label="Last slice live\nin October"]; f [label="Last Friday in\nNovember"]; l [label="Limit per customer\nmissing: 5,300\norders too cheap"]; k [label="Each unreached\nbranch: when does\nit live?"]; r -> b -> d -> s -> f -> l; b -> k [style=dashed, label="correction"];
+}

@@ -18,6 +18,7 @@ chapters:
   - chapters/ch15-code-review-and-ownership-of-generated-code.qmd
   - chapters/ch16-architecture-work-with-agents.qmd
   - chapters/ch17-guarding-the-architecture-against-generated-code.qmd
+  - chapters/ch18-modernizing-legacy-systems-with-agents.qmd
 back: []
 appendices: []
 references: []

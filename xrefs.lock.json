@@ -144,6 +144,11 @@
       "title": "10.7 Schema Evolution and Data Migration",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html#sec-schema-evolution"
     },
+    "SW:11": {
+      "number": "11",
+      "title": "11. Decomposition and Service Granularity",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch11-decomposition.html#sec-decomposition"
+    },
     "SW:12": {
       "number": "12",
       "title": "12. API and Interface Design",
@@ -244,6 +249,11 @@
       "title": "21.2 Configuration and Environment Parity",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-configuration"
     },
+    "SW:21.4": {
+      "number": "21.4",
+      "title": "21.4 Trunk-Based Development and Continuous Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
+    },
     "SW:21.5": {
       "number": "21.5",
       "title": "21.5 Feature Flags and Progressive Delivery",
@@ -278,6 +288,16 @@
       "number": "23.2",
       "title": "23.2 Technical Debt: Identify, Classify, Prioritize",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-technical-debt"
+    },
+    "SW:24.1": {
+      "number": "24.1",
+      "title": "24.1 Conway's Law and the Inverse Conway Maneuver",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-conways-law"
+    },
+    "SW:24.2": {
+      "number": "24.2",
+      "title": "24.2 Team Topologies and Cognitive Load",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-team-topologies"
     },
     "SW:24.3": {
       "number": "24.3",
