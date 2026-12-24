@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ u [label="Callers"]; f [class="focal", label="Facade with\na switch"]; o [label="Old module,\nshrinking"]; n [label="New module,\ngrowing"]; c [label="Comparison"]; x [label="Switch off after\na full year"]; u -> f; f -> o; f -> n; o -> c; n -> c; o -> x [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ l [label="On the machine:\nrules, seconds"]; p [class="focal", label="Pull request:\nrules, new\nduplicates, size"]; w [label="Weekly: trend,\ncycles, coupling"]; q [label="Quarterly: people\nlook at the\npicture"]; l -> p -> w -> q; q -> l [style=dashed, label="new rule"];
+}

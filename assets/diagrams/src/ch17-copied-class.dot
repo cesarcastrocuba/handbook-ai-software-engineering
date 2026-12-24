@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Rule: no import\nof 'pricing' in\nother modules"]; a [label="Agent needs\nrounding"]; c [class="focal", label="Copies the class:\nrule is green"]; n [label="9 copies in\n4 months"]; t [label="Tax rounding\nchanged in one"]; i [label="Totals differ,\n8,200 invoices"]; k [label="Second check:\nsimilar code;\npublic port"]; r -> a -> c -> n -> t -> i; c -> k [style=dashed, label="correction"];
+}

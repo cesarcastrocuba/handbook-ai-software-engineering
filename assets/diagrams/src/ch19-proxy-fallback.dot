@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Agent installs\na package"]; r [label="Internal register,\nslow that day"]; f [class="focal", label="Fallback: ask the\npublic register"]; e [label="Host was allowed\n'for the build'"]; p [label="Package with a\nscript, 2 days old"]; t [label="Token for reading\n9 repositories sent"]; k [label="Fail closed;\nalarm on new\nhosts"]; a -> r -> f -> e -> p -> t; f -> k [style=dashed, label="correction"];
+}

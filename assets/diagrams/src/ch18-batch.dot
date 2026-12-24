@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Ten by hand,\ndifferent ones"]; i [label="Instruction and\nchecks"]; b [class="focal", label="Batch of 20,\none change each"]; v [label="Tests, compare,\nsample by a\nperson"]; n [label="Next batch,\nlarger"]; f [label="Failures teach\nthe instruction"]; p -> i -> b -> v -> n; v -> f -> i [style=dashed];
+}

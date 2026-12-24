@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Decision"]; v [label="Values against\neach other"]; c [label="Consequences\nborne for years"]; k [label="Knowledge that is\nnot written down"]; h [class="focal", label="People decide,\nagents prepare"]; q -> v -> h; q -> c -> h; q -> k -> h;
+}

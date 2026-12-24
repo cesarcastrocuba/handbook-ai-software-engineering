@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Similar code\nfound"]; q [label="Must it change\ntogether?"]; y [class="focal", label="One place, one\nowner"]; n [label="Leave it: similar\nby chance"]; u [label="Never called?"]; x [label="Delete"]; d -> q; q -> y [label="yes"]; q -> n [label="no"]; d -> u -> x [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="Notes: 'hit rate\nshould be high'"]; d [class="focal", label="Draft by agent:\n'hit rate 97.4%'"]; r [label="Record signed"]; c [label="Database\nreduced to save\ncost"]; s [label="Sale: hit rate\n81%"]; f [label="Prices missing,\n50 minutes"]; o [label="Every number\nwith its origin"]; n -> d -> r -> c -> s -> f -> o;
+}

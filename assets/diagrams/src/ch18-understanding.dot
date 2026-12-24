@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Code: what\ncan happen"]; o [label="Operation: what\ndoes happen"]; p [label="People: what\nshould happen"]; k [class="focal", label="Rules and map,\neach with its\nevidence"]; q [label="Open questions"]; c -> k; o -> k; p -> k; k -> q; q -> p [style=dashed];
+}
