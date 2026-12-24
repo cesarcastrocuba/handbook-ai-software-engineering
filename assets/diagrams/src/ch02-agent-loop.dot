@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; l [class="focal", label="Model decides\non next step"]; r [label="Read: search,\nfiles"]; w [label="Change files"]; x [label="Run: tests,\ncompiler"]; e [label="Result of\nthe step"]; o [label="Pull request"]; t -> l; l -> r; l -> w; l -> x; r -> e; w -> e; x -> e; e -> l [style=dashed, constraint=false]; l -> o [label="done"];
+}

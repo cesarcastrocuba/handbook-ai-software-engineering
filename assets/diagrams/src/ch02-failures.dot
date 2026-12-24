@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Invented names\nand packages"]; b [label="Plausible rule,\nnot ours"]; c [label="Test adapted\nto the code"]; d [label="More than\nasked"]; e [label="Security by\nhabit of the web"]; x [class="focal", label="Checks: compiler and\nregister, specification,\nindependent tests, small\ntasks, scanners"]; a -> x; b -> x; c -> x; d -> x; e -> x;
+}

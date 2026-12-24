@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Engineers predict\n60 tasks"]; a [label="Agent: three\nattempts each"]; c [class="focal", label="Checklist:\ngoal, feedback, reach,\nknowledge, technology"]; u [label="80% of predictions\nright"]; v [label="Tax rounding:\ntests green"]; w [label="5,900 invoices\nwrong by a cent"]; p -> a -> c -> u; a -> v [style=dashed]; v -> w;
+}
