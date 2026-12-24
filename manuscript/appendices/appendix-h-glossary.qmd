@@ -63,7 +63,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Idempotency key | An identifier by which a receiver recognizes the repetition of the same action. | 8.4.2 |
 | Indirect prompt injection | Instructions for a model that are hidden in content it reads. | 15.4.5, 19.4.3 |
 | Judge | A model that evaluates outputs by stated criteria. | 10.3.3 |
-| Lead time | The time from the start of work on a change until it is in use. | 21.2.1 |
+| Lead time | The time from the commissioning of a change until it is in use. DORA measures a shorter part, from commit to production. | 21.2 |
 | Merge queue | A mechanism that tests changes in the order and combination in which they will be merged. | 20.3.2 |
 | Metamodel | The elements of a practice and the relations between them. | C.1 |
 | Mode of work | The way in which a person and an agent share a task. | 11.1 |
@@ -71,7 +71,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Mutation testing | Introducing small errors into code to see whether the tests notice them. | 14.4.3 |
 | Orchestrator | A main agent that divides a task and combines the results of others. | 20.2.2 |
 | Package hallucination | A dependency that a model invents and that an attacker may register. | 2.3.5, 15.4.2 |
-| Parallel comparison | The simultaneous operation of an old and a new version, with only one of them taking effect. | 5.5.4, 18.2.5 |
+| Parallel comparison | Shadow operation during a replacement: old and new run side by side, and their results are compared. | 5.5.4, 18.2.5 |
 | Pinned version | An exact version of a model or tool that changes only by a deliberate decision. | 9.4.2, 23.4.1 |
 | Port | An interface in the language of the domain, behind which a supplier or technology can be exchanged. | 5.2.1 |
 | Prompt | The instructions and materials that are given to a model in text. | 6 |
@@ -88,7 +88,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Skill | A described procedure that an agent loads when a task requires it. | 13.4 |
 | Slice | One use of an old system that is completely replaced and switched over. | 18.4.2 |
 | Specification | A description of intended behaviour that can be violated by an implementation. | 12.1.1 |
-| Stage of adoption | One of four stages, from individual use to a practice that learns. | 23.1.1 |
+| Stage of adoption | One of four stages, from assistants for individuals to parallel and scheduled agents. | 23.1.1 |
 | Stance | A short set of rules, with reasons, by which engineers use AI. | 4.2 |
 | Stopping point | A situation, named in the task, in which an agent returns with a question. | 11.3.3 |
 | Structured output | An output of a model in a form that is defined by a schema. | 7.1.1 |
@@ -122,7 +122,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | NIST | National Institute of Standards and Technology, United States | 4.8 |
 | OWASP | Open Worldwide Application Security Project | 7.8 |
 | SLSA | Supply-chain Levels for Software Artifacts | 19.8 |
-| SPACE | Satisfaction, performance, activity, communication and collaboration, efficiency | 21.8 |
+| SPACE | Satisfaction, performance, activity, communication and collaboration, efficiency | 21.3.1 |
 | SQL | Structured Query Language | 7.3.1 |
 | SSDF | Secure Software Development Framework | 4.8 |
 

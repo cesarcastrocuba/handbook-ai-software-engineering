@@ -69,19 +69,19 @@ second is a decision (Sections 4.5 and 11.2).
 ## Working with Other People
 
 The following table shows a typical allocation (R responsible, A accountable, C consulted, I
-informed).
+informed). A/R means that the same role does the work and answers for it.
 
 | Activity | Architect | Engineer | Product owner | Platform and security |
 | :--- | :--- | :--- | :--- | :--- |
 | Specification of a feature | C | R | A | I |
 | Boundary of a component with a model | A | R | C | C |
-| Prompts, tools and evaluation cases | C | A | C | I |
-| Repository instructions | C | A | I | C |
+| Prompts, tools and evaluation cases | C | A/R | C | I |
+| Repository instructions | C | A/R | I | C |
 | Dependency rules and exceptions | A | R | I | I |
 | Review of critical changes | R | A | I | C |
-| Environments and permissions of agents | C | C | I | A |
-| Choice of tools and models | C | C | I | A |
-| Measures and their use | R | C | C | C |
+| Environments and permissions of agents | C | C | I | A/R |
+| Choice of tools and models | C | C | I | A/R |
+| Measures and their use | A/R | C | C | C |
 
 : Typical allocation of activities
 

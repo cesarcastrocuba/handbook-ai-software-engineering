@@ -50,8 +50,8 @@ corrected (Section 2.6).
 
 **The measurement.** An experiment with 212 randomly assigned tasks showed 14% less total time, with
 a range from −27 to +2%. Writing had become much faster, and reviews took 31% longer. An
-uninterpreted figure from the appendix ended up on a slide for the supervisory board and cost seven
-positions, of which four returned (Section 3.6).
+uninterpreted figure from the appendix ended up on a slide for the supervisory board. It cost seven
+positions, and three of them returned only a year later (Section 3.6).
 
 **The stance.** Eight sentences on one page replaced eleven files. After three months, 88% of the
 engineers knew what they were allowed to do, compared with 34% before. The rule for payment code was
@@ -64,9 +64,9 @@ found by asking what the method itself could not see.
 ## A.3 The Order Assistant as Software
 
 **A boundary.** The supplier's library stood in 14 files. A port with four outcomes reduced this to
-one for each adapter. A change of model then took two days instead of three weeks. During the second
-change, the reason for the end of an answer was lost. 61 customers read half of a sentence on free
-returns (Section 5.6).
+one for each adapter. A change of model then took two days instead of three weeks. The conversion
+lost the reason for the end of an answer, and the second change of model revealed it. 61 customers
+read half of a sentence on free returns (Section 5.6).
 
 **A prompt.** 600 lines became 210 in eleven modules, with better answers and 58% lower cost. The
 section on tone was shared among three components without a version. A friendly sentence then
@@ -109,8 +109,8 @@ requests fell from 19 to six. "Just rename the status field" passed all four que
 31 repositories. A fifth question asks who else reads this (Section 11.6).
 
 **Specifying.** Four pages with 22 rules led three teams to a common feature in seven and a half
-weeks. The text said nothing about regional holidays, and an agent assumed regular hours. 1,240
-orders waited in 23 closed stores. Agents now hand in their assumptions as a list (Section 12.6).
+weeks. The text said nothing about regional holidays, and an agent assumed regular hours. 190 orders
+waited in 23 closed stores. Agents now hand in their assumptions as a list (Section 12.6).
 
 **Preparing.** The instruction file of the payment component shrank from 1,100 to 74 lines, and 29
 of 40 tasks succeeded instead of 19. One temporary line had survived its reason, and agents
@@ -203,7 +203,7 @@ change of the reference scenario.
 | Fact | Value | Section |
 | :--- | :--- | :--- |
 | Checkout | 5 teams, 38 engineers, 40 repositories; 320 engineers in the company | 1.6, 4.6 |
-| Components with a model in the checkout | Order assistant, search synonyms, summary of delivery notes; the address check was replaced | 1.6 |
+| Components with a model in the checkout | Order assistant, search synonyms, address check, summary of delivery notes | 1.6 |
 | Private set of tasks | 60 tasks, prediction 55% to 80% | 2.6 |
 | Experiment | 212 tasks, 24 volunteers, 8 weeks, −14% (−27 to +2%) | 3.6 |
 | Engineering stance | 8 sentences on 1 page, later 5; 88% know what is allowed | 4.6, 23.3 |

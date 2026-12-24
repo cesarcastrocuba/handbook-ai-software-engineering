@@ -240,7 +240,7 @@ Decide on a task with high damage and expensive checking.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| By hand, agent as an opponent | Knowledge should remain, few lines | Slow and certain; findings by the agent are helpful |
+| By hand, agent as an opponent | Knowledge should remain, few lines | Slow and safe; findings by the agent are helpful |
 | In small steps, each one checked | Longer, but divisible | Controlled; needs discipline |
 | First make checking cheaper, then delegate | Similar tasks will follow | Investment; pays off from the second time |
 :::
@@ -673,6 +673,6 @@ permitted in titles.
 - Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
 - Thoughtworks. *Technology Radar*, Volume 34. April 2026.
-- Böckeler, B. "Harness Engineering". martinfowler.com, 2026.
+- Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
 - Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.

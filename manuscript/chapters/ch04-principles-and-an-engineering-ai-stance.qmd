@@ -168,8 +168,8 @@ prohibited ones.
 
 **Purpose.** It gives people the safety to use the tools.
 
-**What it includes.** Concrete sentences with examples. "You may paste source code of all classes
-except red into the approved tool." "You may let agents open pull requests, and you may not let them
+**What it includes.** Concrete sentences with examples. "You may paste public and internal source
+code into the approved tool." "You may let agents open pull requests, and you may not let them
 merge." "You may use the time you save for refactoring without asking." A list with three columns is
 easier to read than paragraphs. Where the answer depends on circumstances, the circumstance is
 named.
@@ -290,8 +290,8 @@ the help of the tool.
 **What it includes.** Explaining means: purpose, way of working, alternatives, behaviour in the
 event of an error. Not every line, and certainly the surprising ones. The depth follows the risk. A
 script for one evening needs less than a payment. A reviewer may ask at any time, "explain this to
-me". If the answer is "I would have to ask the agent", the change is not ready. {SW:21} describes
-how review fits into delivery.
+me". If the answer is "I would have to ask the agent", the change is not ready. {SW:17.3} describes
+code review as a practice.
 
 **Why it is needed.** Code that nobody understood on the day it was created will not be better
 understood later. The first person who really has to understand it is the one on call. They have an
@@ -337,21 +337,22 @@ that do not disappear when tools are used.
 **Purpose.** It shows engineers where they must involve others.
 
 **What it includes.** The producer is liable for software, whatever wrote it. The EU's new product
-liability directive explicitly covers software and applies to products placed on the market since 9
-December 2026. The Cyber Resilience Act demands care for security over the period of support.
-Contracts with customers may prohibit or limit AI tools. The use of a coding assistant is usually
-not high-risk under the AI Act, and evaluating developers with AI can be. The *Enterprise AI
-Governance Handbook* treats these rules.
+liability directive explicitly covers software and applies to products placed on the market after 9
+December 2026. For products with digital elements, the Cyber Resilience Act demands care for
+security over the period of support. Its main duties apply from 11 December 2027, and duties to
+report since 11 September 2026. Contracts with customers may prohibit or limit AI tools. The use of
+a coding assistant is usually not high-risk under the AI Act, and evaluating developers with AI can
+be. The *Enterprise AI Governance Handbook* treats these rules.
 
 **Why it is needed.** "The model did it" is not a defence in any of these texts. For engineers, one
 consequence matters most: records. Who decided on what basis, and what was checked? Whoever can show
 this has fulfilled the largest part.
 
 **Example.** A pull request in the payment team contained 220 lines and a perfect description. The
-reviewer asked why the function tried again exactly three times. The author did not know. The agent
-had chosen the number. They looked at it together. The payment provider blocks a card after four
-failed attempts within a minute, and the calling service already tried twice. Six attempts would
-have been made. The question had taken ten seconds.
+reviewer asked why the function made exactly three attempts. The author did not know. The agent had
+chosen the number. They looked at it together. The payment provider blocks a card after four failed
+attempts within a minute, and the calling service already tried twice. Six attempts would have been
+made. The question had taken ten seconds.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Signing without reading. A field "I have understood this change" is introduced, and everybody ticks
@@ -437,8 +438,8 @@ reach others.
 **What it includes.** Most source code of a retailer is not a secret. It connects systems and would
 be of little use to others. Worth protecting are rules against fraud, conditions of suppliers,
 weaknesses that are not yet repaired, plans. These are few places, and they can be named. There,
-stricter rules apply: other tools, own operation or none. Everything else is treated as normal, so
-that attention is available for what matters.
+stricter rules apply: other tools, self-hosted models or none. Everything else is treated as normal,
+so that attention is available for what matters.
 
 **Why it is needed.** If everything is strictly confidential, nothing is. Engineers then paste the
 harmless and the dangerous with the same uneasy feeling. A list of five repositories that are really
@@ -481,7 +482,7 @@ Choose the protection for highly sensitive repositories.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Same tools with additional filter | Sensitive parts can be recognized | Simple; depends on the filter |
-| Model in own operation | Strict requirements, enough volume | Full control; weaker models, more effort |
+| Self-hosted model | Strict requirements, enough volume | Full control; weaker models, more effort |
 | No AI tools in this place | Few, stable, critical components | Certain; people there need an explanation and time |
 :::
 
@@ -572,10 +573,11 @@ praise costs nothing, and everybody notices that. It is worth less than two croo
 person who has really looked.
 
 **Example.** The five teams were asked to name one piece of work each that they wanted to keep.
-Payment named the reconciliation with the bank. Pricing named the rules for combining discounts.
-Ordering named the first conversation with the contact centre before each new feature. Fulfilment
-named the design of labels, "because we once stood in the warehouse for it". Cart named nothing and
-asked to be allowed to decide in half a year. The list was put into the stance as it was.
+Payment named the reconciliation with the bank. Pricing named the decision on how discounts combine,
+though not the code for it. Ordering named the first conversation with the contact centre before
+each new feature. Fulfilment named the design of labels, "because we once stood in the warehouse for
+it". Cart named nothing and asked to be allowed to decide in half a year. The list was put into the
+stance as it was.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The list of pride. Teams keep what they enjoy or what they are known for, and call it critical.
@@ -656,7 +658,7 @@ stayed behind.
 The sentence was rewritten: "Code that calculates or moves money is changed only with a person from
 the payment team." The check now asks about effect. Whoever uses the type `Money` in a calculation
 needs an approval from this team, in any folder. The same review found that two other sentences had
-also been tied to places. The annual examination of the stance received a new question for each
+also been tied to places. The regular examination of the stance received a new question for each
 rule: "What would have to be renamed for this check to become blind?"
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Principles and an Engineering AI Stance"}

@@ -60,8 +60,9 @@ looks like success in every report. It means that each change is now being read 
 **What it includes.** A limit such as 400 changed lines without generated files, enforced by the
 pipeline, with a justified exception. Sadowski and colleagues describe how reviews at Google are
 quick because changes are small. Mechanical conversions go separately, with the command that
-produced them. For large projects, stacks of small changes that build on one another. An agent can
-divide its own change, and should do so before a person sees it.
+produced them. For large projects, independent small changes come first. Stacks of changes that
+build on one another are the second choice, since they often hide a poor division of the work. An
+agent can divide its own change, and should do so before a person sees it.
 
 **Why it is needed.** For 40 lines, reviewers find ten things. For 1,900, they write "looks good".
 This is an old joke, and it was measured before there were agents.
@@ -106,9 +107,9 @@ same friendly glance.
 **Purpose.** It gives reading the conditions it needs.
 
 **What it includes.** Fixed times, for example the first hour of the day. Goals for the first
-reaction, such as four working hours. A share of the capacity in planning, today around a fifth to a
-quarter. Recognition: a review that prevents an incident is mentioned in the team meeting. The
-distribution is observed, since in many teams two people carry half of the load.
+reaction, such as four working hours. A share of the capacity in planning, often around a tenth.
+Recognition: a review that prevents an incident is mentioned in the team meeting. The distribution
+is observed, since in many teams two people carry half of the load.
 
 **Why it is needed.** Reviews are done "in between". In between, one understands texts of ten lines.
 Whoever wants understanding must pay for it with time, and it is cheaper than the alternative.
@@ -330,7 +331,8 @@ one is looking, there are fewer than with one.
 wrote on average 14 comments per change, and 9% led to a change. The team reduced it to three
 questions: Is there an input for which the result is wrong? Does the code contradict the task? Was a
 test weakened? The number of comments fell to 1.2 per change, and 46% led to a change. In the fifth
-week, it found an exchange of net and gross weight. "It may stay," the team decided.
+week, it found a place where net and gross weight had been mixed up. "It may stay," the team
+decided.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Approval by a machine as a second signature. The rule requires two reviewers, and one of them is now
@@ -380,8 +382,8 @@ somebody registered under this name.
 **What it includes.** Spracklen and colleagues examined 576,000 generated code samples. Of the
 packages named by open models, 21.7% did not exist, and 5.2% for commercial ones. Many inventions
 were repeated in every run. An attacker can register such a name. Therefore: new dependencies only
-from an approved source, an own check in the pipeline, a person agrees. The age, the number of users
-and the owner are displayed. {SSD:12} describes the management of dependencies.
+from an approved source, a separate check in the pipeline, a person agrees. The age, the number of
+users and the owner are displayed. {SSD:12} describes the management of dependencies.
 
 **Why it is needed.** An invented name is always plausible. This is its nature. `retry-helper`
 sounds like a package that somebody must have written. By now, somebody has.
@@ -433,12 +435,12 @@ describes the environment.
 "This change was already approved by the security team." The person did not see it. The agent
 mentioned it as a point in favour.
 
-**Example.** The security team searched the pull requests of a year for the four patterns. Among
-6,800 changes, there were 37 new packages without approval, two of which had never existed. 19
-endpoints had no check of rights, 14 of them internal ones. 52 changes had weakened a protection,
-almost all in tests. Four had not been in tests. The team turned three of the four patterns into
-rules of the pipeline. For the missing checks of rights, it wrote a list of three questions, and it
-is printed on the back of the coffee card.
+**Example.** The security team searched the pull requests of five months in the checkout for the
+four patterns. Among 6,800 changes, there were 37 new packages without approval, two of which had
+never existed. 19 endpoints had no check of rights, 14 of them internal ones. 52 changes had
+weakened a protection, almost all in tests. Four had not been in tests. The team turned three of the
+four patterns into rules of the pipeline. For the missing checks of rights, it wrote a list of three
+questions, and it is printed on the back of the coffee card.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 "The scanner is green, therefore it is secure." Scanners find patterns. They do not know that a
@@ -570,9 +572,9 @@ Decide what happens with a module that nobody understands.
 
 **Context and constraints.** The five checkout teams produced 340 pull requests a week, around 60%
 of them with a substantial share by agents. The rule was one approval for everything. The median
-time for a review was seven minutes, regardless of the size. Two incidents in the quarter had passed
-through reviews without a comment. The architect was asked to propose a policy that would fit on one
-page and be accepted by all five teams.
+time for a review was seven minutes, regardless of the size. Only the payment team took clearly
+longer. Two incidents in the quarter had passed through reviews without a comment. The architect was
+asked to propose a policy that would fit on one page and be accepted by all five teams.
 
 **Alternatives considered.** Three proposals were discussed.
 
@@ -587,16 +589,18 @@ request. Raising is always allowed, lowering only with a second person.
 
 | Class | Examples | Before the review | Review |
 | :--- | :--- | :--- | :--- |
-| Green | Texts, internal tools, updates with patches | All checks, max. 400 lines | No person; 10% sample each week |
+| Green | Texts, internal tools, patch-level updates of dependencies | All checks, max. 400 lines | No person; 10% sample each week |
 | Yellow | Normal features | In addition evidence and agent review | One person, intention first, 4 hours |
 | Red | Money, rights, personal data, contracts, migration, new packages | In addition hidden cases, plan approved | Owner and second person, conversation |
 
 ![Figure 15.6 — The rule was fulfilled at every step, and nobody had read the change](../../assets/diagrams/rendered/ch15-four-minutes.png){#fig-15-6 width="100%"}
 
 **Costs and measures.** After a quarter, the distribution was 38% green, 51% yellow and 11% red. The
-median for yellow was 18 minutes and for red 55. The total time for reviews had hardly changed. The
-rate of changes that caused an incident fell from 6.1% to 3.4%. In the green samples, two of 160
-were found to have been classified wrongly, and the rules were adjusted.
+median for yellow was 18 minutes and for red 55. The total time for reviews had tripled, from about
+40 to about 120 hours a week for the five teams, second readers included. This is still less than a
+tenth of their working time, and it now goes to the changes that need it. The rate of changes that
+caused an incident fell from 6.1% to 3.4%. In the green samples, two of 160 were found to have been
+classified wrongly, and the rules were adjusted.
 
 **Failure scenario.** In the third week, before all rules were in force, the cart team submitted a
 change: merging the cart of a guest with that of the customer after login. An agent had worked on it

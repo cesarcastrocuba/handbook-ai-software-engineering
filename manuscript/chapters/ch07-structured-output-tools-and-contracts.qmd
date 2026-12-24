@@ -72,8 +72,8 @@ class ReturnReason(StrEnum):
 
 class ReturnRequest(BaseModel):
     order_number: str | None    # exactly as written, else None
+    quote: str                  # evidence first, see Section 7.1.4
     reason: ReturnReason
-    quote: str                  # words of the customer that show it
 ```
 
 **Why it is needed.** The names of fields are part of the prompt. A field called `reason2` receives
@@ -280,10 +280,10 @@ tool. The number of tools stays small. Between five and fifteen for one purpose 
 Similar tools confuse, just as similar buttons do. If many are needed, they are divided into groups
 or loaded when required.
 
-**Why it is needed.** It is tempting to generate a tool for every endpoint. In an hour, there are
-90. The model must now know the internal architecture, including the endpoint that is called
-    `v2_final` and does something different. {SW:12} describes interfaces for developers. A model is
-    a caller of a different kind: it reads everything anew each time and has no colleague to ask.
+**Why it is needed.** It is tempting to generate a tool for every endpoint. In an hour, 90 tools
+exist. The model must now know the internal architecture, including the endpoint that is called
+`v2_final` and does something different. {SW:12} describes interfaces for developers. A model is a
+caller of a different kind. It reads everything anew each time and has no colleague to ask.
 
 ### 7.3.2 Names, Descriptions and Parameters
 
@@ -325,10 +325,10 @@ carefully than those for people, because nobody will search for them on the web.
 
 **What it includes.** Reading: freely available within the rights of the user. Changing and
 reversible: limited per case and per hour, with a record. Irreversible or with external effect: a
-proposal that is approved. The class is a property in the code and not only a sentence in the
-description. A tool belongs to one class. A tool with a parameter `mode="read"|"write"` belongs to
-the most dangerous. Idempotency keys are added by the code. {SSD:10} and {SEC:20.3} treat the
-protection.
+proposal that is approved, or a strict limit in code for small amounts. The class is a property in
+the code and not only a sentence in the description. A tool belongs to one class. A tool with a
+parameter `mode="read"|"write"` belongs to the most dangerous. Idempotency keys are added by the
+code. {SSD:10} and {SEC:20.3} treat the protection.
 
 **Why it is needed.** A model that searches for something tries out tools. This is desired with
 reading ones. A tool called `check_refund` that triggered the refund if the check succeeded existed
@@ -351,12 +351,11 @@ solved more tasks with commands that were cut to it.
 interesting question is who calls them with which parameters, and why. The transcript of a confused
 run is painful to read and says more than any documentation.
 
-**Example.** The first set of tools for the order assistant had 19 entries, generated from the
-interfaces of four services. On average, a question about a return needed 7.4 calls, and in 18% of
-cases, the order was wrong. The team watched ten transcripts together. Then it wrote six tools: find
-orders, show an order, explain delivery status, check a return, register a return, hand over. The
-average fell to 2.1 calls. The wrong order disappeared completely, because there was no order any
-more.
+**Example.** The first set of tools for the order assistant had 41 entries, one for each endpoint of
+four services. On average, a question about a return needed 7.4 calls, and in 18% of cases, the
+order was wrong. The team watched ten transcripts together. Then it wrote five tools: find and show
+orders, explain delivery status, check a return, register a return, hand over. The average fell to
+2.1 calls. The wrong order disappeared completely, because there was no order any more.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The tool that can do everything. `run_query(sql)` is powerful, flexible and written in ten minutes.
@@ -573,7 +572,7 @@ components. The first version of such a rule takes a day and catches the most fr
 **Why it is needed.** Every engineer knows that a new value can break others. On the day of the
 change, they think about their own service, and this is their job. The machine thinks of the others.
 
-**Example.** The Shipping team wanted to rename the parameter `date` to `delivery_date`. In the
+**Example.** The fulfilment team wanted to rename the parameter `date` to `delivery_date`. In the
 evaluation, the order assistant chose correctly more often than before. In the assistant of the
 contact centre, errors rose, because its prompt mentioned "date" by name. The new name was released
 together with the change of this prompt. The whole matter took a day. Without the list of readers,
@@ -617,7 +616,7 @@ translated into sentences for the model. Changes carry a key against double exec
 
 | Tool | Class | Limit |
 | :--- | :--- | :--- |
-| Find orders, show order | Reading | Own orders only |
+| Find and show orders | Reading | Own orders only |
 | Explain delivery status | Reading | None |
 | Check return | Reading | Changes nothing, by name and by test |
 | Register return | Changing, reversible | 3 per conversation |
@@ -649,9 +648,9 @@ order is on its way. It arrives on Wednesday."
 
 On Wednesday, half of it arrived. The customers called or wrote again, and the assistant looked up
 the state. Still `PARTIALLY_SHIPPED`, therefore still "on its way", although a parcel had been
-delivered. Some registered the missing items as lost. The assistant refunded up to 20 euros and sent
-replacements for others. In 17 days, 2,600 customers were affected. 740 items were sent twice. The
-damage was around 31,000 euros.
+delivered. Some registered the missing items as lost. The assistant refunded up to 20 euros and
+handed the other cases to the contact centre, which sent replacements. In 17 days, 2,600 customers
+were affected. 740 items were sent twice. The damage was around 31,000 euros.
 
 No alert had sounded. The counter for unknown values had stood at zero since the improvement, and
 this was considered a success. An employee in the warehouse noticed the pattern while packing

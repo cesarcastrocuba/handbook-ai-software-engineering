@@ -273,9 +273,10 @@ know where to look.
 
 **What it includes.** Invented functions are found quickly by a compiler. Invented packages are more
 dangerous, because somebody may register the name and fill it with harmful code. A study from 2025
-examined 576,000 generated samples from 16 models. Almost 20% of the recommended packages did not
-exist. Many of the names appeared again when the request was repeated. A register of approved
-packages is an effective defence. Section 15.4 deals with this.
+examined 576,000 generated samples from 16 models. Of the recommended packages, 21.7% did not exist
+for open models and 5.2% for commercial ones. A repetition in 2026 with five current models found
+about 4 to 5%. Many of the names appeared again when the request was repeated. A register of
+approved packages is an effective defence. Section 15.4 deals with this.
 
 **Why it is needed.** The model is not lying. It produces a name that would fit well, following the
 pattern of a thousand others. This is precisely why reviewers do not stumble over it. The invented
@@ -340,9 +341,10 @@ code.
 
 **What it includes.** Queries assembled from strings. Missing permission checks, because the task
 did not mention them. Secrets in examples. Old algorithms. Too much detail in error messages. In an
-early study from 2022, about 40% of 1,689 generated programs contained a weakness. Newer models are
-better, and the pattern remains: what is not asked for is often not mentioned. Those who used an
-assistant in another experiment wrote less secure code and considered it more secure.
+early study from 2022, about 40% of 1,689 programs, generated for security-relevant scenarios,
+contained a weakness. Newer models are better, and the pattern remains: what is not asked for is
+often not mentioned. Those who used an assistant in another experiment wrote less secure code and
+considered it more secure.
 
 **Why it is needed.** The last point is the most important one. A tool that makes people faster and
 more confident at the same time needs a check that is not influenced by confidence. Scanners do not
@@ -436,7 +438,8 @@ finds a script with the name `cleanup` and considers it helpful.
 with 54%. Checks in between interrupt this chain, because an error is found and corrected. The
 organization METR measures the length of tasks that agents solve with 50% reliability, expressed in
 the time a person needs. In its first publication in 2025, the length had doubled about every seven
-months. Fifty per cent is a measure for research, and not a target for a release.
+months. Its publication of November 2026 estimates about 3.6 months, with a wide margin of
+uncertainty. Fifty per cent is a measure for research, and not a target for a release.
 
 **Why it is needed.** "It worked for three hours by itself" sounds impressive. The question is what
 it did in the third hour. If the wrong assumption was made in minute eight, two hours and 52 minutes
@@ -522,11 +525,12 @@ training data.
 announced that it would no longer report results for SWE-bench Verified, a widely used selection. It
 had examined 138 difficult tasks and found substantial defects in the tests or descriptions of 59%
 of them. All leading models could also reproduce solutions or details of some tasks. It recommended
-a newer set. This one will age as well.
+a newer set, SWE-bench Pro. In July 2026, it withdrew this recommendation, after estimating that
+about 30% of those tasks were broken as well.
 
-**Why it is needed.** For two years, decisions on purchases were justified with this number. The
-people who published it were careful, and the decay was still inevitable. A benchmark is like fresh
-fish: useful, with a date.
+**Why it is needed.** For a year and a half, decisions on purchases were justified with this number.
+The people who published it were careful, and the decay was still inevitable. A benchmark is like
+fresh fish: useful, with a date.
 
 ### 2.5.3 The Harness Counts
 
@@ -545,7 +549,7 @@ time and was used four times as often. The better one was the one that people ac
 
 ### 2.5.4 Your Own Set of Tasks
 
-**Definition.** An own set consists of real, completed tasks from the team's repositories with a
+**Definition.** A private set consists of real, completed tasks from the team's repositories with a
 known good solution.
 
 **Purpose.** It answers the only question that matters: does it work for us?
@@ -702,7 +706,12 @@ then, a judgement on business logic is made with the business, using one printed
 - Yang, J. et al. "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering".
   *NeurIPS*, 2024.
 - OpenAI. "Why We No Longer Evaluate SWE-bench Verified". February 2026.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Software Tasks". arXiv 2503.14499, 2025.
+- METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
+  Measure". November 2026.
+- Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on
+  the 2026 Frontier-Model Cohort". arXiv 2605.17062, 2026.
 - Liu, N. F. et al. "Lost in the Middle: How Language Models Use Long Contexts". *Transactions of
   the Association for Computational Linguistics*, 2024.
 - Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package

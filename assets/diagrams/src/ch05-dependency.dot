@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- c [label="Component\ncalls the model"]; a [label="No answer:\ntimeout, limit,\nrefusal"]; b [label="Broken answer:\nformat, cut off"]; w [class="focal", label="Wrong answer in\nperfect form"]; h [label="Known tactics:\ntimeout, retry,\nfallback"]; v [label="Validation of\nthe structure"]; k [label="Check of the content,\nevaluation, limits\non the effect"]; c -> a -> h; c -> b -> v; c -> w -> k;
+ c [label="Component\ncalls the model"]; a [label="No answer or refusal:\ntimeout, limit,\nfilter"]; b [label="Broken answer:\nformat, cut off"]; w [class="focal", label="Wrong answer in\nperfect form"]; h [label="Known tactics:\ntimeout, retry,\nfallback, person"]; v [label="Validation of\nthe structure"]; k [label="Check of the content,\nevaluation, limits\non the effect"]; c -> a -> h; c -> b -> v; c -> w -> k;
 }

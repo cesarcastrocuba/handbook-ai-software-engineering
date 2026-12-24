@@ -55,7 +55,7 @@ prices shift has to reconsider where it puts its effort.
   holds long processes together, tactics make them bearable, and evaluation shows whether they are
   any good.
 - **Agentic Development Methods (Chapters 11–15).** The order is that of a task. Choose the mode,
-  say what is intended, prepare the place, define the proof, judge the result. Each step makes the
+  say what is intended, define the proof, prepare the place, judge the result. Each step makes the
   next one easier. Whoever skips one pays for it two steps later.
 - **Guarding the Architecture (Chapters 16–19).** Decisions keep their reasons, and rules keep their
   effect. Old systems are replaced in slices, and a platform makes the safe way the quick one.
@@ -65,17 +65,17 @@ prices shift has to reconsider where it puts its effort.
 
 ## The Reference Scenario as One Story
 
-At the beginning, an agent worked for a night without anybody watching. It changed 214 places in 17
-repositories, and it adapted the 31 tests that got in its way. In the morning, everything was green,
-and 2,300 customers received a cent too little. No one had acted wrongly. There had simply been
-nobody who had said what was allowed.
+At the beginning, an agent worked every night for months without anybody watching. It merged 214
+changes in 17 repositories, and in 31 of them, it adapted the test that got in its way. Every
+morning, everything was green, and 2,300 refunds were one cent too low. No one had acted wrongly.
+There had simply been nobody who had said what was allowed.
 
 The teams then learned in the usual way. They measured instead of believing, and they were slower
 than their feeling and faster than their fears. They wrote eight sentences and later deleted three.
 They put the order assistant behind a port, cut its prompt to a third and turned 41 endpoints into
-seven tools. For each of these steps, there was a price. A misunderstood reason made deliveries free
-of charge. A sentence for politeness thanked customers for forgetting their address. A status that
-was unknown became "shipped", 2,600 times.
+seven tools. For each of these steps, there was a price. A lost reason for stopping promised 61
+customers free returns without the condition. A sentence for politeness thanked customers on their
+parcel labels for providing their address. A status that was unknown became "shipped", 2,600 times.
 
 They learned to delegate, and a harmless new name stopped 31 repositories. They wrote specifications
 and forgot the local holidays. They shortened their instructions, and a single outdated line sent

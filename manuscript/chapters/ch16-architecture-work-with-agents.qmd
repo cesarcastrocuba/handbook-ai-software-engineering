@@ -443,7 +443,7 @@ Choose the form of the review.
 | :--- | :--- | :--- |
 | Agent examines the plan, person looks at anomalies | Normal features | Continuous and cheap; finds the known |
 | Meeting with scenarios, prepared by an agent | New system, high damage, several teams | Half a day; common understanding |
-| Outside review | Great risk, own blindness is likely | Expensive; brings in a foreign view |
+| Outside review | Great risk, blind spots are likely | Expensive; brings in an outside view |
 :::
 
 ## 16.5 Decisions That Stay Human {#sec-decisions-stay-human}
@@ -553,7 +553,7 @@ Decide on the role of an agent in a decision.
 **Context and constraints.** The pricing service answered 1,300 requests a second on normal days,
 and 4,000 at peak times. For the summer sale, 7,000 were expected. 95% of the answers had to arrive
 within 50 milliseconds, and a wrong price had to be corrected everywhere within a minute. The
-database was at 78% of its capacity at the previous peak. The pricing team had five weeks. The
+database was at 78% of its capacity at the previous peak. The sale was three months away. The
 architect was to make a decision with the team.
 
 **Alternatives considered.** An agent collected eight options, and the team kept four.
@@ -563,7 +563,7 @@ architect was to make a decision with the team.
 | Larger database only | Immediately | Remains high | Simple, limit reached again next year |
 | Cache in each instance, expiry 60 s | Up to 60 s | Low | Simplest; old and new prices side by side |
 | Shared cache with deletion on change | About 1 s | Low | One more system to operate |
-| Prices delivered as events, kept in memory | About 1 s | Very low | Largest conversion, not in five weeks |
+| Prices delivered as events, kept in memory | About 1 s | Very low | Largest conversion, not in three months |
 
 **Outcome.** The team chose the shared cache with deletion on change. In a failure, the instances
 fall back on the database, with a limit on the number of requests. The record had one page and a
@@ -586,10 +586,10 @@ customary in such documents. In good decision records, there is a measurement at
 architect had read the draft in the evening. She had corrected two reasons and signed. She
 remembered later that the number had pleased her.
 
-Three weeks afterwards, a colleague in the platform team was looking for savings. He found the
-record, calculated with a factor of 38 and reduced the database to a quarter of its size. He
-mentioned it in the pull request, with a link to the record. It was approved. Everything went well
-for a month.
+Three weeks after the cache had gone live, a colleague in the platform team was looking for savings.
+He found the record, calculated with a factor of 38 and reduced the database to a quarter of its
+size. He mentioned it in the pull request, with a link to the record. It was approved. Everything
+went well for a month.
 
 On the first day of the sale, the customers did not look for the same products. They looked at
 everything. Many prices had been changed at the same time, so that the cache had been emptied for

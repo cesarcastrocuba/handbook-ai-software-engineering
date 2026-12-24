@@ -83,7 +83,7 @@ the study.
 
 **What it includes.** A confidence interval says more than a single number. A slowdown of 19% with a
 range from 2% to 39% means that the direction is fairly certain and the size is not. If the range
-includes zero, the study has not shown an effect. That is not proof that none exists. Few
+includes zero, the study has not proved an effect. That is not proof that none exists. Few
 participants, large differences between people and short periods widen the range. Differences
 between people are usually larger than differences between tools.
 
@@ -104,9 +104,9 @@ important: many developers no longer want to work without AI, not even for an ex
 then loses exactly those who benefit most. This kind of selection cannot be corrected afterwards by
 calculation.
 
-**Why it is needed.** A result with beginners in an unknown language says little about experts in
-their own code. The two sentences at the beginning of this chapter come from exactly these two
-situations. They do not contradict each other at all.
+**Why it is needed.** A result with freelancers on a small new program says little about experts in
+a large code base that they know well. The two sentences at the beginning of this chapter come from
+exactly these two situations. They do not contradict each other at all.
 
 ### 3.1.5 The Age of a Result
 
@@ -143,7 +143,7 @@ Decide how much weight a study receives in a decision.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Basis of the decision | Similar people, tasks and tools; independent; recent | Well founded; rare |
-| Hypothesis for an own experiment | Mechanism is plausible, conditions differ | Normal case; takes some weeks |
+| Hypothesis for your own experiment | Mechanism is plausible, conditions differ | Normal case; takes some weeks |
 | Background only | Supplier's study, survey, old tools | Shows topics; carries no numbers |
 :::
 
@@ -179,10 +179,11 @@ companies and compare their work.
 **Purpose.** They show the average effect in daily work.
 
 **What it includes.** An evaluation of three experiments at Microsoft, Accenture and another large
-company with 4,867 developers found 26% more completed tasks per week. The uncertainty was
-considerable. Less experienced and newer employees used the tool more and gained more. The tools
-were assistants for completing code, before the age of agents. Pull requests were counted, not
-customer benefit. This remains the broadest randomized evidence.
+company with 4,867 developers found 26% more completed tasks per week. The standard error was about
+10 points, so the true effect may lie between roughly 6% and 46%. Less experienced and newer
+employees used the tool more and gained more. The tools were assistants for completing code, before
+the age of agents. Pull requests were counted, not customer benefit. This remains the broadest
+randomized evidence.
 
 **Why it is needed.** A quarter more pull requests is a lot. Whether a quarter more was achieved is
 a second question, which the authors themselves raise. The result supports the introduction of
@@ -255,8 +256,8 @@ Decide which effect on speed to assume in planning.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| None, benefit goes into quality and learning | Start, no own data | Safe; no pressure on reviews |
-| A cautious value from an own measurement | Measured over at least one quarter | Credible; must be repeated |
+| None, benefit goes into quality and learning | Start, no data of your own | Safe; no pressure on reviews |
+| A cautious value from your own measurement | Measured over at least one quarter | Credible; must be repeated |
 | Value from studies or suppliers | Never as the only basis | Quick; disappointment is probable |
 :::
 
@@ -277,7 +278,8 @@ quality of generated code.
 frequent complaint is different: in the Stack Overflow survey of 2025, 66% of respondents named
 solutions that are "almost right". They cost time, because the error must first be found. In the
 same survey, 46% distrusted the accuracy of the tools and 33% trusted it. In the previous year,
-trust had been higher. More use and less trust are not a contradiction. They may be signs of
+trust had been higher. In the survey of October 2026, 93% wanted to see the source of an answer
+before trusting it. More use and less trust are not a contradiction. They may be signs of
 experience.
 
 **Why it is needed.** "Almost right" is more expensive than "wrong". A wrong answer is discarded in
@@ -291,11 +293,11 @@ already been invested in it.
 **Purpose.** It shows costs that do not appear until months afterwards.
 
 **What it includes.** A study from 2026 compared 401 open-source repositories that had introduced
-agents with 606 similar ones. Commits rose by 36% and added lines by 77%. In this group and in a
-second one with assistants in the editor, warnings from static analysis rose by about 18%. The
-complexity of the code rose by about 39%. The gain in speed appeared mainly where agents were the
-first AI tool. Another study observed about 112,000 pull requests over three months. Changes by
-agents survived slightly less long than those by people.
+agents with 606 similar ones. Commits rose by 36% and added lines by 77%. In this group, warnings
+from static analysis rose by about 18%. In a second one with assistants in the editor, the rise was
+similar but not statistically certain. The complexity of the code rose by about 39%. The gain in
+speed appeared mainly where agents were the first AI tool. Another study observed about 112,000 pull
+requests over three months. Changes by agents survived slightly less long than those by people.
 
 **Why it is needed.** Complexity is a loan. It is not repaid by the person who took it out, and it
 does not appear in any sprint report. When the next change takes longer, everybody blames the age of
@@ -310,9 +312,10 @@ through the way it is used.
 
 **What it includes.** The study from 2022 found weaknesses in about 40% of the programs generated
 for security-relevant tasks. In an experiment with 47 people, those with an assistant wrote less
-secure code and rated it as more secure. A study from 2025 found that almost 20% of the packages
-recommended by 16 models did not exist. The tools have improved since then, and the mechanisms
-remain. Attacks on the agents themselves have been added; {SSD:10} covers them.
+secure code and rated it as more secure. A study from 2025 found that 21.7% of the packages
+recommended by open models did not exist, and 5.2% for commercial ones. The tools have improved
+since then, and the mechanisms remain. Attacks on the agents themselves have been added; {SSD:10}
+covers them.
 
 **Why it is needed.** The numbers from 2022 are quoted as if they were laws of nature. They describe
 a tool that no longer exists. The confidence of people is more constant. It is the reason why a
@@ -641,9 +644,9 @@ of 10% or more was to lead to the use of agents for all suitable tasks.
 
 ![Figure 3.6 — One experiment and the two numbers that left the building](../../assets/diagrams/rendered/ch03-retailer-experiment.png){#fig-3-6 width="100%"}
 
-The report had one page. It said that a gain was probable, that its size was uncertain, and that it
-was lost to a large extent in reviews. The recommendation: agents for tasks with clear goals, and
-investment in smaller changes and automatic checks.
+The report had one page. It said that a gain was probable but not proved, since the range just
+included zero. Its size was uncertain, and much of it was lost in reviews. The recommendation:
+agents for tasks with clear goals, and investment in smaller changes and automatic checks.
 
 **Costs and measures.** The experiment cost 31 working days, most of them for the ticket system and
 the evaluation. In 19 cases, people asked to be allowed to use the agent although the coin said no.
@@ -662,8 +665,9 @@ in the checkout teams were removed.
 
 It was discovered by accident, when the works council asked for the source. The architect had to
 explain in a meeting that their own report said something else. The correction took five weeks and a
-great deal of trust. Four of the seven positions returned. Two people had already accepted offers
-elsewhere. One of them had been the only one who knew the interface to the tax office.
+great deal of trust. Four of the seven positions returned at once, and the other three a year later.
+Two people had already accepted offers elsewhere. One of them had been the only one who knew the
+interface to the tax office.
 
 The report itself had been correct in every line. The review found the error in its form. A number
 that can be misunderstood will be misunderstood, if it is welcome. Since then, reports on

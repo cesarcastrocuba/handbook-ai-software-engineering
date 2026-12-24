@@ -204,7 +204,7 @@ defects. Invite sceptics to design the check: "What would you have to see?" Acce
 less. Decide together on what is binding, such as the review, and what is not, such as the tool. No
 missionary work. Worries about one's own profession are answered as in Section 22.5.
 
-**Why it is needed.** Every introduction has people who say that it will go wrong. In the last
+**Why it is needed.** Every introduction has people who say that it will go wrong. In the previous
 chapter, eleven people were on the phone at four in the morning. Some of them had said so.
 
 **Example.** In the community of the checkout, the fulfilment team presented a failure. An agent had
@@ -257,11 +257,13 @@ justify it.
 
 **Purpose.** It makes trust a result and not a decision by feeling.
 
-**What it includes.** For example, updates of dependencies: 200 changes without a correction by a
-person, change failure rate below 1%, sampling for a further three months. Then automatic merging
-for this class. The step is documented like an architecture decision, with the condition for
-reversal. One class after another. Anthropic reported in 2026 that experienced users allow more
-independently and, at the same time, interrupt more often. Trust and attention are not opposites.
+**What it includes.** For example, updates of dependencies: 300 changes in a row without a
+correction or a failure, which supports a failure rate below 1%, and sampling for a further three
+months. Then automatic merging for this class. The step is documented like an architecture decision,
+with the condition for reversal. One class after another. Anthropic reported in 2026 on users of its
+own coding agent. Those with many sessions approved actions automatically about twice as often as
+new users. They also interrupted more often, in about 9% of turns against 5%. The cause is open, but
+trust and attention can evidently grow together.
 
 **Why it is needed.** "It has always gone well up to now" is not evidence as long as nobody has
 counted. With numbers, it is. The sentence even sounds similar.
@@ -447,10 +449,11 @@ intervening.
 **Purpose.** It shifts the task of people further towards the beginning and the end.
 
 **What it includes.** METR observed the length of tasks which models complete with 50% success. It
-doubled about every seven months, in the data up to early 2025. The authors themselves point out the
-limits: other tasks, other people, half of the attempts fail. If the trend holds, specifications and
-checks for days of work become necessary. The preparation is the same as today, only more thorough.
-Watch the reliability and not the record.
+doubled about every seven months in the data up to early 2025, and faster since. The publication of
+November 2026 estimates about 3.6 months and stresses that such long tasks are hard to measure. The
+authors themselves point out the limits: other tasks, other people, half of the attempts fail. If
+the trend holds, specifications and checks for days of work become necessary. The preparation is the
+same as today, only more thorough. Watch the reliability and not the record.
 
 **Why it is needed.** An agent that works for eight hours and is right in half of the cases is a
 coin with a day's wage. What is interesting is when it reaches 95%.
@@ -641,9 +644,11 @@ This is perhaps the shortest summary of this book.
 - Kwa, T. et al. "Measuring AI Ability to Complete Long Software Tasks". arXiv 2503.14499, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
   Agents: A Study of Microsoft's Early 2026 Rollout". arXiv 2607.01418, 2026.
+- METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
+  Measure". November 2026.
 - McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
-- Thoughtworks. *Technology Radar*, volume 34, 2026.
-- Stack Overflow. *Developer Survey 2025*.
+- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
+- Stack Overflow. *Developer Survey*, 2025 and 2026.
 - Linux Foundation, Agentic AI Foundation. *AGENTS.md*. agents.md.
 - Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
   O'Reilly Media, 2022.

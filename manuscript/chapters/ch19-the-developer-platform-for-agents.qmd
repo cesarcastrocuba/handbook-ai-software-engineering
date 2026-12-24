@@ -80,13 +80,14 @@ instructions from outside.
 
 **What it includes.** Everything is forbidden except a list: source repositories, internal package
 register, model access, chosen documentation. The list belongs to the platform team, and additions
-are requested with a reason. Queries are logged. Access to the open web is a separate type of
+are requested with a reason. Requests are logged. Access to the open web is a separate type of
 environment, without secrets and without internal code. {SEC:20.3} treats isolation and the use of
 tools.
 
 **Why it is needed.** Three properties together are dangerous: access to private data, contact with
-foreign content and a way out. If one is missing, a planted instruction has little chance. The way
-out is the easiest one to remove.
+foreign content and a way out. Simon Willison calls them the "lethal trifecta". If one is missing, a
+planted instruction can hardly steal data, and the way out is the easiest one to remove. It can
+still change code, so reviews and the protected rules of Section 19.2 remain necessary.
 
 ### 19.1.4 Test Data
 
@@ -367,9 +368,10 @@ register.
 **Purpose.** It protects against invented, forged and freshly compromised packages.
 
 **What it includes.** The register passes on what is known. New packages wait until they have
-reached a minimum age, for example seven days, and are examined. Chapter 15 mentioned the numbers
-for invented names. Versions are pinned with a checksum. Installation scripts are switched off. The
-agent is told what is available instead. {SSD:12.2} treats pinning and private registers, and
+reached a minimum age, for example 30 days as in Section 15.6, with a quick exception for security
+fixes. Chapter 15 mentioned the numbers for invented names. Versions are pinned with a checksum.
+Installation scripts are switched off. The agent is told what is available instead. {SSD:12.2}
+treats pinning and private registers, and
 {SSD:12.4} name confusion.
 
 **Why it is needed.** A person who installs a package has perhaps read something about it. An agent
@@ -429,8 +431,8 @@ screen. Neither does the agent mention that it knows it from somewhere.
 
 **What it includes.** Inventory of components, a block in the register, a stop for all agents, an
 instruction for the update. Agents can then carry out the update themselves, as in Section 20.6. The
-exercise takes place twice a year with a harmless package. Measured is the time from the message to
-the last corrected repository. {SSD:12.3} describes updating at speed.
+exercise takes place twice a year with a harmless package. The time from the message to the last
+corrected repository is measured. {SSD:12.3} describes updating at speed.
 
 **Why it is needed.** The same platform that brings a package into 40 repositories in one hour can
 also remove it in one hour. One of the two should have been practised.
@@ -615,9 +617,10 @@ an example for the documentation, and it had never been triggered before. The on
 the stop for all runs. After 25 minutes, the token had been withdrawn. After three hours, it was
 clear which 14 runs had taken the fallback. All of the others had been clean.
 
-"Every control worked, except for the one that we had switched off ourselves," the platform lead
-wrote. The fallback was removed: if the register does not answer, the build fails and says why. The
-register received a second instance. Hosts are now permitted by direction, reading or writing, and
+"Almost every control worked, except for the one that we had switched off ourselves," the platform
+lead wrote. The fallback was removed: if the register does not answer, the build fails and says why.
+The register received a second instance. Installation scripts are now switched off in the image, and
+an unpinned package breaks the build. Hosts are now permitted by direction, reading or writing, and
 separately for image build and agents. Any change to the image that touches the network or packages
 needs a second person. The most effective decision, however, had been made in the first week, when
 somebody had asked how long a token should live. "A day would be more convenient," it says in the
@@ -672,3 +675,4 @@ minutes. "Let us take an hour."
 - Ladisa, P. et al. "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains". *IEEE
   Symposium on Security and Privacy*, 2023.
 - Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
+- Willison, S. "The Lethal Trifecta for AI Agents". June 2025.

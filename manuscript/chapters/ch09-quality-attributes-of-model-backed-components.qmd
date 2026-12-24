@@ -64,8 +64,8 @@ Request only the fields that somebody reads. Use a smaller model for simple step
 wherever a rule suffices. Extended thinking is switched on for difficult steps and not for all.
 
 **Why it is needed.** The output is the slowest part, because it is created word by word. Halving
-the length nearly halves the time. The users also prefer the short answer, which nobody had asked
-them.
+the length nearly halves the time for writing the text. The users also prefer the short answer,
+which nobody had asked them.
 
 ### 9.1.3 Parallel and in Advance
 
@@ -76,7 +76,8 @@ them.
 **What it includes.** Load facts in parallel. Run a check at the same time as the answer and discard
 the answer if the check fails. Begin loading the order as soon as the chat opens. Calculate
 summaries at night. Keep the stable beginning of the context identical, so that the supplier reuses
-it. Each advance performance has a price if it was not needed, and the hit rate decides about it.
+it. Work done in advance costs money even when it is not needed, and the hit rate decides whether it
+pays.
 
 **Why it is needed.** Between the opening of the window and the first question, 12 seconds pass on
 average. During this time, nothing happened. Now the order is loaded, and the first answer comes a
@@ -164,9 +165,9 @@ at a reduced price.
 **Purpose.** It lowers cost and time to the first word without changing the content.
 
 **What it includes.** Stable parts first, variable ones last. The beginning must be identical to the
-last character. Disruptive are times, random numbers, changing orders of tools and sorted lists that
-are not sorted. The rate of reuse is measured. A sudden fall is an error in the code, usually from
-today. Suppliers differ in minimum length and duration, and the adapter knows the rules.
+last character. Timestamps, random numbers, a changing order of tools and unsorted lists break the
+match. The rate of reuse is measured. A sudden fall is an error in the code, usually from today.
+Suppliers differ in minimum length and duration, and the adapter knows the rules.
 
 **Why it is needed.** The rate fell from 82% to 3%, and the bill for the day tripled. The cause was
 a set whose elements have a different order each time the program starts. The answers were flawless,
@@ -212,7 +213,7 @@ before building.
 
 **What it includes.** Per call: length of input and output. Per process: the budget from Chapter 8.
 Per user and day. Per function and day, with an alert at 70% and a defined behaviour at 100%. A
-public form without a limit is an offer to strangers to calculate at your expense. The limits are
+public form without a limit invites strangers to use the model at your expense. The limits are
 configuration and can be changed without a release.
 
 **Why it is needed.** A forgotten loop in a test environment ran from Friday to Monday. It cost as
@@ -223,11 +224,11 @@ environment, because "only tests run there".
 amount in an afternoon. 38% was for examples in the prompt, which no longer had an effect with the
 current model. 22% was for a repetition that ran for every note with a missing signature, although
 it could not help. 11% was for notes that had already been summarized. After three small pull
-requests, the bill was 640 euros. The proposal for a cheaper supplier would have saved 400.
+requests, the bill was 550 euros. The proposal for a cheaper supplier would have saved 400.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Saving at the wrong end. The model is replaced by a cheaper one. The bill falls by 2,000 euros, and
-the rate of solved concerns falls by three points. Each unsolved concern is a call for 2.31 euros in
+the rate of solved concerns falls by three points. Each unsolved concern is a call for 3.80 euros in
 the contact centre. Calculate cost per solved concern, always.
 :::
 
@@ -616,11 +617,11 @@ After four minutes, the quota was exhausted. The circuit breaker did not open, s
 errors, and most calls had not come to an end yet. When the runtime finally switched to the second
 model, the wave went with it, as it had the same three layers. Its quota lasted for 50 seconds. The
 fixed answers from facts, the last way out, would have worked. They were never reached. The deadline
-of the customer had passed long before, but nobody had passed it on. For 35 minutes, 14,000
-customers looked at three dots.
+of the customer had passed long before, but nobody had passed it on. For 35 minutes, 2,400 customers
+looked at three dots.
 
 The address check failed too. It used the same quota. Orders could be placed only without a check,
-and 900 parcels were delayed. That evening's calls cost 4,300 euros, for answers that nobody
+and 900 parcels were delayed. That evening's calls cost 1,900 euros, for answers that nobody
 received.
 
 "Each of us had done it right," said the platform lead in the review. This was true, and it was the
@@ -678,6 +679,6 @@ there are more than two, the build is red.
 - Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?" *Harvard Data
   Science Review*, 2024.
 - OpenTelemetry. *Semantic Conventions for Generative AI*. Development status, 2026.
-- Beyer, B. et al. *Site Reliability Engineering*. O'Reilly Media, 2016.
+- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly Media, 2026.
 - Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly Media, 2022.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly Media, 2026.

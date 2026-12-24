@@ -184,7 +184,7 @@ that is never reached in the recording. For each unreached branch, the question 
 but "When does it live?" The answers are sought in the history, with the department and in old
 incidents.
 
-**Why it is needed.** Code that runs once a year looks 364 days long like dead code. On the 365th
+**Why it is needed.** For 364 days, code that runs once a year looks like dead code. On the 365th
 day, it looks like a loss of turnover.
 
 ### 18.2.4 Comparing Results
@@ -255,8 +255,8 @@ steps.
 **What it includes.** Good candidates: new version of a library, changed interface, type
 annotations, test framework, translation of small, separate units. Signs: clear pattern, automatic
 check, independent places. At Google, Ziftci and colleagues reported on 39 such migrations with 595
-changes in 2025. Three quarters of the changes came from a model. The developers estimated that half
-of the time was saved.
+changes in 2025. Three quarters of the changes came from a model. The three developers estimated
+that half of the time was saved.
 
 **Why it is needed.** Such work was always worthwhile and never urgent. It lay in the backlog until
 it became an emergency. Its price has now fallen to a level at which one can simply do it.
@@ -405,8 +405,8 @@ anew.
 **What it includes.** Translate if the logic is right and the technology is old. Redesign if the
 business has changed or the structure prevents what is needed. Drop what nobody uses. For large
 translations, rules and structure are first described and then implemented, instead of line by line.
-Solovyeva and colleagues showed for database procedures in 2025 that models profit from examples and
-structured context. {SW:23.5} treats large changes and deprecation.
+Solovyeva and colleagues reported for a small set of database procedures in 2025 that models profit
+from examples and structured context. {SW:23.5} treats large changes and deprecation.
 
 **Why it is needed.** Agents can translate Cobol into Java that looks like Cobol. Nobody has gained
 anything, except that now nobody from either world can read it.
@@ -598,9 +598,10 @@ On this Friday, the new module sold 40 espresso machines at less than cost price
 customer. He was a dealer. Others followed when it got around in a forum. The price was right. Only
 the limit was missing. At half past ten, a clerk in the warehouse noticed that a pallet was going to
 a private address. By then, there were 5,300 orders above the limit. The switch led back to the old
-module within a minute, since it was still able to run. This had been planned for the first year,
-and it was the decision that saved the day. The loss was 173,000 euros. The deliveries were
-honoured, as the prices had been displayed.
+module within a minute, since it was still able to run. This had been planned for the first year.
+For the months after the end of support, extended support had been bought, and the old module was
+closed to the outside. It was the decision that saved the day. The loss was 173,000 euros. The
+deliveries were honoured, as the prices had been displayed.
 
 The experienced engineer, already retired, was reached by telephone in the evening. "Type K? Of
 course," he said. "Why did nobody ask me?" He had been asked 340 questions. This one had not been
