@@ -659,9 +659,9 @@ trivial, 23 euros. The letter to the auditors was not.
 
 The survey had asked people about tools. It should have asked repositories about changes. The map
 received a third source: who or what commits, at what time and with what rights. Every automatic
-contributor now has its own identity, an owner and an entry on the map, and it may open a pull
-request but not merge. The engineer presented the case to all five teams. They gave the talk the
-title "My most productive colleague was me".
+contributor now has its own identity, an owner and an entry on the map. It may open a pull request
+but not merge. The engineer presented the case to all five teams. They gave the talk the title "My
+most productive colleague was me".
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI Software Engineering Foundations"}
 - [ ] Software with models and software by agents are named separately.
