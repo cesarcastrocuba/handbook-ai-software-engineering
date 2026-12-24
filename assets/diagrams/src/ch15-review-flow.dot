@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Changes by\nagents and\npeople"]; f [label="Entrance: size,\nevidence, machine\nchecks"]; c [class="focal", label="Class by risk"]; l [label="Low: automatic\nchecks, sample"]; m [label="Normal: one\nreviewer"]; h [label="High: owner and\nsecond person"]; b [label="Back to the\nauthor"]; a -> f -> c; c -> l; c -> m; c -> h; f -> b [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Rule: pricing does\nnot know payment"]; f [class="focal", label="Fitness function\nin the pipeline"]; p [label="Every change,\nby anybody"]; m [label="Message with the\ncorrect way"]; e [label="Exception: named,\nwith an end date"]; r -> f; p -> f; f -> m; f -> e [style=dashed];
+}

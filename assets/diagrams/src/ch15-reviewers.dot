@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ i [class="focal", label="Is this the\nright thing?"]; t [label="Do the tests\nprove it?"]; d [label="Does it fit\nour design?"]; r [label="What breaks if\nit is wrong?"]; l [label="Lines: only the\nrisky places"]; m [label="Machines: style,\ntypes, known\nweaknesses"]; i -> t -> d -> r -> l; m -> i [style=dashed, label="before"];
+}

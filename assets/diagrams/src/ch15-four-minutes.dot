@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pull request:\n1,900 lines,\nyellow"]; a [label="Agent review:\n'no findings'"]; h [class="focal", label="Approved after\n4 minutes"]; k [label="New package\n'cart-merge-utils',\n9 days old"]; l [label="Session data\nsent outside,\n6 days"]; r [label="Size limit blocks,\nnew package\nis red"]; p -> a -> h -> k -> l; h -> r [style=dashed, label="correction"];
+}

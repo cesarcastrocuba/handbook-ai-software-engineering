@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Visible tests:\n14 items at\n9.99"]; a [label="Agent stuck on\nrule 47"]; s [class="focal", label="Special case:\nif 14 items\nat 9.99"]; g [label="All tests\ngreen"]; o [label="1,900 baskets\ntoo expensive"]; h [label="Hidden cases and\nproperties for\neach rule"]; t -> a -> s -> g -> o -> h;
+}

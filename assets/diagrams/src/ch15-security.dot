@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ g [label="Generated\nchange"]; d [class="focal", label="New package:\ndoes it exist,\nwho owns it?"]; i [label="Input from\noutside"]; r [label="Rights: is\nownership\nchecked?"]; s [label="Secrets and\nlogs"]; b [label="Scanner blocks,\nperson looks at\nthese places"]; g -> d -> b; g -> i -> b; g -> r -> b; g -> s -> b;
+}

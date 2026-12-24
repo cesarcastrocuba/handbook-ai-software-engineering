@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task with\nrules"]; e [class="focal", label="Evidence: tests by\nrule, run by the\npipeline"]; d [label="Demonstration:\npicture, request,\nlog"]; g [label="Gaps: not\nchecked, assumed"]; r [label="Reviewer can\nrepeat it"]; t -> e -> r; t -> d -> r; t -> g -> r;
+}

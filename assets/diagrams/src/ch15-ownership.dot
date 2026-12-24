@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="New code,\ngenerated"]; u [class="focal", label="Shared\nunderstanding\nof the team"]; i [label="Incident\nat night"]; c [label="Next change"]; r [label="Explaining,\nreading, small\nrewrites"]; n -> u [label="uses up"]; r -> u [label="replenishes"]; u -> i; u -> c;
+}

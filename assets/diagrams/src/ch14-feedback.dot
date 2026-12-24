@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Agent changes\ncode"]; t [label="Types and linter:\nseconds"]; u [label="Fast tests:\nunder a minute"]; i [label="Complete check:\nminutes"]; r [label="Review by\npeople: hours"]; m [class="focal", label="Message: what,\nwhy, how to fix"]; a -> t -> u -> i -> r; t -> m; u -> m; i -> m; m -> a [style=dashed];
+}

@@ -389,6 +389,66 @@
       "png_sha256": "de70cb28db19c436c8a231bffbe5b70ad3472a6dab08662c9ebe66d2faca4db5",
       "source_sha256": "43319cd2fee42f67d6ffced7fa4787f8515661e5509a940fdbf77c9832d16f1d",
       "styled_source_sha256": "5fd28b5c8f134edd4b9a566d545f022a6f1cbac0abd7ac8fb839437b201466eb"
+    },
+    "ch14-evidence": {
+      "png_sha256": "8187142b28404f62a1f180b3798052f83fca7254259d9b139ff70a02c33a9bd4",
+      "source_sha256": "4f2e4132e0e70c702355cd87082cfde79296b8752c1c90ff029314d847e17d6c",
+      "styled_source_sha256": "34d5994ac3710e074227ef8c7e6d112a260a898f2610613333a0f1d9dab721b0"
+    },
+    "ch14-feedback": {
+      "png_sha256": "9599d635448aa37320422e668b26f28f5b8194b79d0b5cb79035906d6419c170",
+      "source_sha256": "65c4936cafca10f2f819afca943867b2861a4dad57337bec389b6f4c923e20f8",
+      "styled_source_sha256": "6e1b98faef7ab7460e78c847b1922db62d99073f2b478ec30aebf12d8b6ae0fa"
+    },
+    "ch14-fitness": {
+      "png_sha256": "9f9d88696949a688b77c639c1aa2f6eda5638fe26a01309b90144707e7e8ce4f",
+      "source_sha256": "c92aaa80d7af9a0dd415bd411eebda46c00a50acb45be363bda8f871d3892608",
+      "styled_source_sha256": "08d41bf21579d2d49511137aba6849f624f950235f51ddf214ea089a57e529e3"
+    },
+    "ch14-property": {
+      "png_sha256": "7bb932278e5579ac430fb77eadc695fbc1ed2728a973d946d042ae812c09c472",
+      "source_sha256": "a82a90246f73aab9bfc9118bb48bae8f27e8b9e13530b50653dc7da53573b434",
+      "styled_source_sha256": "9e6ac751af399ce9c7dfd197e5af87402fe1993c1c1203b180c3bc17f17d84b4"
+    },
+    "ch14-special": {
+      "png_sha256": "a19850e619b46f533020cf7849371c247018938de16e6bf6df7f2623abd1c633",
+      "source_sha256": "c8c0f89c7ea3074de03f009415c33d7424a5ce21048bb1a7e3032d30c84fdb69",
+      "styled_source_sha256": "0471f7dba05d64b5f15bedd4d6f9bfd9630527be0f8f1c39028f89fbab62d48e"
+    },
+    "ch14-test-first": {
+      "png_sha256": "81a5d728ef20060154ad856ffe1fe015625ad214fbc8b44f0b0d818c47ce5a79",
+      "source_sha256": "c4bf94435340952a9d6da82aeb994c96da474721cd1b838c73633299c6c54273",
+      "styled_source_sha256": "5848112a94bd09a6f882d05ed8c0f28765f42218ae847f34c67ab3743519483e"
+    },
+    "ch15-automated": {
+      "png_sha256": "7c3e0940f3a8d284f05d6959a17f74cc1b11e1dc100bd2b165d032f584672829",
+      "source_sha256": "9bbe20a38f1e33839af1e87b45930ef93c8ab56251971fb4a69361fd0d178033",
+      "styled_source_sha256": "4770b2f74b2c3e1f2c46f10a5bb58009adaf3b97a02684b9c18e7ea3efb9cb11"
+    },
+    "ch15-four-minutes": {
+      "png_sha256": "df5ed1449afc0aa8692954918a94ebfa8aa3651950d68fd182cdec96e2117dff",
+      "source_sha256": "46a3c61e07a448bcc7dd948b5c9563e3225beaa11b8a20392f4f754db6b0b9c2",
+      "styled_source_sha256": "23d42420670cedf1fc3048983cff705f3f05a7405e04be45905afd5a3dc17c9a"
+    },
+    "ch15-ownership": {
+      "png_sha256": "f5d9cfedf161c43797478858205c6295b2e1f61cc79575367ed23ab3f9e14259",
+      "source_sha256": "bbca935293c97afb9b104195b482e3d0d8f0bb04939e8e0b3bdb692cabcb7598",
+      "styled_source_sha256": "6d60189e20d2f11685c46ce121d828cec1a22ba34a3703703d1a94538cade0d8"
+    },
+    "ch15-review-flow": {
+      "png_sha256": "5b132b1c190dde4da94e926c50490b77bea20d415e8b290994b3ccd6231bbd14",
+      "source_sha256": "b9816082ced1e63c864710292b4d72afec83b9cfa71a856ebfc2336be4800b7f",
+      "styled_source_sha256": "dc8bcca726cb9bdda9304038425115eedf1ceafc332e3c8a39ff00a399bedbb4"
+    },
+    "ch15-reviewers": {
+      "png_sha256": "dbb2d8cd4083f91281a61ad232b9c466f76eb6e2b5fc0857a63699d55cba56d7",
+      "source_sha256": "fc005f7ae1c500ccd3194bf3169b3b9b26b4f86f4514c074f43dbf9c1b6452be",
+      "styled_source_sha256": "1abab7351208ccb9af09a0076082717f1fa9b3730f9bf30460df13a3311704a3"
+    },
+    "ch15-security": {
+      "png_sha256": "82e892b824f5adcca4597199c726117641652771a2893ac4e1594304fa1f6d02",
+      "source_sha256": "c31ee1350ac360c64f35912b6f3443396f8872f6a6649c710e5f274393a1d7bf",
+      "styled_source_sha256": "9022fbd56816889da040c816cb8f236bf85cb04e67f2a6eadddc96cca0e7e48a"
     }
   },
   "style": {

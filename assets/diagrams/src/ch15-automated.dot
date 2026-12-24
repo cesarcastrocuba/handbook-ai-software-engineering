@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Change"]; d [label="Deterministic\nchecks: block"]; a [class="focal", label="Agent as reviewer:\nfew findings\nwith evidence"]; p [label="Person: judges\nand decides"]; m [label="Measured: share of\nfindings that led\nto a change"]; c -> d -> a -> p; p -> m; m -> a [style=dashed, label="adjust"];
+}
