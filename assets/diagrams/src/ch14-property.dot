@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Rule that must\nalways hold"]; g [label="Thousands of\ngenerated cases"]; c [label="Code"]; x [class="focal", label="Smallest\ncounterexample"]; m [label="Small damage\nto the code"]; t [label="Tests"]; s [label="Damage survived:\na gap in\nthe tests"]; r -> g -> c -> x; c -> m -> t -> s;
+}

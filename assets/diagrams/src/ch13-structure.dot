@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task in words\nof the domain"]; s [label="Search by name"]; m [class="focal", label="Module with\na clear interface"]; e [label="Good example\nnearby"]; v [label="Fast check"]; b [label="Large files, magic,\nduplicate names"]; t -> s -> m -> e -> v; s -> b [style=dashed, label="gets lost"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Specification:\nopening hours\nfrom the service"]; g [class="focal", label="Not mentioned:\nlocal holidays"]; a [label="Agent: no entry =\nregular hours"]; c [label="1,240 orders for\n23 closed stores"]; l [label="Assumption stood\nin a comment"]; r [label="List of assumptions,\napproved by a\nperson"]; s -> g -> a -> c; a -> l -> r [style=dashed];
+}

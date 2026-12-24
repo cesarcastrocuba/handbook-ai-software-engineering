@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [class="focal", label="Beginning:\nplan, 2 minutes"]; w [label="Work without\nan audience"]; s [label="Signal: question,\nlimit, change in\na test"]; e [class="focal", label="End: review\nwith evidence"]; f [label="Improve task or\nrepository"]; b -> w -> e -> f; w -> s [style=dashed]; s -> w [style=dashed];
+}

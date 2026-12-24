@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Feature"]; m [label="Is misunderstanding\nexpensive?"]; k [label="Is the goal\nknown?"]; s [class="focal", label="Specification"]; p [label="Prototype first"]; t [label="Ticket and\ntests"]; q -> m; m -> k [label="yes"]; m -> t [label="no"]; k -> s [label="yes"]; k -> p [label="no"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Specification:\nrule 7"]; t [class="focal", label="Test names\nrule 7"]; c [label="Code"]; p [label="Pipeline: every rule\nhas a test, every\ntest a rule"]; r [label="Review: behaviour\nchanged without\ntext?"]; s -> t -> c; t -> p; c -> r -> s [style=dashed];
+}

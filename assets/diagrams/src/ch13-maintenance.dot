@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="Observed\nmistake"]; q [label="Better: check,\nstructure, script?"]; l [class="focal", label="One line with\nreason and date"]; m [label="Effect on\nknown tasks"]; r [label="Quarterly:\nstill true?\nstill needed?"]; x [label="Delete"]; o -> q -> l -> m -> r -> x; r -> l [style=dashed];
+}

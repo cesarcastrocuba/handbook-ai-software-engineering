@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Question with\na date"]; p [label="Throwaway\nversion"]; a [class="focal", label="Answer written\ndown"]; d [label="Delete"]; n [label="New start: spec,\ntests, design"]; x [label="'We only need to\nclean it up'"]; q -> p -> a -> d; a -> n; p -> x [style=dashed];
+}

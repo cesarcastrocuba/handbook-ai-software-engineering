@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ k [label="Knowledge about\nthe repository"]; c [label="Visible in\nthe code: omit"]; t [label="Checkable:\nmake it a check"]; s [label="Sometimes needed:\nreference"]; a [class="focal", label="Always needed,\nnot obvious:\nAGENTS.md"]; k -> c; k -> t; k -> s; k -> a;
+}

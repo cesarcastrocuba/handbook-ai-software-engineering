@@ -11,6 +11,11 @@ chapters:
   - chapters/ch08-agent-runtime-design.qmd
   - chapters/ch09-quality-attributes-of-model-backed-components.qmd
   - chapters/ch10-testing-and-evaluation-in-code.qmd
+  - chapters/ch11-from-assistance-to-delegation.qmd
+  - chapters/ch12-specification-driven-development.qmd
+  - chapters/ch13-context-engineering-for-codebases.qmd
+  - chapters/ch14-verification-first-development.qmd
+  - chapters/ch15-code-review-and-ownership-of-generated-code.qmd
 back: []
 appendices: []
 references: []
