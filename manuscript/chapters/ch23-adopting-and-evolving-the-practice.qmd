@@ -554,8 +554,8 @@ undisturbed. The head of engineering wanted a plan that could be changed without
 | Every team by itself | Freedom | Rejected: 34 times the same errors |
 | Waves with conditions, accompanied by people from the checkout | Learning between the waves | Chosen |
 
-**Outcome.** The plan had four waves and, for each one, conditions instead of only dates. Six
-engineers from the checkout accompanied for four weeks at a time.
+**Outcome.** The plan had a preparation, three waves and an evaluation, with conditions instead of
+only dates. Six engineers from the checkout accompanied for four weeks at a time.
 
 | Months | Content | Condition for the next step |
 | :--- | :--- | :--- |
@@ -647,3 +647,6 @@ This is perhaps the shortest summary of this book.
 - Linux Foundation, Agentic AI Foundation. *AGENTS.md*. agents.md.
 - Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
   O'Reilly Media, 2022.
+- Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
+- Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard
+  Business School Press, 2002.

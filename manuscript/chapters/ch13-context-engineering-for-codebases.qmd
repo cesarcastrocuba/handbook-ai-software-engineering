@@ -689,3 +689,5 @@ have 74.
 - OpenAI. "Harness Engineering: Leveraging Codex in an Agent-First World". 2026.
 - OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
 - Gentle, A. *Docs Like Code*. Just Write Click, 2017.
+- Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
+- Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.

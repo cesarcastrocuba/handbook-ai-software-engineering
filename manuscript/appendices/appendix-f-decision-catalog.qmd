@@ -1,0 +1,295 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring decisions from the Decision & Trade-off callouts of each chapter,
+with the options that the chapter compares. It is a starting point for a decision record. Find the
+decision, and read the options and their consequences in the cited section. Then record the choice
+with its reasons, the origin of its numbers and the event that would reopen it (Appendix B.10).
+
+**Using the catalogue.** Go through one part of the book per meeting. Mark the decisions that your
+team has already taken without noticing. These are the interesting ones. The default setting of a
+tool is a decision as well, taken by somebody who did not know your code (Section 23.6).
+
+**Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days,
+provided that ports, bundles and checks exist. A few cannot. They concern published contracts,
+stored states and data, the hiring and training of people, and what users have been told. Spend the
+time on these.
+
+**Which decisions expire.** Choices of models, tools and modes of work are valid for months.
+Decisions on boundaries, evidence and answerability are valid for years. Write the expiry into the
+record (Sections 16.2 and 23.3.1).
+
+## F.1 Chapter 1: AI Software Engineering Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to organize the rules for both subjects. | One common guideline with two chapters; Separate rules and owners; Rules per kind of code, checked in the pipeline | 1.1 |
+| Decide where to invest the time that agents save. | More features; Understanding and design; Structure and tests | 1.2 |
+| Decide how to react to a new ability of a tool. | Adopt after a trial with your own tasks; Wait and review each quarter; Adopt at once for everybody | 1.3 |
+| Choose where to place the most effort in verification. | Before building, in specification and tests; In the pipeline; In human review | 1.4 |
+| Decide how much code experienced engineers still write themselves. | Core and difficult parts by hand; Mostly delegated, with intensive review; Alternating by plan | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: How Models and Coding Agents Behave
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide what to do when an answer is unsatisfactory. | Correct in the same conversation; Start again with a better request; Write it yourself | 2.1 |
+| Decide how many runs a statement needs. | One run; Three to five runs per case; Large set with statistics | 2.2 |
+| Choose the first line of defence for generated code. | Strong types and compiler; Tests from the specification; Restriction to familiar areas | 2.3 |
+| Decide where to invest in order to improve results of agents. | Faster and clearer tests; Better written context; Other model or tool | 2.4 |
+| Choose the basis for selecting an agent. | Public benchmark only; Trial period with impressions; Own tasks, measured | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: What the Evidence Says
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how much weight a study receives in a decision. | Basis of the decision; Hypothesis for an own experiment; Background only | 3.1 |
+| Decide which effect on speed to assume in planning. | None, benefit goes into quality and learning; A cautious value from an own measurement; Value from studies or suppliers | 3.2 |
+| Decide which signals of quality to observe while introducing agents. | Defects after release and changes undone; Size, complexity, duplicates; Opinion of reviewers and on-call staff | 3.3 |
+| Decide what the organization improves first. | Platform, tests and small batches; Policy and access to tools; Training and exchange | 3.4 |
+| Choose the effort for evidence before a decision. | Short record over four weeks; Experiment with chance; External study with experts | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Principles and an Engineering AI Stance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how new questions about the use of AI are answered. | By the engineer, on the basis of principles; By a small group within two days; By a central office | 4.1 |
+| Choose how strict the stance is at the beginning. | Open, with few clear limits; Limited to certain tasks and repositories; Prohibited for certain areas | 4.2 |
+| Decide what is demanded of the author of a generated change. | Explanation on request; Short written answer to one question; Presentation to a second engineer | 4.3 |
+| Choose the protection for highly sensitive repositories. | Same tools with additional filter; Model in own operation; No AI tools in this place | 4.4 |
+| Decide how the list of non-delegated work is set. | By each team, with reasons; Common minimum for all; Checked by the environment | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Model-Backed Components and Boundaries
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how the component reacts when no usable answer arrives. | Show the function without the model; Hand over to a person; Say honestly that it does not work | 5.1 |
+| Choose the degree of separation for a component with a model. | Direct call in one place; Port with one adapter; Port with two running adapters | 5.2 |
+| Decide where a rule is enforced. | In code, before or after the model; In the prompt; By the model as a judgement, with a limit | 5.3 |
+| Choose what happens with a rejected answer. | Ask again once, with the reason; Smaller answer from verified facts; Hand over to a person | 5.4 |
+| Choose the basic form of a new component. | Extractor; Grounded answer; Tool user with approval | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Prompts and Context as Software Artifacts
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where the prompts of a component live. | In the component's repository, released with it; In the repository, released separately as a bundle; In a separate management tool | 6.1 |
+| Decide how two prompts with similar content are handled. | Shared fragment with a version; Two independent texts; Generate the passage from common data | 6.2 |
+| Choose how the model receives additional facts. | Loaded beforehand by code; Requested by the model through tools; Both: basics beforehand, details on request | 6.3 |
+| Choose the way to a better prompt. | By hand, based on analysed errors; With an optimizer and a measure; Not the prompt, but facts or task | 6.4 |
+| Decide on the depth of review for a prompt change. | One reviewer and automatic evaluation; Specialist and engineer, differences read; In addition gradual release with observation | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Structured Output, Tools and Contracts
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the way to structured data. | Schema guaranteed by the interface; Tool request with typed parameters; Free text with subsequent extraction | 7.1 |
+| Decide what happens with a value that does not fit. | Reject and hand over; Mark as unclear and continue; Ask the model again with the error | 7.2 |
+| Choose the cut of a tool. | One tool per user task; Several small tools to combine; General query tool, reading only | 7.3 |
+| Decide how tools are offered to an application. | Functions in the same program; MCP server of the domain team; Foreign server | 7.4 |
+| Choose the treatment of a new value in a list. | Readers reject unknown values; Readers mark unknown values and continue; New field beside the old one | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Agent Runtime Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the form of control. | Workflow in code, model in individual steps; Loop with limited tools per state; Existing engine for durable processes | 8.1 |
+| Choose how running processes survive a new release. | Translate old states; Finish with the old version; End in an orderly way and hand over | 8.2 |
+| Choose the safeguard for a step with an effect. | Limit and record; Confirmation by the user; Approval by an employee | 8.3 |
+| Decide what follows an unknown outcome. | Query the state with the key; Repeat with the same key; Hand over to a person | 8.4 |
+| Choose the reaction when a limit is reached. | Hint to the model to finish; Orderly handover to a person; End with compensation | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Quality Attributes of Model-Backed Components
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the first tactic against long waiting times. | Shorten the output; Load in parallel and in advance; Smaller model for this step | 9.1 |
+| Choose the first measure against rising costs. | Shorten input and output; Fix reuse of the beginning; Smaller model for clear steps | 9.2 |
+| Choose the alternative for a function. | Second model at another supplier; Answer from facts without a model; Accept later or ask people | 9.3 |
+| Decide when a new model is adopted. | At every notable improvement; On fixed dates, for instance each quarter; Only when the old one ends | 9.4 |
+| Decide how much content is recorded. | Only basic data and references; Content for errors and a sample; Complete content in a protected area | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Testing and Evaluation in Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the layer for a new test. | Unit test without a model; Adapter test with recorded answers; Evaluation with the real model | 10.1 |
+| Choose how a supplier's answer enters a test. | Written by hand; Recorded and cleaned; Real call, once a day | 10.2 |
+| Choose how a property is judged. | Check in code; Judge based on a model; People | 10.3 |
+| Decide which part blocks a merge. | Only critical cases; Critical cases and decline per group; Nothing, report only | 10.4 |
+| Choose the treatment of a case that fails now and then. | Clarify the expectation; Several runs with a rate; Repair the environment | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: From Assistance to Delegation
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the mode when you begin a task. | Completion or by hand; Conversation; Delegation | 11.1 |
+| Decide on a task with high damage and expensive checking. | By hand, agent as an opponent; In small steps, each one checked; First make checking cheaper, then delegate | 11.2 |
+| Choose the cut of a larger piece of work. | By behaviour, one visible function each; By layer: first the interface, then the content; Mechanical part separated from the thoughtful one | 11.3 |
+| Choose how closely an agent is accompanied. | Plan and result; Plan, stopping points, result; Step by step | 11.4 |
+| Decide on the future of a successful prototype. | Delete and build anew; Adopt single parts after a review; Leave as a personal tool | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Specification-Driven Development
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the level for a part of the system. | None, only a good ticket; Specification for the task; Specification kept with the code | 12.1 |
+| Decide on the number of stages for a feature. | Everything in one page; Specification and plan separately; All stages with gates | 12.2 |
+| Choose the form of the rules. | Short sentences with numbers; Tables with examples; Executable scenarios | 12.3 |
+| Decide how drift is found. | Rules linked with tests; Regular comparison by a model; Reading by the owner each quarter | 12.4 |
+| Decide whether a feature is specified. | Yes, before the work; Prototype first, then specify; No, ticket and tests are enough | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Context Engineering for Codebases
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where a piece of knowledge belongs. | In the file that is always read; In a document with a reference; In a check or a script | 13.1 |
+| Decide how knowledge from outside the repository is made available. | Bring it into the repository; Connect it through a tool; Name a person | 13.2 |
+| Choose where to begin with improving the structure. | Unify names and terms; Introduce types at the boundaries; Divide modules | 13.3 |
+| Choose the form for a recurring procedure. | Script with a clear name; Skill with script and instructions; Check in the pipeline | 13.4 |
+| Decide on the reaction to a repeated mistake by agents. | Change the structure or a name; Add a check with a good message; Add a line of instruction | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Verification-First Development
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who creates the tests for a change. | Person writes the most important cases, agent supplements; Agent writes tests from the specification, person reads them; Agent writes tests after the code | 14.1 |
+| Choose the first investment in feedback. | Fast tests for the most used module; Better messages; Runnable system with test data | 14.2 |
+| Choose the treatment of existing violations of a new rule. | Clean up everything and block; Freeze the list, only new ones block; Warn first, block on a date | 14.3 |
+| Choose the technique for a module with rules. | Examples in a table; Properties with generated data; Mutation testing on top | 14.4 |
+| Decide on the evidence that a change needs. | Pipeline green; Tests by rule and a demonstration; In addition independent examination with hidden cases | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Code Review and Ownership of Generated Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the first measure against a growing queue. | Limit size; Limit open changes; Classes of risk with automatic approval | 15.1 |
+| Decide how deeply a change is read. | Intention, tests, sample of lines; Intention, tests, design, risky places; Every line, with the author, two people | 15.2 |
+| Decide on the role of a reviewing agent. | Advises before the human review; Blocks at defined findings; Approves alone | 15.3 |
+| Decide about a new dependency that an agent proposes. | Reject, write it ourselves; Accept after a check; Existing library in the house | 15.4 |
+| Decide what happens with a module that nobody understands. | Learn it together, then continue; Replace it by a smaller one; Leave it, with tests and a warning | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Architecture Work with Agents
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how thoroughly options are examined. | Comparison on half a page; Scenarios and a small trial; Trial with real load and an outside view | 16.1 |
+| Decide what a record is written for. | Hard to reverse, several teams affected; Deviation from custom in one repository; Simple and reversible | 16.2 |
+| Decide on the source of a diagram. | Maintained model with views; Generated from code or traces; Sketch for a conversation | 16.3 |
+| Choose the form of the review. | Agent examines the plan, person looks at anomalies; Meeting with scenarios, prepared by an agent; Outside review | 16.4 |
+| Decide on the role of an agent in a decision. | Collects, contradicts, documents; Recommends with reasons; Decides within limits | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Guarding the Architecture Against Generated Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where to look first. | Dependencies between modules; Duplication and volume; Files that change together | 17.1 |
+| Choose the strictness at the introduction of a rule. | Block at once, all violations removed; Block new ones, list the old ones; Report only | 17.2 |
+| Decide on a duplicate that was found. | Bring together; Leave and note; Delete one | 17.3 |
+| Choose the reaction to a change that worsens the structure. | Block; Report in the review; Observe the trend | 17.4 |
+| Choose the means against a recurring violation. | Make the right way easier; Rule with an instructive message; Change the boundary | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Modernizing Legacy Systems with Agents
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the depth of understanding before a change. | Map of the modules and interfaces; Rules confirmed by the business; Only behaviour, recorded | 18.1 |
+| Choose the source of the expected results. | Recorded from operation; Generated inputs, answers from the old system; Written with the business | 18.2 |
+| Choose the means for a mass change. | Transformation by a tool; Agent for each unit; By hand | 18.3 |
+| Choose the way for a part of the old system. | Leave and shield; Translate in slices; Redesign in slices; Drop | 18.4 |
+| Decide whether a modernization should begin now. | Begin with a slice; Prepare: facade, recording, knowledge; Leave it | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: The Developer Platform for Agents
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the place where agents run. | On the computer with restrictions; Local container; Remote platform | 19.1 |
+| Choose how an agent receives a permission. | Included in the environment; Through the broker, checked by rule; By a person for each case | 19.2 |
+| Decide on a new connection for agents. | Include centrally; Allow for one team, limited in time; Reject and name an alternative | 19.3 |
+| Decide on a package that an agent requests. | Admit automatically; Examine by a person; Write it yourselves | 19.4 |
+| Decide on how much of a run is stored. | Metadata only; Commands and tools without file contents; Everything, short period | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Multi-Agent Development Workflows
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how a task is divided. | One agent, one after another; Common part, then parallel; Fully parallel | 20.1 |
+| Decide whether an additional role is introduced. | None, one agent; Helper for searching; Independent reviewer | 20.2 |
+| Choose how changes are brought together. | Merge directly when green; Merge queue; Planned order over repositories | 20.3 |
+| Decide how independently a background agent acts. | Reports only; Proposes, limited number; Merges by itself with checks | 20.4 |
+| Decide what to do when the results pile up. | Fewer agents; Better evidence, smaller changes; Automatic merging for a class | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Measuring Impact and Economics
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the method for a statement about impact. | Randomly assigned tasks; Comparison before and after with a control group; Survey and samples | 21.1 |
+| Choose the small set of figures for a team. | Lead time and change failure rate; Plus stages and rework; Plus structure and experience | 21.2 |
+| Decide on the way of asking the team. | Short survey each quarter; Conversation in the retrospective; Questions directly after a task | 21.3 |
+| Decide what a budget increase must be justified with. | Rough threshold calculation; Cost per change over two quarters; Trial with a control group | 21.4 |
+| Decide what happens when somebody wants to use a figure as a target. | Refuse and offer the question behind it; Goal for a team with a counterpart; Threshold as an alarm | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Teams, Skills and Careers
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide on the cut of a team whose output has increased. | Same area, more depth; Larger area; Fewer people | 22.1 |
+| Decide what is trained first. | Judging and reviewing; Specifying; Finding causes | 22.2 |
+| Decide on the use of agents while learning. | Without, for selected exercises; As a tutor: questions and hints; As a builder, with an explanation afterwards | 22.3 |
+| Decide how a skill is preserved. | Everyday use, reserved for people; Regular exercise; Give up on purpose | 22.4 |
+| Decide on the next open position. | Beginner; Experienced in the subject; Nobody, use the gained time | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Adopting and Evolving the Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide on the size of the next step. | One team, one new practice; Several teams, proven practice; Whole area | 23.1 |
+| Decide what follows from a pilot. | Continue and pass on; Repeat with changes; Stop and publish | 23.2 |
+| Decide how a rule develops. | Loosen for a class; Keep; Replace by technology | 23.3 |
+| Decide on a new model version. | Switch for everybody; Switch for one type of task; Stay, examine later | 23.4 |
+| Decide how to deal with a new direction. | Observe; Try; Prepare | 23.5 |
+
+: Decisions from Chapter 23

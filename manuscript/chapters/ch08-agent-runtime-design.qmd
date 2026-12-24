@@ -697,3 +697,6 @@ that concern stored data, there is now a line: "What is lying in storage in the 
 - Richardson, C. *Microservices Patterns*. Manning, 2019.
 - Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic
   Bookshelf, 2018.
+- Kleppmann, M. *Designing Data-Intensive Applications*. O'Reilly Media, 2017.
+- Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
+  *Proceedings of the IEEE*, 1975.

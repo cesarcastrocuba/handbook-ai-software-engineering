@@ -1,0 +1,266 @@
+# Appendix A — Worked Engineering Cases on the Reference Scenario
+
+The chapters develop the engineering practice of the reference retailer one concern at a time. This
+appendix assembles those steps into cases that cross chapters. A.1 describes the organization. A.2
+follows the way from rumours to a stance, and A.3 the order assistant as a piece of software. A.4
+follows the work with agents, A.5 the architecture and A.6 the organization around it. A.7 brings
+the failures together, since they carry most of the lessons. A.8 lists the canonical facts, and A.9
+is an index of cases by chapter.
+
+All figures are illustrative. They describe a fictitious company and are not benchmarks.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
+companion trilogies. It sells through about 180 own stores, a web shop, a mobile app and a
+marketplace, and it works in nine countries. 320 engineers build and operate its software.
+
+**The checkout.** Most cases take place here. 38 engineers in five teams look after 40 repositories.
+They deliver about 340 pull requests a week. The Order service publishes events that 31 repositories
+read. The neighbours are a storefront team, a platform team of three people for agents, and the
+operation of stores and warehouses.
+
+| Team | Responsible for | Appears above all in |
+| :--- | :--- | :--- |
+| Cart | Cart, merging after login | Chapters 15 and 20 |
+| Ordering | Orders, returns, the order assistant | Chapters 5–11, 16 and 22 |
+| Pricing | Prices, discounts, the old pricing module | Chapters 2, 14, 16, 17 and 18 |
+| Payment | Captures, refunds, reconciliation | Chapters 4, 13, 20 and 23 |
+| Fulfilment | Picking, shipping, click and collect | Chapters 12, 17, 18 and 20 |
+| Platform | Environments, permissions, tools, pipelines | Chapters 1, 9, 19 and 23 |
+
+: Teams of the checkout and its platform
+
+**The setting for AI.** The *Enterprise AI Governance Handbook* describes the permitted providers,
+classes of data and the shared access to models. The *AI Systems Architecture Handbook* describes
+the assistants as systems. This book looks into the repositories.
+
+## A.2 From Rumours to a Stance
+
+**The map.** A survey in the five teams found four components with a model instead of the expected
+one. 29 of 38 engineers used assistants, with four tools, of which one was approved. Eleven
+repositories had instructions for agents, all of them different. What the survey did not find was a
+script that let an agent work every night. It had merged 214 changes in 17 repositories. Every
+automatic contributor now has its own identity and an owner (Section 1.6).
+
+**The prediction.** Engineers predicted for 60 of their own tasks whether an agent would solve them.
+They were right in 55% of cases. A card with five properties raised this to 80%. One of the
+successes was adopted into the product, and it rounded tax for each line. 5,900 invoices were
+corrected (Section 2.6).
+
+**The measurement.** An experiment with 212 randomly assigned tasks showed 14% less total time, with
+a range from −27 to +2%. Writing had become much faster, and reviews took 31% longer. An
+uninterpreted figure from the appendix ended up on a slide for the supervisory board and cost seven
+positions, of which four returned (Section 3.6).
+
+**The stance.** Eight sentences on one page replaced eleven files. After three months, 88% of the
+engineers knew what they were allowed to do, compared with 34% before. The rule for payment code was
+tied to a folder. When the calculation moved to a shared library, the rule stayed behind. It is now
+tied to the type `Money` (Section 4.6).
+
+**The lesson.** Each of these steps produced knowledge that was correct and incomplete. The gap was
+found by asking what the method itself could not see.
+
+## A.3 The Order Assistant as Software
+
+**A boundary.** The supplier's library stood in 14 files. A port with four outcomes reduced this to
+one for each adapter. A change of model then took two days instead of three weeks. During the second
+change, the reason for the end of an answer was lost. 61 customers read half of a sentence on free
+returns (Section 5.6).
+
+**A prompt.** 600 lines became 210 in eleven modules, with better answers and 58% lower cost. The
+section on tone was shared among three components without a version. A friendly sentence then
+appeared on 1,300 parcel labels (Section 6.6).
+
+**Tools.** Seven tools in three classes of effect replaced access to 41 endpoints. The share of
+concerns solved without a person rose from 60 to 71%. An unknown state was "repaired" to the most
+similar one, and 2,600 customers were told that everything had been shipped. Since then, the
+invented state `BANANA` has travelled through the chain every day (Section 7.6).
+
+**A runtime.** 900 lines of code hold processes that last up to eleven days. No process is lost at a
+release any more. A renamed field met 1,900 stored states with the old name, and 380 customers were
+asked the same question twice (Section 8.6).
+
+**Qualities.** The goal was four seconds, five cents and 99.5% useful outcomes. Three layers, each
+with three attempts, turned one question into 27 calls. The assistant was down for 35 minutes. A
+single retry in a single place remained (Section 9.6).
+
+**A gate.** 120 cases in six minutes protect each pull request. A red gate could be repeated until
+it was green, and 1,150 club members were told the wrong period. All runs now count (Section 10.6).
+
+| What happened | What changed in the code | What became a rule |
+| :--- | :--- | :--- |
+| Reason for the end was discarded | Unknown reasons are failures | List what an adapter throws away (5.6) |
+| Shared text without a version | Fragments are pinned | A change runs the cases of all users (6.6) |
+| Unknown value replaced by a similar one | Explicit table of notations | "Unknown" is never repaired silently (7.6) |
+| New name for a stored field | States carry a version | Old states are continued in the pipeline (8.6) |
+| Retries in three layers | One layer, one common deadline | A test counts the calls of one question (9.6) |
+| Repetition until green | Results are added up | A rerun is a measurement (10.6) |
+
+: Six corrections of the order assistant
+
+**The lesson.** All six failures lay in ordinary code around the model. An experienced engineer
+would have recognized each of them in a system without AI.
+
+## A.4 Working with Agents
+
+**Choosing.** Four questions in planning decided which of 23 tasks would be delegated. Open pull
+requests fell from 19 to six. "Just rename the status field" passed all four questions and stopped
+31 repositories. A fifth question asks who else reads this (Section 11.6).
+
+**Specifying.** Four pages with 22 rules led three teams to a common feature in seven and a half
+weeks. The text said nothing about regional holidays, and an agent assumed regular hours. 1,240
+orders waited in 23 closed stores. Agents now hand in their assumptions as a list (Section 12.6).
+
+**Preparing.** The instruction file of the payment component shrank from 1,100 to 74 lines, and 29
+of 40 tasks succeeded instead of 19. One temporary line had survived its reason, and agents
+converted 14 places back to the old client (Section 13.6).
+
+**Proving.** A new discount engine was secured by 212 examples, nine properties and a comparison
+with real orders. An agent satisfied one test with a special case. "0 differences" had meant "0 of
+0". Rules now have hidden cases and a count of the orders they concerned (Section 14.6).
+
+**Judging.** Three classes of risk brought attention to the changes that need it. The change failure
+rate fell from 6.1 to 3.4%. In the third week, a change of 1,900 lines was approved in just over
+four minutes, with a malicious package in it. 41,000 sessions were affected (Section 15.6).
+
+**The lesson.** The agents did what the texts, tests and rules said. Each failure showed a place at
+which these said something other than what was intended.
+
+## A.5 Keeping the Architecture
+
+**A decision.** The pricing cache was chosen from four options with a clear record. The record
+contained a hit rate of 97.4% that nobody had measured. A colleague reduced the database on this
+basis, and prices were missing for 50 minutes on the first day of the sale (Section 16.6).
+
+**A rule.** Seven dependency rules reduced 143 violations to eleven, and a new discount takes six
+days instead of eleven. One of them was satisfied nine times by copying a class. When a rounding
+rule changed, 8,200 invoices were wrong. Rules now name an alternative, and duplicates are reported
+(Section 17.6).
+
+**A replacement.** The old pricing module with 84,000 lines was replaced in eight slices, for 1.18
+million euros. The recording of ten weeks had not reached the campaign on the last Friday in
+November. A missing limit cost 173,000 euros, and a switch back to the old module within a minute
+prevented more (Section 18.6).
+
+**A platform.** Isolated environments with tokens of one hour replaced 14 private set-ups. A
+convenient fallback to the public package register bypassed the controls for eleven days. The short
+life of the token limited the damage (Section 19.6).
+
+**The lesson.** Structure is lost through sensible individual steps. It is preserved by measures
+that take effect on each of them.
+
+## A.6 The Organization Around It
+
+**Parallel work.** Nine agents upgraded 40 repositories in six working days. All were green, and
+seven services loaded two versions of the same library. 2,300 parcels were announced twice.
+Campaigns now follow the graph of dependencies in waves (Section 20.6).
+
+**Measurement.** Eight figures in four pairs answer the question about the benefit. A lasting change
+costs 1,270 euros instead of 1,610. A manager's ranking of agent runs per person increased the runs
+by 210% and the results by 3% (Section 21.6).
+
+**People.** A module that had worked for eight months stopped at a quarter past two. Nobody had read
+it, the agent named four wrong causes, and eleven people needed three hours. Each module now has two
+people who can explain it, and there are exercises (Section 22.6).
+
+**Adoption.** 34 more teams followed in three waves within a year. In the seventh month, the
+provider changed the default model. 22 teams had not pinned their version, and they looked for the
+fault in themselves for three weeks (Section 23.6).
+
+**The lesson.** The hardest part of the change was never technical. It consisted of agreeing on what
+counts, giving people time and admitting errors early.
+
+## A.7 What the Failures Have in Common
+
+Every worked example of this book contains a failure. Read together, the 23 failures fall into six
+groups.
+
+| Group | Cases | Common remedy |
+| :--- | :--- | :--- |
+| Something was not said, and a gap was filled silently | Rounding (2), holidays (12), special case (14), dead branch (18) | Lists of assumptions; hidden cases; "not yet seen" |
+| "Unknown" was turned into a value | Reason for the end (5), similar state (7), renamed field (8) | Unknown is a result with a path of its own |
+| The check examined a substitute for the intention | Folder (4), import rule (17), renamed field (11), repetition (10) | Ask how the rule could be satisfied without its purpose |
+| A figure or text went further than its origin | Slide (3), outdated line (13), hit rate (16), ranking (21) | Origin, date and purpose travel with the statement |
+| Parts were right and the combination was not | Shared fragment (6), retries (9), two versions (20) | Draw the whole path; test the combination |
+| A protection existed and was not in force | Nightly script (1), size limit (15), fallback (19), pinned version (23), unread module (22) | Look for the exception; enforce instead of announcing |
+
+: The 23 failures by group
+
+In none of the 23 cases was a more capable model the remedy. In four of them, a more capable agent
+would have produced the wrong result more quickly and with a better explanation.
+
+In most cases, somebody could have known. The store manager knew the holidays, and the retired
+colleague knew the campaign. The agent had mentioned the published event in its fourth sentence.
+Finding out who knows something, and asking, remains one of the most effective methods of software
+engineering.
+
+## A.8 Canonical Facts
+
+Other books of the trilogy and the case sites may rely on these facts. A change to one of them is a
+change of the reference scenario.
+
+| Fact | Value | Section |
+| :--- | :--- | :--- |
+| Checkout | 5 teams, 38 engineers, 40 repositories; 320 engineers in the company | 1.6, 4.6 |
+| Components with a model in the checkout | Order assistant, search synonyms, summary of delivery notes; the address check was replaced | 1.6 |
+| Private set of tasks | 60 tasks, prediction 55% to 80% | 2.6 |
+| Experiment | 212 tasks, 24 volunteers, 8 weeks, −14% (−27 to +2%) | 3.6 |
+| Engineering stance | 8 sentences on 1 page, later 5; 88% know what is allowed | 4.6, 23.3 |
+| Port of the order assistant | `OrderAnswers`, 4 outcomes, 210 tests in 9 seconds | 5.6 |
+| Prompt of the order assistant | 210 lines in 11 modules, 1,900 tokens, 700 cases, 94% | 6.6 |
+| Tools | 7 tools in 3 classes, 71% solved without a person; refund limit 20 euros | 7.6 |
+| Runtime | 900 lines, 25 steps or 40 cents per process, stop in 8 seconds | 8.5, 8.6 |
+| Quality goals | 4 seconds for 95%, 5 cents, 99.5% useful; reached 3.6 seconds, 4.1 cents, 99.6% | 9.6 |
+| Evaluation gate | 120 cases, 6 minutes, 3.70 euros; 620 at night | 10.6 |
+| Questions before delegation | Goal, checking, damage, learning, readers | 11.6 |
+| Same-day click and collect | 22 rules, 17 tasks, 118,000 orders in 3 months | 12.6 |
+| Instructions of the payment component | 74 lines; 29 of 40 tasks, 1.05 euros each | 13.6 |
+| Discount engine | 64 rules, 1,800 lines, 212 examples, 9 properties | 14.6 |
+| Classes of review | 38% green, 51% yellow, 11% red; 340 pull requests a week | 15.6 |
+| Pricing cache | Shared cache, 12 milliseconds, 380 euros a month; peak 6,800 requests a second | 16.6 |
+| Dependency rules | 7 rules, 143 violations to 11; new discount in 6 days | 17.6 |
+| New pricing module | 22,000 lines instead of 84,000, 8 slices, 1.18 million euros | 18.6 |
+| Agent platform | Start in 40 seconds, tokens of 1 hour, 87% of runs, 3,900 euros a month | 19.6 |
+| Library upgrade | 40 repositories, 9 agents, 6 working days | 20.6 |
+| Delivery after one year | Lead time 11 to 8.6 days; change failure rate 4.0 to 6.1 to 3.4% | 21.2, 21.6 |
+| Cost per lasting change | 1,610 to 1,270 euros | 21.4 |
+| On-call and knowledge | 2 people per module, 21 people on call, cause in 19 minutes in exercises | 22.6 |
+| Adoption | 34 further teams in 3 waves, 840,000 euros in 12 months | 23.6 |
+
+: Canonical facts of the retailer's engineering practice
+
+Facts on the portfolio, the providers and the policy of the enterprise are in the *Enterprise AI
+Governance Handbook*. Facts on the assistants as systems are in Appendix A of the *AI Systems
+Architecture Handbook*. Facts that describe the company outside AI come from the *Enterprise
+Architecture Handbook* and the *Software Architecture Handbook*.
+
+## A.9 Case Index
+
+| Chapter | Worked example | Main result | Failure |
+| :--- | :--- | :--- | :--- |
+| 1 | Mapping AI in five teams | Four components, 29 of 38 users | Nightly agent, 214 changes |
+| 2 | Predicting failure | 55 to 80% correct predictions | Tax rounded per line |
+| 3 | Internal experiment | −14% total time | A figure from the appendix |
+| 4 | The engineering stance | One page, 88% know it | Rule tied to a folder |
+| 5 | A port for the assistant | Model change in two days | Reason for the end was lost |
+| 6 | Refactoring a prompt | 600 to 210 lines | Friendly parcel labels |
+| 7 | Tools for orders | 41 endpoints to 7 tools | Unknown became "shipped" |
+| 8 | A runtime | No lost processes | Old states, new field name |
+| 9 | Tactics for the assistant | 3.6 seconds, 4.1 cents | 27 calls for one question |
+| 10 | An evaluation gate | 11 changes stopped | Repeated until green |
+| 11 | Modes for a sprint | 20 tasks instead of 16 | "Just rename the field" |
+| 12 | Specifying click and collect | 7.5 weeks, 97% on time | Regional holidays |
+| 13 | An AGENTS.md that works | 1,100 to 74 lines | One outdated line |
+| 14 | A generated discount engine | 9,000 to 1,800 lines | Special case for one test |
+| 15 | A review policy | Failure rate 6.1 to 3.4% | Package approved in 4 minutes |
+| 16 | The pricing cache | 41 to 12 milliseconds | A number nobody had measured |
+| 17 | Stopping erosion | 143 to 11 violations | Rule satisfied by copying |
+| 18 | The pricing module | Eight slices in 12 months | A branch that runs once a year |
+| 19 | A platform for agents | 11 minutes to 40 seconds | Fallback to the public register |
+| 20 | A parallel upgrade | 40 repositories in 6 days | Two versions in one service |
+| 21 | A dashboard | Four pairs of figures | A ranking of runs |
+| 22 | Growing engineers | Cause in 19 instead of 47 minutes | A module nobody had read |
+| 23 | A twelve-month plan | 29 of 34 teams at stage two | Default model changed |
+
+: Worked examples and their failures

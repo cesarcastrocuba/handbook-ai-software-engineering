@@ -649,3 +649,9 @@ count this."
   of Software Engineering*. Wiley, 1994.
 - Peng, S. et al. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot". arXiv
   2302.06590, 2023.
+- Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.
+- Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
+  1997.
+- Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*. Apress,
+  2019.
+- Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.

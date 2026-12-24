@@ -706,3 +706,7 @@ outside.
 - Amershi, S. et al. "Software Engineering for Machine Learning: A Case Study". *ICSE-SEIP*, 2019.
 - Parnin, C. et al. "Building Your Own Product Copilot: Challenges, Opportunities, and Needs".
   *SANER*, 2025.
+- Cockburn, A. "Hexagonal Architecture". 2005.
+- Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
+- Nahar, N. et al. "Collaboration Challenges in Building ML-Enabled Systems: Communication,
+  Documentation, Engineering, and Process". *ICSE*, 2022.

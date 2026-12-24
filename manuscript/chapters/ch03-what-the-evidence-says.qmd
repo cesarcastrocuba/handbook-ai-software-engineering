@@ -724,3 +724,5 @@ has 24 hours to answer, and so far the answer has always come within the hour.
 - Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.
 - Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". 2026.
 - Stack Overflow. *Developer Survey 2025*.
+- Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments: A Practical Guide to
+  A/B Testing*. Cambridge University Press, 2020.

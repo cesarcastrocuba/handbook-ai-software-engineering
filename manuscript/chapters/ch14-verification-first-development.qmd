@@ -678,3 +678,7 @@ cannot be fulfilled through the rule, stop and say so. This is a good result."
   2024.
 - Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR, 2025.
 - Huang, J. et al. "Large Language Models Cannot Self-Correct Reasoning Yet". *ICLR*, 2024.
+- MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal of Open
+  Source Software*, 2019.
+- Chen, T. Y. et al. "Metamorphic Testing: A Review of Challenges and Opportunities". *ACM Computing
+  Surveys*, 2018.

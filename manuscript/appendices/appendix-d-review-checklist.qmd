@@ -1,0 +1,213 @@
+# Appendix D — AI Engineering Review Checklist
+
+This appendix turns the review criteria of the chapters into one checklist. It serves three kinds of
+review: of a component with a model, of a repository in which agents work, and of the practice of a
+team. D.1 and D.2 decide how deep a review should be. D.3 to D.10 examine the parts. D.11 lists the
+sentences at which an experienced reviewer asks again.
+
+**How to use it.** Choose the parts that fit the occasion. Ask for evidence and not for
+confirmation. The second column names something that would exist if the answer were yes. Close with
+at most five findings, each with a reason, an owner and a date.
+
+**Who reviews.** Somebody who did not build it. An agent can collect the evidence and mark what is
+missing. The judgement on what matters stays with people (Section 16.4).
+
+**Combined reviews.** The system around a component is examined with Appendix D of the *AI Systems
+Architecture Handbook*. Secure delivery is examined with the checklists of the *Secure Software
+Delivery Handbook*. A team should answer each question once.
+
+## D.1 Occasion and Depth
+
+| Occasion | Parts | Duration |
+| :--- | :--- | :--- |
+| New component with a model | D.3, D.4, D.5 | Two hours, before real users |
+| New tool with an effect | D.4 | One hour with the owner of the service |
+| Repository before delegated work | D.6, D.7 | One hour |
+| After a quarter with agents | D.6 to D.8 | Half a day with the team |
+| Platform for agents | D.9 | Half a day with security |
+| Once a year | D.10, then the weakest part | One day |
+
+: Occasion and depth of a review
+
+## D.2 Eight Questions for the First Ten Minutes
+
+| Question | A good sign | Section |
+| :--- | :--- | :--- |
+| Where are models, and who else commits here? | A map with a date | 1.6 |
+| What happens if the model does not answer? | Somebody shows it | 9.3 |
+| What does the code do with an unknown value? | "It says so" | 7.2.3 |
+| How long does the quick check take? | Less than a minute | 14.2.1 |
+| Who can explain this module? | Two names | 15.5, 22.1 |
+| Which rule was last violated, and who noticed? | A check | 17.2 |
+| What may an agent do here at three in the morning? | A short list | 19.2, 20.4 |
+| When did you last delete an instruction? | This quarter | 13.5 |
+
+: Questions for the first ten minutes
+
+## D.3 Component and Boundary
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| A solution without a model was tried | Result of the comparison | 5.1.4 |
+| The supplier's library is imported in adapters only | Rule in the pipeline | 5.2 |
+| The port speaks the language of the domain | Names of operations and outcomes | 5.2.1 |
+| All outcomes are types, including unavailable | Definition of the port | 5.4.3 |
+| Amounts, rights and limits are decided in code | Tests with the wording of the guarantee | 5.3 |
+| Identity comes from the session | List of parameters | 5.3.3, 7.4.3 |
+| Unknown reasons for the end are failures | Test with an invented reason | 5.6 |
+| Discarded information is listed | List in the adapter | 5.6 |
+| Prompt, model, schema and parameters have one number | Record of an answer from today | 6.1 |
+| Each rule in the prompt has a case that fails without it | Run without the rule | 6.2.2 |
+| Shared fragments have versions and known users | Search for the reference | 6.2.3 |
+
+: Checklist for component and boundary
+
+## D.4 Output, Tools and Runtime
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Every list of values has an entry for "unclear" | Schema | 7.1.3 |
+| No code replaces unknown values | Daily test with an invented value | 7.2.3, 7.6 |
+| Facts in the output are compared with real data | Validation | 7.2.4 |
+| Each tool belongs to exactly one class of effect | Tool contracts (Appendix B.4) | 7.3.4 |
+| Limits hold when the tool is called directly | Test without a model | 7.3.4, 8.3 |
+| New values and fields reach all known callers | Contract tests | 7.5 |
+| Permitted tools depend on the state | Table in code | 8.1.3 |
+| The intention is stored before the effect | Test with an interruption | 8.2.2 |
+| Unknown outcomes are clarified and not repeated | State in the record | 8.4.1 |
+| Old stored states can be continued | Folder with real states | 8.2.4 |
+| Limits apply to the whole process | Configuration | 8.5.1 |
+| One tool can be stopped in seconds | Date of the last exercise | 8.5.5 |
+
+: Checklist for output, tools and runtime
+
+## D.5 Qualities and Evaluation
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Each quality has a number and an owner | Table of goals | 9.6 |
+| One deadline is passed on through all layers | Trace of a slow call | 9.3.1 |
+| Retries happen in one place | Test that counts calls | 9.3.2, 9.6 |
+| Fallbacks have their own quota and an alert | Last exercise with slowness | 9.3.3, 9.3.5 |
+| Costs are known per solved concern | Report | 9.2.1 |
+| Model versions are exact and have an end date | Calendar | 9.4.2 |
+| Unit tests run without a model | Duration and result offline | 10.1, 10.2 |
+| Cases were confirmed by specialists | Field in the case (Appendix B.5) | 10.3.1 |
+| Automatic judges were compared with people | Agreement, date | 10.3.3 |
+| Changed answers are read | Report in the pull request | 10.4.4 |
+| Repetitions are added and do not replace | Rule of the gate | 10.5.2 |
+| The cases do not appear in prompts and examples | Automatic comparison | 10.5.5 |
+
+: Checklist for qualities and evaluation
+
+## D.6 Repository and Verification
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The complete check runs in a fresh environment | Run without help | 19.1.2 |
+| Instructions have fewer than 100 lines and an owner | File, history | 13.1, 13.5 |
+| Named files and commands exist | Check in the pipeline | 13.5.3 |
+| Temporary lines carry a date | Search in the file | 13.6 |
+| Important terms are the same in text and code | Glossary, sample | 13.2.4 |
+| Tests come from rules and not from code | Reference in the test | 14.1 |
+| Expectations of the business are protected | Rights to the folder | 14.1.4 |
+| Some cases are hidden from the author | Separate storage | 14.6 |
+| Messages of checks name the way out | Last three messages | 14.2.2, 17.2.2 |
+| Complex rules have properties or mutation tests | Rate and trend | 14.4 |
+| Reports count how often a rule was tested | Zero is shown in red | 14.6 |
+
+: Checklist for repository and verification
+
+## D.7 Delegation, Specification and Review
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Mode is chosen by checking and damage | Question in planning | 11.2 |
+| Reach is searched for before the assignment | Result in the task | 11.6 |
+| Tasks name conditions for stopping | Last five tasks (Appendix B.6) | 11.3.3 |
+| Larger features have readable rules and examples | Specification (Appendix B.7) | 12.3 |
+| Assumptions are listed and approved | Pull request | 12.6 |
+| Open pull requests are limited | Number, trend | 15.1.3 |
+| Size is limited by the pipeline | Last exceptions | 15.1.2, 15.6 |
+| Classes of risk follow the effect | Sample of ten changes | 15.1.4 |
+| Deleted and changed tests are shown first | View of a pull request | 15.2.2 |
+| New packages turn a change red | Rule and last case | 15.4.2 |
+| Agent reviewers say what they did not examine | Text of a finding | 15.6 |
+| Somebody besides the author can explain the change | Question to a colleague | 15.5.4 |
+
+: Checklist for delegation, specification and review
+
+## D.8 Architecture
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Numbers in decisions carry their origin | Script over all records | 16.2.2 |
+| The real reason is written down | Read three records aloud | 16.2.3 |
+| Decisions carry a name | Field in the record | 16.5.5 |
+| Intention and reality are compared | Last difference | 16.3.3 |
+| The most important boundaries are executable | List of rules with messages | 17.2 |
+| Each rule was examined for ways around it | Note in the rule (Appendix B.11) | 17.2.3 |
+| Exceptions expire | List with dates | 17.2.4 |
+| Duplicates of existing code are reported | Last report | 17.3, 17.6 |
+| Files per feature are observed | Trend over twelve months | 17.1.5 |
+| Common tasks have a prepared way | Time compared with the wrong way | 17.5.1 |
+| Old behaviour is recorded before a change | Recordings, period | 18.2 |
+| Unreached branches have an explanation | List "not yet seen" | 18.2.3, 18.6 |
+| Migrations have a date for switching off | Plan (Appendix B.12) | 18.4.5 |
+
+: Checklist for architecture
+
+## D.9 Platform and Security
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| Each run has its own disposable environment | Configuration | 19.1 |
+| The network is limited, separately for reading and writing | List of hosts | 19.1.3, 19.6 |
+| Agents have an identity that is not a person's | Log of a commit | 19.2.1 |
+| Credentials expire with the run and are not visible | Search in an environment | 19.2.2, 19.2.3 |
+| Agents cannot change their own rules | Owner list | 19.2.5 |
+| Foreign content does not meet secrets and a way out | Types of environments | 19.4.3 |
+| Packages come through a register that fails closed | Test with the register switched off | 19.4.1, 19.6 |
+| Skills, plug-ins and servers are in the inventory | List with owners | 19.3.1, 19.4.2 |
+| Each run leaves a record outside its environment | Record of last night | 19.5.1 |
+| All runs can be stopped | Date and duration of the last test | 19.5.4 |
+| Changes to the image need two people | Protection of the repository | 19.6 |
+
+: Checklist for platform and security
+
+## D.10 Teams, Measurement and Evolution
+
+| Item | Evidence | Section |
+| :--- | :--- | :--- |
+| The stance is valid and known | Date, short survey | 4.2, 4.6 |
+| Campaigns follow the graph of dependencies | Last plan | 20.3.4, 20.6 |
+| Background agents have an owner and an expiry | Inventory | 20.4 |
+| Each figure has a counterpart | Page of the team | 21.1.4 |
+| It is written what figures are not used for | Agreement | 21.5.5 |
+| Reports say what must not be concluded | First page | 3.6 |
+| Understanding of the code is asked about | Trend | 21.3.5 |
+| Exercises without AI take place | Date, findings | 22.4.3 |
+| Beginners have a learning area | Name of the area and of the companion | 22.3 |
+| Model and tool versions are pinned | Record of a run, installation script | 23.4.1, 23.6 |
+| New versions run through own tasks | Last comparison | 23.4.2 |
+| Rules have been deleted | List of the last examination | 23.3.1 |
+
+: Checklist for teams, measurement and evolution
+
+## D.11 Sentences That Deserve a Second Question
+
+| Sentence | Second question |
+| :--- | :--- |
+| "It is just a small change." | Who else reads this? |
+| "All tests are green." | Who wrote them, and what do they not examine? |
+| "The agent has checked it." | What did it not check? |
+| "We have zero violations." | How would one satisfy the rule without its purpose? |
+| "The comparison shows no differences." | In how many cases was this rule used? |
+| "This code is dead." | When does it live? |
+| "The value improved after the correction." | Did we repair the cause or the counter? |
+| "We are 40% faster." | From where to where, and compared with what? |
+| "It is only the default setting." | Who chose it, and do we know it? |
+| "It is in the documentation." | Which check would notice if it were wrong? |
+| "Nobody touches this module any more." | Who could do so tonight? |
+
+: Sentences and second questions

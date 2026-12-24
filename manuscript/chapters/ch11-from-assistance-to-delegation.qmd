@@ -674,3 +674,5 @@ permitted in titles.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
 - Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Böckeler, B. "Harness Engineering". martinfowler.com, 2026.
+- Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
+- Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.

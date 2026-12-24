@@ -704,3 +704,6 @@ rule: "What would have to be renamed for this check to become blind?"
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
 - OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
+- ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
+  1999.
+- NIST. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.

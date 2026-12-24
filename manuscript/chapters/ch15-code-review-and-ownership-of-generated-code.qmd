@@ -675,3 +675,7 @@ they had scrolled back up.
   Hallucinations by Code Generating LLMs". *USENIX Security*, 2025.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
+- Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
+- McIntosh, S. et al. "The Impact of Code Review Coverage and Code Review Participation on Software
+  Quality". *MSR*, 2014.
+- OWASP. *Application Security Verification Standard*, version 5.0. 2025.

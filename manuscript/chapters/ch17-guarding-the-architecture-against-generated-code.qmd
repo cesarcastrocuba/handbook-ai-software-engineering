@@ -663,3 +663,7 @@ answering it.
 - GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
   Information Processing Systems*, 2015.
+- Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA*, 1992.
+- Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM SIGSOFT
+  Software Engineering Notes*, 1992.
+- Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.

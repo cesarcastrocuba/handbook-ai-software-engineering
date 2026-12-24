@@ -688,3 +688,6 @@ they were closed. Somebody would only have had to ask.
   in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
 - Mavin, A. et al. "Easy Approach to Requirements Syntax (EARS)". *IEEE International Requirements
   Engineering Conference*, 2009.
+- Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
+- Parnas, D. L. and Clements, P. C. "A Rational Design Process: How and Why to Fake It". *IEEE
+  Transactions on Software Engineering*, 1986.

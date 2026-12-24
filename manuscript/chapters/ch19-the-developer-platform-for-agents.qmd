@@ -667,3 +667,8 @@ minutes. "Let us take an hour."
 - Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package
   Hallucinations by Code Generating LLMs". *USENIX Security Symposium*, 2025.
 - OpenTelemetry. *Semantic Conventions for Generative AI Systems*. opentelemetry.io.
+- Greshake, K. et al. "Not What You've Signed Up For: Compromising Real-World LLM-Integrated
+  Applications with Indirect Prompt Injection". *AISec*, 2023.
+- Ladisa, P. et al. "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains". *IEEE
+  Symposium on Security and Privacy*, 2023.
+- Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.

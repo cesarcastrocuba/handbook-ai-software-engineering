@@ -712,3 +712,6 @@ title "My most productive colleague was me".
   Coding Agents on Software Development". *MSR*, 2026.
 - Hou, X. et al. "Large Language Models for Software Engineering: A Systematic Literature Review".
   *ACM Transactions on Software Engineering and Methodology*, 2024.
+- Fan, A. et al. "Large Language Models for Software Engineering: Survey and Open Problems". *ICSE,
+  Future of Software Engineering*, 2023.
+- Karpathy, A. "Software 2.0". 2017.

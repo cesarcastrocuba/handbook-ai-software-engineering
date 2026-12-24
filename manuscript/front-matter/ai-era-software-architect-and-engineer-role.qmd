@@ -1,0 +1,139 @@
+# The AI-Era Software Architect and Engineer Role {.unnumbered}
+
+For a long time, it was possible to describe the work of software engineers by its most visible
+part: they wrote code. The architects among them drew the lines between which the code was written.
+Both descriptions were always incomplete. Now they have become misleading. A growing part of the
+code is written by something that has no memory of yesterday and will not be there tomorrow. What
+remains with people is what was always the difficult part. Somebody must know what is needed, divide
+it sensibly, recognize whether the result is right and answer for it.
+
+This section describes how the two roles change and how they work together. It does not describe a
+new profession. Whoever was good at the old one has most of what is needed.
+
+## Responsibilities and Accountabilities
+
+::: {.rc2-list-group}
+1. **Intention.** Clarify with the business what is needed, and write it down so that people and
+   agents can build from it (Chapters 11 and 12).
+2. **Boundaries.** Decide where a model belongs, what it may see and do, and what stays in ordinary
+   code (Chapters 5, 7 and 8).
+3. **Proof.** Determine before the work how a result will be recognized as right, and build the
+   checks (Chapters 10 and 14).
+4. **Environment.** Shape repositories, instructions and tools so that good results become likely
+   (Chapters 13 and 19).
+5. **Judgement.** Read, question and approve changes according to their risk (Chapter 15).
+6. **Structure.** Keep the architecture coherent, through rules that a machine enforces and
+   decisions that people sign (Chapters 16 and 17).
+7. **Operation.** Understand what runs, find causes and restore the service, including without help
+   (Chapters 9 and 22).
+8. **Development of others.** Pass on experience, and arrange work so that people learn from it
+   (Chapters 22 and 23).
+:::
+
+The engineer is accountable for each change that carries their name, whoever or whatever has written
+it. The architect is accountable for the consequences of the structure and for the rules under which
+many can change it. Neither can pass this on to a tool. An agent cannot be called at night, and it
+does not remember the last time.
+
+## What Changes in the Daily Work
+
+| Activity | Before | Now |
+| :--- | :--- | :--- |
+| Writing code | The largest visible part of the day | Selected parts, by choice or for practice |
+| Clarifying and specifying | Often in passing, while writing | Before the work, in text and examples |
+| Testing | After the code, when time remains | Before the code, as part of the task |
+| Reviewing | A few changes, by colleagues who think alike | Many changes, by an author who cannot be asked |
+| Designing | Large decisions by few | Small decisions every day by everybody |
+| Tidying up | In passing, out of annoyance | Planned, since nobody is annoyed any more |
+| Learning | Through simple tasks | Through chosen tasks and explanations |
+
+: Shifts in the daily work
+
+Three habits help with the change. The first is to think for oneself for ten minutes before asking.
+The second is to state what would prove the opposite. The third is to stop when a result cannot be
+explained.
+
+## Working with Agents
+
+An agent is neither a colleague nor a simple tool. It behaves most like a very quick temporary
+worker with a great deal of general knowledge. It knows nothing about the company and wants to
+finish. Such a person needs a clear task, a tidy place of work, rules that do not depend on
+goodwill, and an acceptance of the result. They do not need praise, titles or a seat at the table
+where decisions are made.
+
+What can be handed over depends less on the difficulty of a task than on whether its result can be
+checked. A conversion of 300 tests is tedious and easy to check. A single threshold for suspicious
+payments is quickly written and can hardly be checked by anybody. The first is delegated, and the
+second is a decision (Sections 4.5 and 11.2).
+
+## Working with Other People
+
+The following table shows a typical allocation (R responsible, A accountable, C consulted, I
+informed).
+
+| Activity | Architect | Engineer | Product owner | Platform and security |
+| :--- | :--- | :--- | :--- | :--- |
+| Specification of a feature | C | R | A | I |
+| Boundary of a component with a model | A | R | C | C |
+| Prompts, tools and evaluation cases | C | A | C | I |
+| Repository instructions | C | A | I | C |
+| Dependency rules and exceptions | A | R | I | I |
+| Review of critical changes | R | A | I | C |
+| Environments and permissions of agents | C | C | I | A |
+| Choice of tools and models | C | C | I | A |
+| Measures and their use | R | C | C | C |
+
+: Typical allocation of activities
+
+**Product owners** can now try out ideas themselves with a prototype. This improves conversations.
+It also creates the expectation that the rest is almost finished. The honest explanation of the
+distance between a prototype and a product belongs to the role (Section 11.5).
+
+**The AI systems architect**, described in the *AI Systems Architecture Handbook*, supplies goals,
+limits and cases for components with models. The engineer returns what the code reveals about them.
+In small companies, this is one person.
+
+**Colleagues** remain the most important source of contradiction. An agent agrees too easily. Teams
+that only talk to agents become polite, quick and gradually wrong.
+
+## Competencies and Career Paths
+
+- **Clear language.** Whoever can write down a rule without ambiguity has the most useful skill of
+  these years.
+- **Suspicion.** Finding the missing case in a tidy result, and enjoying it.
+- **Design.** Seeing a whole that no single change shows.
+- **Foundations.** Data, concurrency, networks and operating systems, since the difficult errors
+  live there.
+- **Statistics for everyday use.** Rates, ranges, small samples, and the ability to say "we do not
+  know yet".
+- **Calm.** Working on the cause while everybody asks how much longer it will take.
+- **Generosity.** Explaining things to people who could also ask a machine.
+
+| Origin | Brings | Usually needs to develop |
+| :--- | :--- | :--- |
+| Experienced software engineering | Design, suspicion, operation | Delegating, writing before building |
+| Testing and quality | Doubt, cases, properties | Structure, building of tools |
+| Data science | Evaluation, experiments | Contracts, delivery, maintenance |
+| Product and business analysis | Language of the business, examples | Technical consequences, operation |
+| Recent studies | Curiosity, ease with new tools | Everything that needs consequences to learn |
+
+: Paths into the role
+
+There is no separate career for "AI engineers" that lasts. The knowledge spreads, as it did with
+databases and the web. What lasts is the combination of a field that one really understands and the
+ability to put new means at its service. Section 22.5 describes levels and interviews.
+
+## Anti-Patterns
+
+- **The forwarder.** Passes the task to the agent and its answer to the reviewer. Would not be
+  missed.
+- **The conductor.** Runs twelve agents at once and has read the result of none.
+- **The refuser.** Has tried it once, two years ago, and knows since then that it does not work.
+- **The believer.** Explains every failure by saying that the prompt was not good enough.
+- **The architect of instructions.** Writes 1,000 lines of rules for agents and not one check.
+- **The lonely expert.** Is the only one who understands the core, and secretly likes it.
+- **The accountant.** Reports a share of generated code each month, and nobody knows whether it
+  should rise.
+
+The roles are successful when a team can change its software quickly, on an ordinary Tuesday, and
+can still say why it works. The following chapters describe what this takes.

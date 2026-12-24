@@ -1,0 +1,214 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for building software in a time in which models have
+entered it from two sides. They are inside the product, as components that write, read and decide.
+And they sit beside the engineers, as assistants and agents that produce a growing part of the code.
+The two halves are usually treated in separate books. In daily work, they meet in the same
+repository, in the same pipeline and in the head of the same person. This book therefore treats them
+together.
+
+The central observation is simple. Producing text and code has become cheap. Saying what is
+intended, proving that a result is right and answering for it have not. Most of the methods in this
+book move effort to these three places. They are written for people who want to use the new tools
+with pleasure and still sleep well when they are on call.
+
+## Objectives
+
+The handbook aims to help software architects, engineers and technical leads:
+
+::: {.rc2-list-group}
+1. Understand how models and coding agents behave, and judge what the evidence says about their
+   effect.
+2. Design components with a model inside that have clear boundaries, contracts, limits and tests.
+3. Treat prompts, context, tools and evaluations as software artifacts with versions, owners and
+   reviews.
+4. Choose between assistance, conversation, delegation and specification-driven work for each task.
+5. Verify, review and own generated code at the speed at which it arises.
+6. Protect the architecture against erosion, and use agents to modernize what is old.
+7. Equip, measure and develop teams so that they become faster without losing their understanding.
+:::
+
+## Scope
+
+**In scope.** Behaviour and limits of models and coding agents, evidence and principles. Ports,
+prompts, structured output, tools, agent runtimes, quality attributes and evaluation in code.
+Delegation, specifications, repository instructions, verification and review. Architecture work,
+dependency rules, legacy systems and the platform on which agents run. Parallel agents, measurement,
+skills and adoption.
+
+**Out of scope.** The question of where an enterprise should use AI and under which rules, which the
+*Enterprise AI Governance Handbook* covers. The design of a complete AI system with retrieval,
+guardrails and operation, which the *AI Systems Architecture Handbook* covers. Secure delivery as a
+whole, which the *Secure Software Delivery Handbook* describes, with {SSD:10} on AI-assisted
+development. General software architecture, with {SW:25} as the bridge to this book. The training of
+models, comparisons of products and instructions for particular tools are also excluded, since they
+are outdated before a book is printed.
+
+## AI Software Engineering and the Three Trilogies
+
+This handbook is the third book of the third trilogy. The architecture trilogy decides what an
+organization builds. The security trilogy protects what was built. The AI trilogy follows the same
+descent, from the enterprise through the system to the code. Its subject is software that contains
+models or is written with them.
+
+|  | Enterprise AI governance | AI systems architecture | AI software engineering (this book) |
+| :--- | :--- | :--- | :--- |
+| Question | Where should AI be used, under which rules and on which foundations? | How is one AI system designed so that it is useful and safe? | How is software built with models and with coding agents? |
+| Time horizon | Quarters to years | Weeks to months | Hours to iterations |
+| Typical artifacts | Strategy, portfolio, inventory, assessments, board report | Architecture description, evaluation plan, threat model, release bundle | Code, prompts, tests, evaluation suites, agent instructions |
+| Primary readers | Enterprise architects, executives, risk and audit | Solutions and AI architects, product owners | Engineers, team leads, platform teams |
+
+: The three books of the AI trilogy
+
+The books meet at seams. From the first book come the permitted providers, the classes of data and
+the duties of the enterprise. From the second come goals, thresholds, limits and cases. This book
+turns them into code, tests and checks, and returns costs, incidents and experience. Appendix C.10
+lists the seams.
+
+One part has no counterpart in the other two books. Software that is written with agents may contain
+no model at all. A payment service from a conventional world is also concerned, as soon as an agent
+changes it.
+
+## Audience and Prerequisites
+
+The primary readers are software architects, engineers and technical leads. Engineering managers use
+the last part to shape teams and measures. Platform and security engineers find the chapters on
+environments, permissions and supply chains.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| Software architect | Boundaries, rules, decisions, erosion | The role; Chapters 5, 16 and 17 |
+| Engineer building features with models | Components, prompts, tools, tests | Chapters 5–10 |
+| Engineer working with agents | Tasks, specifications, verification, review | Chapters 2 and 11–15 |
+| Technical lead | Ways of working in the team | Chapters 4, 11, 15 and 20 |
+| Platform engineer | Environments, permissions, cost | Chapters 13, 19 and 20 |
+| Security engineer | Risks of generated code and of agents | Sections 8.3 and 15.4; Chapter 19 |
+| Engineer responsible for old systems | Understanding, migration, replacement | Chapter 18 |
+| Engineering manager | Impact, skills, adoption | Chapters 3 and 21–23 |
+| Product owner | Specifications and what can be delegated | Chapters 11 and 12 |
+| Person starting in the profession | What to learn and how | Chapters 2 and 14; Section 22.3 |
+
+: The handbook as a reference for each role and reader
+
+Readers should have experience in software development: version control, automated tests, pipelines
+and reviews. Knowledge of machine learning is not required. The code examples use Python because
+many people can read it. The ideas do not depend on the language. Special terms are explained where
+they first appear and listed in the glossary (Appendix H).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — Foundations | 1–4 | What has changed, what is known, and what do we stand for? |
+| II — Designing Model-Backed Software | 5–10 | How is a component built that has a model inside? |
+| III — Agentic Development Methods | 11–15 | How is software written with agents and still trusted? |
+| IV — Guarding the Architecture | 16–19 | How does the structure survive the new speed? |
+| V — Teams, Measurement and Evolution | 20–23 | How do people work, learn and improve in this setting? |
+
+: Parts of the handbook
+
+- **The AI-Era Software Architect and Engineer Role** describes how the work of both changes.
+- **Part I (Chapters 1–4)** covers foundations, the behaviour of models and agents, the evidence,
+  and principles.
+- **Part II (Chapters 5–10)** covers boundaries, prompts and context, output and tools. It continues
+  with agent runtimes, quality attributes and evaluation in code.
+- **Part III (Chapters 11–15)** covers delegation, specifications, context for repositories,
+  verification and review.
+- **Part IV (Chapters 16–19)** covers architecture work with agents, rules against erosion, legacy
+  systems and the platform.
+- **Part V (Chapters 20–23)** covers parallel agents, measurement, teams and skills, and adoption.
+- **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
+  canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H**
+  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary.
+  **References** list the sources.
+
+Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
+sections are made of units that say what a concept is, what it is for, what it includes and why it
+is needed. Each section adds an example, a common pitfall and a decision table. A worked example
+with a failure, a review checklist, a chapter review and further reading close the chapter.
+
+## How to Use This Handbook
+
+Rows follow the reading sequence of the handbook.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Explain to others what has changed | Chapter 1 |
+| Predict where an agent will fail | Chapter 2 |
+| Judge a claim about productivity | Chapters 3 and 21 |
+| Write one page on what is allowed | Chapter 4 |
+| Keep a supplier's library out of your code | Chapter 5 |
+| Shorten a prompt that nobody understands | Chapter 6 |
+| Give a model tools for an existing system | Chapter 7 |
+| Build a process that runs for days | Chapter 8 |
+| Make a component faster or cheaper | Chapter 9 |
+| Stop harmful prompt changes automatically | Chapter 10 |
+| Decide what to delegate today | Chapter 11 |
+| Describe a feature so that others can build it | Chapter 12 |
+| Improve the results of agents in a repository | Chapters 13 and 14 |
+| Clear a queue of unread pull requests | Chapter 15 |
+| Compare options for an architecture | Chapter 16 |
+| Stop the structure from decaying | Chapter 17 |
+| Replace an old module | Chapter 18 |
+| Run agents safely | Chapter 19 |
+| Use several agents at the same time | Chapter 20 |
+| Answer the question about the benefit | Chapter 21 |
+| Help beginners to learn, and others not to forget | Chapter 22 |
+| Plan the introduction for a whole company | Chapter 23 |
+| Review a component, a repository or a practice | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold.
+*Should* marks a recommended default that may be overridden with a recorded reason. *May* marks an
+option.
+
+**Model, component and agent.** A model produces text from text. A component is software with a
+defined interface, with or without a model inside. A coding agent is a program that uses a model in
+a loop in order to change software. An assistant in the product is always called by its name, such
+as the order assistant.
+
+**Numbers.** All figures of the reference scenario are illustrative. They show how to reason and
+must be measured again in each team. Figures from research are cited with their source and, where it
+matters, with their limits. Several studies come from companies that sell the products studied. The
+text says so where it affects the reading.
+
+**Code.** Examples are shortened. They show a structure and are not meant for copying into
+production. Names in `this font` are taken from the code of the reference scenario.
+
+**Products.** Tools, protocols and products are named as labelled examples. The handbook endorses no
+supplier.
+
+**Cross-references.** References such as "Section 6.2" point within this handbook. References to the
+books of the other trilogies name the book and link to the exact section in its published edition.
+References to the sibling AI books name the book and the topic it continues.
+
+**Sources.** Each chapter lists its further reading. The References bring all sources together.
+
+## Reference Scenario
+
+All handbooks of the three trilogies use the same organization. It is a fictitious, mid-size
+omnichannel retailer, described in the *Enterprise Architecture Handbook*. For this book, the
+following assumptions matter:
+
+- The retailer sells through about 180 own stores, a web shop, a mobile app and a marketplace, in
+  nine countries of Europe.
+- 320 engineers build and operate its software. The checkout is the centre of this book. 38
+  engineers in five teams look after 40 repositories there. The teams are responsible for cart,
+  ordering, pricing, payment and fulfilment. A storefront team and a platform team work closely with
+  them.
+- One component has a model inside and accompanies Part II: the order assistant. It answers
+  questions on orders in the web shop and changes addresses or creates returns within limits. The
+  *AI Systems Architecture Handbook* describes the system around it.
+- Coding agents have been in use for some time. At the beginning, there are several tools, eleven
+  instruction files and no common idea of what is allowed.
+
+Each chapter develops one step in this environment and shows at least one failure. The failures are
+not decoration. Most of the rules in this book were derived from one. Appendix A assembles the
+examples into cases and lists the canonical facts.

@@ -693,3 +693,7 @@ it. The button still exists. It has been renamed "Measure more".
 - Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
 - Luo, Q. et al. "An Empirical Analysis of Flaky Tests". *FSE*, 2014.
 - Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.
+- Freeman, S. and Pryce, N. *Growing Object-Oriented Software, Guided by Tests*. Addison-Wesley,
+  2009.
+- Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
+- Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.

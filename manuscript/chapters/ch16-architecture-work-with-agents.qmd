@@ -651,3 +651,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
   AI Systems*. Addison-Wesley, 2023.
 - Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard Parts*.
   O'Reilly Media, 2021.
+- Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
+- Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
+  2005.
+- Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.

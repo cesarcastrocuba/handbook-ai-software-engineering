@@ -679,3 +679,5 @@ there are more than two, the build is red.
   Science Review*, 2024.
 - OpenTelemetry. *Semantic Conventions for Generative AI*. Development status, 2026.
 - Beyer, B. et al. *Site Reliability Engineering*. O'Reilly Media, 2016.
+- Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
+- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly Media, 2022.
