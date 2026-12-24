@@ -5,6 +5,7 @@ chapters:
   - chapters/ch02-how-models-and-coding-agents-behave.qmd
   - chapters/ch03-what-the-evidence-says.qmd
   - chapters/ch04-principles-and-an-engineering-ai-stance.qmd
+  - chapters/ch05-model-backed-components-and-boundaries.qmd
 back: []
 appendices: []
 references: []
