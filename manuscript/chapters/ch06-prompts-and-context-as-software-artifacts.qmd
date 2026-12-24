@@ -11,9 +11,9 @@ everything continues to run, only a little differently. Perhaps this is why prom
 carelessly. They stand in strings, tables and dashboards, are changed on a Friday afternoon and are
 signed by nobody. This chapter treats them as what they are: source code in a language with weak
 guarantees. It gives them a home in the repository, a structure and an owner. It shows how code
-assembles the rest of the context, when optimization by a tool is worthwhile, and how a change to a
-prompt is reviewed. The closing case takes a prompt of 600 lines apart. Reuse, that old virtue,
-causes the damage there.
+assembles the rest of the context and when optimization by a tool is worthwhile. It also shows how a
+change to a prompt is reviewed. The closing case takes a prompt of 600 lines apart. Reuse, that old
+virtue, causes the damage there.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Prompts have grown, and nobody dares to delete a sentence.
@@ -83,8 +83,8 @@ version. The same steps apply as for code: review, evaluation, gradual release, 
 long as it creates a pull request. An editor that writes directly into production is not.
 
 **Why it is needed.** Specialists want to correct texts without waiting for a release. This is
-reasonable. If the path through the repository takes a day, a second path arises, and it is a text
-field in an administration page with a button called "Save".
+reasonable. If the path through the repository takes a day, a second path arises. It is a text field
+in an administration page with a button called "Save".
 
 ### 6.1.4 Traceability of Every Answer
 
@@ -589,12 +589,12 @@ Decide on the depth of review for a prompt change.
 
 ## 6.6 Worked Example — Refactoring a Six-Hundred-Line Prompt {#sec-refactoring-prompt}
 
-**Context and constraints.** In two years, the prompt of the order assistant had grown to 600 lines,
-after it had first been cut down and then extended by three teams. It covered orders, returns,
-deliveries, complaints and gift cards. Five people had left traces in it. It contained 31 rules
-about returns, some of them twice. Each call cost 9,000 tokens before the customer had said
-anything. A change in one place regularly altered another one. The assistant could not be switched
-off, as it handled 11,000 conversations a week.
+**Context and constraints.** In two years, the prompt of the order assistant had grown to 600 lines.
+It had first been cut down and then extended by three teams. It covered orders, returns, deliveries,
+complaints and gift cards. Five people had left traces in it. It contained 31 rules about returns,
+some of them twice. Each call cost 9,000 tokens before the customer had said anything. A change in
+one place regularly altered another one. The assistant could not be switched off, as it handled
+11,000 conversations a week.
 
 **Alternatives considered.** Three ways were discussed.
 
@@ -703,3 +703,6 @@ For the address check, the answer was simple. Its prompt has no tone at all toda
   and Applications". arXiv 2402.07927, 2024.
 - Liu, N. F. et al. "Lost in the Middle: How Language Models Use Long Contexts". *Transactions of
   the Association for Computational Linguistics*, 2024.
+- Brown, T. B. et al. "Language Models Are Few-Shot Learners". *NeurIPS*, 2020.
+- White, J. et al. "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT". arXiv
+  2302.11382, 2023.

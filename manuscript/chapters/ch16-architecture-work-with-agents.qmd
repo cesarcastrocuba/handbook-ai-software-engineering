@@ -5,9 +5,9 @@ profile: standard
 
 # 16. Architecture Work with Agents {#sec-architecture-work-agents}
 
-An architect asks a model for three options for a cache and receives three within a minute, neatly
-compared in a table with ticks and crosses. In the past, this took a week. Is the decision now
-better? It is faster, that much is certain. The week, however, contained something that did not
+An architect asks a model for three options for a cache and receives three within a minute. They are
+neatly compared in a table with ticks and crosses. In the past, this took a week. Is the decision
+now better? It is faster, that much is certain. The week, however, contained something that did not
 appear in the result: the conversation with operations, the look at the real load, and the quiet
 doubt on Thursday evening. This chapter asks which parts of architectural work agents improve and
 which they merely make faster. They are excellent partners for exploring, contradicting and
@@ -179,8 +179,8 @@ arrived at the number.
 **Purpose.** It allows the decision to be reassessed later.
 
 **What it includes.** "Two of our engineers know this product." "The licence is already paid for."
-"We wanted to be ready before the peak season." Such sentences are missing from generated records,
-because they do not appear in the material and sound less noble. They are the most valuable for the
+"We wanted to be ready before the peak season." Such sentences are missing from generated records.
+They do not appear in the material, and they sound less noble. They are the most valuable for the
 reader in two years. If the reason no longer applies, the decision is open again.
 
 **Why it is needed.** Generated reasons are always good ones: scalability, maintainability,
@@ -651,3 +651,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
   AI Systems*. Addison-Wesley, 2023.
 - Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard Parts*.
   O'Reilly Media, 2021.
+- Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
+- Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
+  2005.
+- Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.

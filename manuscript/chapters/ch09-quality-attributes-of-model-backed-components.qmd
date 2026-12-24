@@ -536,10 +536,10 @@ begins.
 **Purpose.** They protect attention.
 
 **What it includes.** Few alerts: outcomes fall below a goal, cost per hour rises above a limit,
-fallback active for more than an hour, unknown values in a contract, rate of reuse collapses. Each
-has a short instruction. Fluctuations in quality are not a matter for the night. They belong in the
-daily overview, because nobody corrects a prompt sensibly at three in the morning. {SW:20.3}
-describes goals for components.
+fallback active for more than an hour. Others are unknown values in a contract and a collapse in the
+rate of reuse. Each has a short instruction. Fluctuations in quality are not a matter for the night.
+They belong in the daily overview, because nobody corrects a prompt sensibly at three in the
+morning. {SW:20.3} describes goals for components.
 
 **Why it is needed.** A model produces variation, and every naive alert reacts to it. After three
 weeks, everybody has muted the channel. The one important message then arrives in good company.
@@ -679,3 +679,5 @@ there are more than two, the build is red.
   Science Review*, 2024.
 - OpenTelemetry. *Semantic Conventions for Generative AI*. Development status, 2026.
 - Beyer, B. et al. *Site Reliability Engineering*. O'Reilly Media, 2016.
+- Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
+- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly Media, 2022.

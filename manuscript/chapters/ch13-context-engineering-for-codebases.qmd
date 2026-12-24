@@ -11,9 +11,9 @@ and the folder `old` is not. They do not know that the test database has to be s
 evening, they forget everything, and tomorrow they arrive for the first time again. What would you
 put on their desk? This is the question behind context engineering for codebases. This chapter looks
 for an answer, and it is shorter than most people expect. It treats the famous file with
-instructions, the documentation behind it, the structure of the code, which is the best context of
-all, and reusable skills. It ends with the maintenance that is always forgotten. In the closing
-case, a file does precisely what it was built for. It was only no longer true.
+instructions, the documentation behind it and reusable skills. It also treats the structure of the
+code, which is the best context of all. It ends with the maintenance that is always forgotten. In
+the closing case, a file does precisely what it was built for. It was only no longer true.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Agents repeatedly do the same thing wrong in a repository.
@@ -207,8 +207,8 @@ are replaced. {SW:8.2} introduces the ubiquitous language. The search by words i
 most important tools of an agent, and it finds what is called by its name.
 
 **Why it is needed.** In the ticket it says "voucher", in the code `coupon`, in the database
-`gift_code`, and `voucher` exists as well and means something else. People learned this in their
-first year. An agent makes a change in the wrong place and tests it thoroughly.
+`gift_code`. A `voucher` exists as well and means something else. People learned this in their first
+year. An agent makes a change in the wrong place and tests it thoroughly.
 
 ### 13.2.5 Up to Date or Gone
 
@@ -689,3 +689,5 @@ have 74.
 - OpenAI. "Harness Engineering: Leveraging Codex in an Agent-First World". 2026.
 - OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
 - Gentle, A. *Docs Like Code*. Just Write Click, 2017.
+- Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
+- Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.

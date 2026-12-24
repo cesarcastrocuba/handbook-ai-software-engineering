@@ -541,10 +541,10 @@ Decide what happens when somebody wants to use a figure as a target.
 
 ## 21.6 Worked Example — A Dashboard for Five Teams {#sec-dashboard-five-teams}
 
-**Context and constraints.** After a year with agents, the CTO wanted to know whether the investment
-of 170,000 euros was worthwhile and whether other areas should follow. The five checkout teams had
-different ways of working. There were data from the source control, the pipeline and the platform.
-The works council demanded a written agreement. The board wanted an answer in ten weeks.
+**Context and constraints.** After a year with agents, the CTO had two questions. Was the investment
+of 170,000 euros worthwhile, and should other areas follow? The five checkout teams had different
+ways of working. There were data from the source control, the pipeline and the platform. The works
+council demanded a written agreement. The board wanted an answer in ten weeks.
 
 **Alternatives considered.** The architect, together with one person from each team, examined three
 proposals.
@@ -649,3 +649,9 @@ count this."
   of Software Engineering*. Wiley, 1994.
 - Peng, S. et al. "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot". arXiv
   2302.06590, 2023.
+- Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.
+- Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
+  1997.
+- Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*. Apress,
+  2019.
+- Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.

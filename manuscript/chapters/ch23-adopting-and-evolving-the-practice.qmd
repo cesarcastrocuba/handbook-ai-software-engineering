@@ -446,7 +446,7 @@ intervening.
 
 **Purpose.** It shifts the task of people further towards the beginning and the end.
 
-**What it includes.** METR observed that the length of tasks which models complete with 50% success
+**What it includes.** METR observed the length of tasks which models complete with 50% success. It
 doubled about every seven months, in the data up to early 2025. The authors themselves point out the
 limits: other tasks, other people, half of the attempts fail. If the trend holds, specifications and
 checks for days of work become necessary. The preparation is the same as today, only more thorough.
@@ -493,8 +493,8 @@ presented.
 
 **Purpose.** It decides how well people keep control.
 
-**What it includes.** From the chat to the task board, from the difference in lines to the
-description of behaviour, from the individual result to the overview of many. Open questions: how
+**What it includes.** From the chat to the task board, and from the difference in lines to the
+description of behaviour. From the individual result to the overview of many. Open questions: how
 does one show uncertainty? How does somebody understand ten results in an hour? Good interfaces will
 make it easy to see what was not checked. Try out new ones by whether errors are found and not by
 whether they please.
@@ -517,8 +517,8 @@ They would have been good advice before it, too.
 was coming to an end. Each time, more people needed more software. Whether this will be so again is
 not certain. That somebody must know what it is for, however, is.
 
-**Example.** At the end of the year, the head of engineering asked the teams what they would keep if
-they had to give up all the AI tools tomorrow. The answers were remarkably similar: the
+**Example.** At the end of the year, the head of engineering asked the teams a question. What would
+they keep if they had to give up all the AI tools tomorrow? The answers were remarkably similar: the
 specifications with examples, the tests, the rules in the pipeline, the glossary, the exercise on
 Wednesdays. "So everything that we should have done before," she summed up. Nobody contradicted.
 "But we didn't," someone at the back said.
@@ -554,8 +554,8 @@ undisturbed. The head of engineering wanted a plan that could be changed without
 | Every team by itself | Freedom | Rejected: 34 times the same errors |
 | Waves with conditions, accompanied by people from the checkout | Learning between the waves | Chosen |
 
-**Outcome.** The plan had four waves and, for each one, conditions instead of only dates. Six
-engineers from the checkout accompanied for four weeks at a time.
+**Outcome.** The plan had a preparation, three waves and an evaluation, with conditions instead of
+only dates. Six engineers from the checkout accompanied for four weeks at a time.
 
 | Months | Content | Condition for the next step |
 | :--- | :--- | :--- |
@@ -581,11 +581,11 @@ accompanying engineers adapted the instructions, each in a different way. Two te
 stage one. In the community, there was talk of "AI fatigue".
 
 After three weeks, a multiplier in the merchandise team compared two runs for the same task from the
-records, one from June and one from July. The model had a different name. The provider had set a new
-version as the default on the ninth of the month and had announced it properly, by e-mail and in the
-release notes. The mail had gone to a collective address. The tool was configured with "latest" for
-22 teams, as this was the default of the installation script. The script came from the checkout.
-There, somebody had later changed the setting, but nobody had thought of the script.
+records. One was from June and one from July. The model had a different name. The provider had set a
+new version as the default on the ninth of the month. It had announced this properly, by e-mail and
+in the release notes. The mail had gone to a collective address. The tool was configured with
+"latest" for 22 teams, as this was the default of the installation script. The script came from the
+checkout. There, somebody had later changed the setting, but nobody had thought of the script.
 
 The new version was not worse. It was better, as it turned out in the end. However, it followed
 instructions more literally and interpreted "Leave the code cleaner than you found it" as a
@@ -647,3 +647,6 @@ This is perhaps the shortest summary of this book.
 - Linux Foundation, Agentic AI Foundation. *AGENTS.md*. agents.md.
 - Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
   O'Reilly Media, 2022.
+- Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
+- Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard
+  Business School Press, 2002.

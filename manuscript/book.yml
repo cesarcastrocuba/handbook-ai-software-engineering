@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/ai-era-software-architect-and-engineer-role.qmd
 chapters:
   - chapters/ch01-ai-software-engineering-foundations.qmd
   - chapters/ch02-how-models-and-coding-agents-behave.qmd
@@ -24,6 +27,16 @@ chapters:
   - chapters/ch21-measuring-impact-and-economics.qmd
   - chapters/ch22-teams-skills-and-careers.qmd
   - chapters/ch23-adopting-and-evolving-the-practice.qmd
-back: []
-appendices: []
-references: []
+back:
+  - back-matter/conclusions.qmd
+appendices:
+  - appendices/appendix-a-worked-engineering-cases.qmd
+  - appendices/appendix-b-artifact-templates.qmd
+  - appendices/appendix-c-reference-models-and-viewpoints.qmd
+  - appendices/appendix-d-review-checklist.qmd
+  - appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-and-specifications.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

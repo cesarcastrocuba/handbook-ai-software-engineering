@@ -117,7 +117,7 @@ It has become noticeably quieter, and at first, everybody finds that pleasant.
 
 **Example.** The payment team counted the questions that were asked in its channel. Before the
 introduction, there were 60 a week and a year later 14. "We were proud," the team lead said, "of
-being so independent." Then somebody left, and it turned out that three people had solved the same
+being so independent." Then somebody left. It turned out that three people had solved the same
 problem with three different agents, in three ways. Since then, there has been a quarter of an hour
 on Wednesdays: "What did you ask your agent this week that you would once have asked us?"
 
@@ -182,8 +182,8 @@ against each other.
 
 **What it includes.** Boundaries, contracts, data flows, failure cases, trade-offs, as in Chapter
 16. It becomes important earlier in a career, because even beginners now commission larger parts. It
-is trained by proposals of one's own before asking, by records and by looking back at decisions.
-Books help, and consequences help more.
+    is trained by proposals of one's own before asking, by records and by looking back at decisions.
+    Books help, and consequences help more.
 
 **Why it is needed.** Whoever wrote ten classes a week used to feel bad design in their own fingers.
 Whoever has a hundred written feels nothing. The feedback must now be sought.
@@ -664,3 +664,8 @@ line. Everybody else had the agent summarize it.
   working paper 24-013, 2023.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate*. IT Revolution, 2018.
+- Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. "The Role of Deliberate Practice in the
+  Acquisition of Expert Performance". *Psychological Review*, 1993.
+- Parasuraman, R. and Manzey, D. H. "Complacency and Bias in Human Use of Automation: An Attentional
+  Integration". *Human Factors*, 2010.
+- Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.

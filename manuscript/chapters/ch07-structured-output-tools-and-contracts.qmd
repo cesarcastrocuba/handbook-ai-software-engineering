@@ -282,8 +282,8 @@ or loaded when required.
 
 **Why it is needed.** It is tempting to generate a tool for every endpoint. In an hour, there are
 90. The model must now know the internal architecture, including the endpoint that is called
-`v2_final` and does something different. {SW:12} describes interfaces for developers. A model is a
-caller of a different kind: it reads everything anew each time and has no colleague to ask.
+    `v2_final` and does something different. {SW:12} describes interfaces for developers. A model is
+    a caller of a different kind: it reads everything anew each time and has no colleague to ask.
 
 ### 7.3.2 Names, Descriptions and Parameters
 
@@ -707,3 +707,7 @@ arrive at the other end as "unknown". The engineers have grown fond of it.
 - Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
 - Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *NeurIPS*,
   2023.
+- Geewax, J. J. *API Design Patterns*. Manning, 2021.
+- Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
+- Tam, Z. R. et al. "Let Me Speak Freely? A Study on the Impact of Format Restrictions on
+  Performance of Large Language Models". *EMNLP Industry Track*, 2024.

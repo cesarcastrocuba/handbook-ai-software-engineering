@@ -10,10 +10,11 @@ about it for longer than the one who was reading it. The review was a second loo
 somebody had already understood. With generated code, this condition is gone. Sometimes the reviewer
 is the first human being ever to look at a line. They have been given a quarter of an hour for
 something that nobody has thought through, and there are eleven more in the queue. This chapter asks
-how a review can still be worth something under these conditions. It treats the flood, the question
-of what a person should look at, the help and the noise from machines, and the special weaknesses of
-generated code. It ends with ownership, because code that nobody understands belongs to nobody. The
-closing case is about four minutes and a library with a very sensible name.
+how a review can still be worth something under these conditions. It treats the flood and the
+question of what a person should look at. It continues with the help and the noise from machines,
+and the special weaknesses of generated code. It ends with ownership, because code that nobody
+understands belongs to nobody. The closing case is about four minutes and a library with a very
+sensible name.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Pull requests pile up, or are approved faster than they can be read.
@@ -95,8 +96,8 @@ alone. Each class has a rule for who, how deeply and by when. The assignment its
 intervals with a sample.
 
 **Why it is needed.** Without classes, everything is treated the same, namely as normal. The change
-to the colour of a button waits as long as the one to the calculation of refunds, and both receive
-the same friendly glance.
+to the colour of a button waits as long as the one to the calculation of refunds. Both receive the
+same friendly glance.
 
 ### 15.1.5 Time for Reviews
 
@@ -675,3 +676,7 @@ they had scrolled back up.
   Hallucinations by Code Generating LLMs". *USENIX Security*, 2025.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
+- Naur, P. "Programming as Theory Building". *Microprocessing and Microprogramming*, 1985.
+- McIntosh, S. et al. "The Impact of Code Review Coverage and Code Review Participation on Software
+  Quality". *MSR*, 2014.
+- OWASP. *Application Security Verification Standard*, version 5.0. 2025.

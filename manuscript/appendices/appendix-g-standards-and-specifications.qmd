@@ -1,0 +1,128 @@
+# Appendix G — Standards, Specifications and Frameworks
+
+This appendix brings together the standards, specifications, laws and frameworks that matter for
+building software with models and with coding agents. Each entry gives the edition on which the text
+relies, its use and the chapters to which it belongs. Some entries are not discussed in a chapter
+and complete the picture. The References give the full details of the sources that the chapters
+recommend.
+
+**How to read the catalogue.** *Laws* bind, within their scope. *Standards* describe requirements or
+guidance that can be adopted. *Specifications* define protocols and formats. *Frameworks and
+catalogues* help to ask complete questions. None of them replaces a test in your own repository.
+
+**Editions.** The state is December 2026. Specifications in development are marked. Check the
+current edition before you rely on a field name, a clause or a date.
+
+## G.1 Protocols and Formats
+
+| Specification | Issuer and edition | Use in development | See |
+| :--- | :--- | :--- | :--- |
+| Model Context Protocol | Agentic AI Foundation, version 2026-07-28 | Offering tools and data to applications and coding agents | 7, 19 |
+| AGENTS.md | Agentic AI Foundation, open format | Instructions for agents in a repository | 13, 23 |
+| Agent Skills | Open specification, agentskills.io | Reusable procedures that are loaded when needed | 13, 19 |
+| JSON Schema | Draft 2020-12 | Form of outputs and tool parameters | 7 |
+| OpenAPI Specification | OpenAPI Initiative, version 3.1 or later | Description of interfaces, comparison of versions | 7, 17 |
+| CloudEvents | Cloud Native Computing Foundation, version 1.0 | Common envelope for events | 11, 17 |
+| Trace Context | W3C Recommendation, 2021 | One trace across services and agents | 9 |
+| Semantic conventions for generative AI | OpenTelemetry; status Development | Names of fields for calls, tools and agents | 9, 19 |
+| MADR | Markdown Architectural Decision Records, version 4.0.0 | Form of a decision record | 16 |
+| Conventional Commits | Version 1.0.0 | Machine-readable kinds of changes | 15, 20 |
+| Semantic Versioning | Version 2.0.0 | Promise on the compatibility of a version | 7, 20 |
+
+: Protocols and formats
+
+## G.2 Secure Development and Supply Chain
+
+| Reference | Issuer and edition | Use in development | See |
+| :--- | :--- | :--- | :--- |
+| Secure Software Development Framework | NIST SP 800-218, version 1.1, 2022 | Practices for secure development in general | 4, 15 |
+| SSDF Community Profile for generative AI | NIST SP 800-218A, 2024 | Additions for the development of AI models and systems | 4 |
+| SLSA | OpenSSF, version 1.2, 2025 | Integrity of builds and sources | 19 |
+| Guide for AI code assistant instructions | OpenSSF, 2025 | Security in instruction files | 4, 13 |
+| Application Security Verification Standard | OWASP, version 5.0, 2025 | Requirements that a review can check | 15 |
+| Top 10 for LLM Applications | OWASP, edition 2026 | Common weaknesses of components with a model | 7 |
+| Top 10 for Agentic Applications | OWASP, for 2026 | Common weaknesses of agents, including coding agents | 8, 19 |
+| SPDX and CycloneDX | SPDX 3.0, 2024; OWASP Foundation | Inventory of components | 19 |
+
+: References on secure development
+
+The *Secure Software Delivery Handbook* treats these references in depth. {SSD:10} covers
+development with AI.
+
+## G.3 Quality, Requirements and Architecture
+
+| Reference | Issuer and edition | Use in development | See |
+| :--- | :--- | :--- | :--- |
+| ISO/IEC 25010 | ISO/IEC, 2023 | Names of quality attributes | 9 |
+| ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 9, 10 |
+| ISO/IEC/IEEE 29148 | ISO/IEC/IEEE, 2018 | Properties of good requirements | 12 |
+| EARS | Mavin and others, 2009 | Simple forms of sentences for requirements | 12 |
+| ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 16 |
+| C4 model | Brown, c4model.com | Levels of architecture diagrams | 16 |
+| ISO/IEC/IEEE 29119 | ISO/IEC/IEEE, several parts | Terms and documents of testing | 10, 14 |
+| ISO/IEC TS 42119-2 | ISO/IEC, 2025 | Overview of testing AI systems | 10 |
+
+: References on quality, requirements and architecture
+
+## G.4 Laws
+
+Which duties apply to a company and from when is a question for the legal function. The *Enterprise
+AI Governance Handbook* treats the AI Act in detail.
+
+| Law | Edition | Consequence for development | See |
+| :--- | :--- | :--- | :--- |
+| Product liability | Directive (EU) 2024/2853 | Software is a product; missing updates can be a defect | 4 |
+| Cyber Resilience Act | Regulation (EU) 2024/2847 | Security over the life of products with digital elements | 4, 19 |
+| AI Act | Regulation (EU) 2024/1689, amended by (EU) 2026/1744 | Duties for systems that contain models, according to their use | 4, 5 |
+| General Data Protection Regulation | Regulation (EU) 2016/679 | Personal data in prompts, logs, cases and test data | 4, 9, 10 |
+| Copyright in the digital single market | Directive (EU) 2019/790 | Text and data mining, reservation of rights | 4 |
+
+: Laws with consequences for development
+
+Employee representatives have rights in several countries when tools could monitor behaviour or
+performance. This concerns records of agent runs and dashboards (Sections 19.5 and 21.5).
+
+## G.5 Delivery, Teams and Measurement
+
+| Reference | Issuer and edition | Use in development | See |
+| :--- | :--- | :--- | :--- |
+| DORA measures | DORA, Google Cloud, state of 2025 | Speed and stability of delivery | 21 |
+| AI Capabilities Model | DORA, 2025 | Conditions under which AI helps | 4, 23 |
+| SPACE | Forsgren and others, 2021 | Several dimensions of productivity | 21 |
+| DevEx | Noda and others, 2023 | Feedback, cognitive load and flow | 21 |
+| Goal Question Metric | Basili and others, 1994 | From the goal to the figure | 21 |
+| Team Topologies | Skelton and Pais, 2nd edition, 2025 | Kinds of teams, cognitive load | 19, 22 |
+| Technology Radar | Thoughtworks, volume 34, 2026 | Opinion on techniques and tools, as a labelled example | 11, 20 |
+
+: References on delivery, teams and measurement
+
+## G.6 Benchmarks
+
+Benchmarks are neither standards nor frameworks. They are listed here because they are quoted as if
+they were (Section 2.5).
+
+| Benchmark | What it measures | Reservation | See |
+| :--- | :--- | :--- | :--- |
+| HumanEval | Small functions with tests | Saturated; tasks are widely known | 2 |
+| SWE-bench and variants | Corrections in open source projects | Contamination and faulty tests are documented | 2 |
+| Time horizon (METR) | Length of tasks solved with a certain probability | Half of the attempts fail at the 50% value | 2, 23 |
+| Your own tasks | What matters to you | Must stay private and be renewed | 2, 23 |
+
+: Benchmarks and their reservations
+
+## G.7 Keeping the Catalogue Current
+
+**Prefer open formats.** Instructions, skills and connections in open formats survive a change of
+tool (Section 23.4.3).
+
+**Put a layer in between.** Names of fields and versions of protocols change faster than code. An
+own name inside and a translation in the adapter limit each change to one place (Section 5.2).
+
+**Read the status.** A specification in development may rename a field next month. A draft is not a
+standard.
+
+**Treat a new version as a change.** It passes through the same tests and cases as a new model
+(Section 23.4).
+
+**Give each study a date.** Results on productivity describe tools that may no longer exist. Quote
+the year, the participants and the range (Section 3.1).
