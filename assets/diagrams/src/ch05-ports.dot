@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- d [label="Order domain:\nask, answer, hand over"]; p [class="focal", label="Port:\nAnswerOrderQuestion"]; a [label="Adapter for\nsupplier A"]; b [label="Adapter for\nsupplier B"]; t [label="Test adapter:\nrecorded and\nfixed answers"]; m [label="Model"]; n [label="Model"]; d -> p; p -> a -> m; p -> b -> n; p -> t;
+ d [label="Order domain:\nask, answer, hand over"]; p [class="focal", label="Port:\nOrderAnswers"]; a [label="Adapter for\nsupplier A"]; b [label="Adapter for\nsupplier B"]; t [label="Test adapter:\nrecorded and\nfixed answers"]; m [label="Model"]; n [label="Model"]; d -> p; p -> a -> m; p -> b -> n; p -> t;
 }

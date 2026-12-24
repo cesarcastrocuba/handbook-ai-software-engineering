@@ -62,7 +62,7 @@ effect is lost or postponed, because something else becomes the bottleneck. A st
 little about teams. For every figure, state the level.
 
 **Why it is needed.** Fifty-five per cent faster for a task in a laboratory becomes "55% more
-productive" on a slide. Between the two lie four levels, three queues and a holiday period.
+productive" on a slide. Between the two lie three levels, several queues and a holiday period.
 
 ### 21.1.3 The State Before
 
@@ -161,7 +161,8 @@ construction, review, delivery.
 **Purpose.** It reveals where a gain disappears.
 
 **What it includes.** For the checkout, before: 11 days from commission to delivery, of which 2.5
-were for writing. If writing takes half the time, nearly ten days remain. The greatest part was
+were for writing. This must not be compared with DORA's figure, which covers only the part from
+commit to production. If writing takes half the time, nearly ten days remain. The greatest part was
 waiting: for clarification, for review, for a time slot. Measure with timestamps from existing
 tools. Improve the longest wait first. Often, it has nothing to do with AI.
 
@@ -206,7 +207,7 @@ statistics, this team is the most productive one.
 **What it includes.** Lines of code. Number of commits or pull requests. Share of generated code.
 Accepted suggestions. Tokens used. Story points compared between teams. They can be useful for
 operating the platform or for finding a question. They say nothing about benefit. The Technology
-Radar of 2026 advises caution against throughput of code as a measure of productivity.
+Radar of November 2026 advises caution with throughput of code as a measure of productivity.
 
 **Why it is needed.** "46% of our code is written by AI" is quoted in annual reports. Would we be
 proud if it were 80? Nobody knows whether this number should rise.
@@ -382,7 +383,7 @@ the first quarter, it was a bad idea. If one never looks, one does not notice wh
 **What it includes.** Possibilities: more features, better quality, repaying debt, learning, fewer
 overtime hours, fewer people. Each is a decision, and without one, the time trickles away. It rarely
 comes in blocks: 20 minutes here, 40 there. State beforehand what it is intended for. If nobody can
-say, one can still save the calculation.
+say, the calculation is not worth making.
 
 **Why it is needed.** "We save five hours a week per person" is a claim that finance adds up to 40
 positions. Ask on which day of the week the five hours are.
@@ -418,7 +419,7 @@ years. Both are true because we have found something to do with it.
 **Example.** The storefront team calculated two similar features. The first was largely built by
 agents: 38 euros for tokens, two days of review and rework, a total of 1,900 euros. The second was
 developed in conversation: 11 euros for tokens, three days of work, a total of 2,300. After 90 days,
-there had been a correction to the first for 700 euros. "So they cost the same," somebody said.
+there had been a correction to the first for 400 euros. "So they cost the same," somebody said.
 "No," the team lead replied. "For the second, we know how it works." They did not find a price for
 this, but they wrote it down.
 
@@ -482,8 +483,8 @@ entered there what did not happen.
 **Purpose.** Avoiding it keeps teams willing to show problems.
 
 **What it includes.** Different products, ages, risks and dependencies. The payment team delivers
-less often, for good reasons. Compare each team with itself over time. Common presentations show
-ranges without names or are based on what somebody would like to tell. Learning from another team
+less often, for good reasons. Compare each team with itself over time. Presentations to several
+teams show ranges without names, or what a team itself chooses to tell. Learning from another team
 needs a conversation and not a table.
 
 **Why it is needed.** In a ranking, somebody is last. This team spends the next quarter on its
@@ -561,7 +562,7 @@ comparison with the previous year and one sentence by the team.
 | Question | Figure | Counterpart | Before → after one year |
 | :--- | :--- | :--- | :--- |
 | Do we deliver faster? | Lead time | Change failure rate | 11 → 8.6 days; 4.0 → 3.4% |
-| Is the work lasting? | Rework within 30 days | Files per feature | 9 → 12%; 11 → 8 |
+| Is the work lasting? | Rework within 30 days | Files per feature | 9 → 12%; 6 → 8 |
 | How is it for us? | Satisfaction with tools | Understanding of own code | 3.4 → 4.3; 4.1 → 3.8 |
 | What does it cost? | Cost per lasting change | Share of dropped runs | 1,610 → 1,270 euros; – → 22% |
 
@@ -569,9 +570,9 @@ comparison with the previous year and one sentence by the team.
 
 **Costs and measures.** The construction took seven weeks, with an average of one person. The answer
 to the board was one page: worthwhile, with a saving of about 21% per lasting change and a warning
-about the understanding of the code. With about 2,400 lasting changes a year, this was some 800,000
-euros. "Probably between 400,000 and one million," it said beneath. The board approved the
-continuation and asked about the lower limit. It was the best question of the meeting.
+about the structure and the understanding of the code. With about 2,400 lasting changes a year, this
+was some 800,000 euros. "Probably between 400,000 and one million," it said beneath. The board
+approved the continuation and asked about the lower limit. It was the best question of the meeting.
 
 **Failure scenario.** The agreement was still a draft when the dashboard went live. An area manager
 liked it. She was responsible for two of the five teams, and she missed a figure on whether the
@@ -620,7 +621,7 @@ count this."
 ### 21.7.1 Key Takeaways
 
 - Begin with the decision and not with the available data.
-- Between a faster task and a faster company lie four levels.
+- Between a faster task and a faster company lie four transitions.
 - Every figure needs one that would betray cheating.
 - Feelings about speed are unreliable but not unimportant.
 - People's time is four fifths of the bill, and tokens are the smallest item.

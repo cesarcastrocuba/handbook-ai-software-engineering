@@ -45,7 +45,7 @@ learned model at runtime.
 **What it includes.** Language models that answer, summarize, extract or plan. Predictive models for
 demand, prices or fraud. Everything around them: assembly of the context, validation of the output,
 tools, fallbacks and records. Typical proportions are surprising. In the retailer's order assistant,
-the call to the model takes 11 lines, and the code around it takes 6,400. The system view is the
+the call to the model takes 11 lines, and the shell around it takes 1,740. The system view is the
 subject of the *AI Systems Architecture Handbook*. This book stays inside the component and its
 repository.
 
@@ -184,7 +184,7 @@ separately.
 for each piece of data. The principles are old: information hiding dates from 1972. Their value has
 grown. A person can compensate for a bad boundary by asking a colleague. An agent has only its
 context, and this is limited (Chapter 2). A module whose rules fit on a few pages can be changed
-safely by both. {SW:7} describes how modules are cut.
+safely by both. {SW:6} describes how modules are formed.
 
 **Why it is needed.** Studies and experience point in the same direction. Agents succeed in clean
 repositories and stumble in tangled ones, for the same reasons as new colleagues. Investing in
@@ -637,14 +637,14 @@ and invoices completed the picture.
 
 **Costs and measures.** The survey took 14 days of work in total. It led to three decisions. All
 teams received the approved tool within a week, and the three others were switched off. The address
-check, which nobody had maintained, was replaced by an ordinary service. The remaining three
-components received an owner and evaluation cases. A repetition after six months took two hours,
-because the map lived in the repositories.
+check, which nobody had maintained, was repaired. All four components received an owner and began to
+collect evaluation cases. A repetition after six months took two hours, because the map lived in the
+repositories.
 
 **Failure scenario.** Four months later, the address of a payment provider changed. A library had to
 be updated in all repositories. The platform team opened the first one and found that it was already
 up to date. So was the second. In 17 repositories, somebody had updated libraries every night since
-spring. The commits carried the name of an engineer from the payment team. There were 214 of them.
+February. The commits carried the name of an engineer from the payment team. There were 214 of them.
 
 The engineer had written a small script in February. It started an agent at two in the morning. The
 agent updated dependencies, ran the tests, repaired what failed and merged. It worked well, and the

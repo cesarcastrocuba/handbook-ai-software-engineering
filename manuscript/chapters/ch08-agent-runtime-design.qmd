@@ -19,7 +19,7 @@ runtime. In the closing case, it remembers everything, and that is exactly the p
 - Processes last longer than a request or wait for people.
 - Steps were executed twice, or nobody knows whether they were executed.
 - Agents run without an upper limit for time, cost or number of steps.
-- A decision between an own runtime and a framework is pending.
+- A decision between a self-written runtime and a framework is pending.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
@@ -48,14 +48,14 @@ limit.
 
 ```python
 def run(state: State) -> State:
-    while state.open:
+    while state.open and budget.left(state):
         proposal = model.propose(build_context(state))
         decision = policy.check(proposal, state)
         state = store.append(state, decision)       # before the effect
         if decision.allowed:
-            result = tools.execute(decision.step)
+            result = tools.execute(decision.step, key=decision.key)
             state = store.append(state, result)     # after the effect
-    return state
+    return finish(state)
 ```
 
 **Why it is needed.** In many examples, the model, the check and the execution stand in one function
@@ -127,11 +127,11 @@ question, and Chapter 10 answers it.
 **Why it is needed.** A model behaves well in tests. The runtime exists for the day on which it does
 not. Whoever tests with a well-behaved model has tested the wrong participant.
 
-**Example.** The ordering team replaced its framework after four months. The reason was a question
-by the auditors: "Show us where it is decided that a refund may be executed." The answer led through
-eleven files of the framework to a function that called itself. The team's own loop has 140 lines.
-The check of steps is a file with 60 more. The auditors read it in a quarter of an hour, and one of
-them found an error in it.
+**Example.** The ordering team gave up a trial with a framework after four months. The reason was a
+question by the auditors: "Show us where it is decided that a refund may be executed." The answer
+led through eleven files of the framework to a function that called itself. The team's own loop has
+140 lines. The check of steps is a file with 60 more. The auditors read it in a quarter of an hour,
+and one of them found an error in it.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The loop with twenty tools and one sentence as control. "Only refund if the return has been
@@ -238,9 +238,10 @@ polite, and two of them ask which one.
 
 **Example.** The team measured how long processes of the order agent lasted. The median was 90
 seconds, the longest eleven days. A customer had been asked for a photo, went on holiday and sent it
-from the beach. Under the old design, the server had been waiting in its memory, and twelve releases
-had taken place in the meantime. After the conversion, the photo woke up a stored process. It loaded
-the order again and noticed that the kettle had already been replaced by a colleague.
+from the beach. Under the old design, the process would have waited in the memory of the server. It
+would not have survived the first of more than thirty releases in this time. Now, the photo woke up
+a stored process. It loaded the order again and noticed that the kettle had already been replaced by
+a colleague.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Storing at the end. The process writes its state when everything has succeeded. This saves effort
@@ -255,7 +256,7 @@ Choose how running processes survive a new release.
 | :--- | :--- | :--- |
 | Translate old states | Small change to the format | All run with the new code; translation needs tests |
 | Finish with the old version | Short processes, big change | No translation; two versions for a time |
-| End in an orderly way and hand over | Few processes, meaning has changed | Certain; people must take over |
+| End in an orderly way and hand over | Few processes, meaning has changed | Safe; people must take over |
 :::
 
 ## 8.3 Sandboxes and Permissions {#sec-sandboxes-permissions}
@@ -456,10 +457,10 @@ asking. A check compares statements about completed actions in the text with the
 something. They say it too, at the appropriate place. Whether something was done is not among the
 things they can see.
 
-**Example.** One evening, the payment service was slow for 20 minutes. 212 refunds received no
-answer in time. The runtime marked them as unknown and asked again later with the same keys. 198 had
-been executed, and 14 had not. The customers read: "Your refund has been requested. We will confirm
-it by e-mail." All 212 received exactly one refund and one e-mail. In the evening report, the
+**Example.** One evening, the payment service was slow for 20 minutes. 187 refunds received no
+answer in time. The runtime marked them as unknown and asked again later with the same keys. 174 had
+been executed, and 13 had not. The customers read: "Your refund has been requested. We will confirm
+it by e-mail." All 187 received exactly one refund and one e-mail. In the evening report, the
 incident had one line. It would have had a page the year before.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -473,7 +474,7 @@ Decide what follows an unknown outcome.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Query the state with the key | Service offers a query | Certain; one more call |
+| Query the state with the key | Service offers a query | Safe; one more call |
 | Repeat with the same key | Service recognizes keys | Simple; key must be stored beforehand |
 | Hand over to a person | Neither is possible, the value matters | Slow; the tool should be improved |
 :::
@@ -562,7 +563,7 @@ to the person on duty, without a release and without a meeting. It is practised 
 stopwatch. After the stop, the path without a model takes over. Chapter 5 described it.
 
 **Why it is needed.** In an incident, the first question is how to stop it. If the answer is a new
-release, 20 minutes pass. An agent with 500 processes per hour takes 170 more steps in this time,
+release, 20 minutes pass. An agent with 500 processes per hour starts about 170 more in this time,
 and each of them must be examined later.
 
 **Example.** The limits of the order agent were first set by feeling: 50 steps, two euros. The data
@@ -637,9 +638,9 @@ within six hours. They had answered it days ago.
 
 Most clicked "yes" once more and wondered. In 41 cases, the return had already been registered, and
 the question itself was the damage. The key of the step had been formed from the process and the
-name of the state. As the name had changed, the key was new. The warehouse received a second
-registration and sent a second label. Nine customers sent back a second item, trustingly, that they
-had wanted to keep.
+name of the field that the step waited for. As the name had changed, the key was new. The warehouse
+received a second registration and sent a second label. Nine customers sent back a second item,
+trustingly, that they had wanted to keep.
 
 The runtime had remembered everything. It had only forgotten what its words had once meant. For the
 program, a field that is missing because nothing has happened yet looks the same as one that has a
@@ -697,6 +698,7 @@ that concern stored data, there is now a line: "What is lying in storage in the 
 - Richardson, C. *Microservices Patterns*. Manning, 2019.
 - Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic
   Bookshelf, 2018.
-- Kleppmann, M. *Designing Data-Intensive Applications*. O'Reilly Media, 2017.
+- Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
+  2026.
 - Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
   *Proceedings of the IEEE*, 1975.

@@ -459,10 +459,11 @@ lie in the text. In one component, a week of work on the wording brought one poi
 with the warehouse about the meaning of "partly delivered" brought four.
 
 **Example.** The classification of delivery notes ran through an optimizer for one night. Accuracy
-on the development cases rose from 88% to 95%, for 31 euros. On the untouched cases, it was 91%. The
-team was disappointed for a moment and then satisfied: three honest points for one night. The new
-prompt contained one curious example about frozen peas, chosen by the machine. Nobody could explain
-it. Without it, the value fell by one point, so it stayed, with a comment.
+on the development cases rose from 87% to 95%, for 31 euros. On the untouched cases, it rose from
+88% to 91%. The team was disappointed for a moment and then satisfied: three honest points for one
+night. The new prompt contained one curious example about frozen peas, chosen by the machine. Nobody
+could explain it. Without it, the value on the development cases fell by one point, so it stayed,
+with a comment.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Optimizing on the evaluation set. The same 100 cases are used for improving and for proving. The
@@ -621,7 +622,7 @@ receives only what it needs.
 ![Figure 6.6 — One friendly sentence travelled into a component that needed none](../../assets/diagrams/rendered/ch06-shared-tone.png){#fig-6-6 width="100%"}
 
 **Costs and measures.** The refactoring took two people five weeks beside their other work. 390
-lines disappeared. In 212 of them, the evaluation showed no difference at all. Cost per conversation
+lines disappeared. In 230 of them, the evaluation showed no difference at all. Cost per conversation
 fell by 58%. The most valuable result was unplanned. New employees read the eleven modules in half
 an hour and understood what the assistant was supposed to do.
 

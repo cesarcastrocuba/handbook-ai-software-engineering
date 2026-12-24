@@ -46,8 +46,8 @@ record (Sections 16.2 and 23.3.1).
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Decide how much weight a study receives in a decision. | Basis of the decision; Hypothesis for an own experiment; Background only | 3.1 |
-| Decide which effect on speed to assume in planning. | None, benefit goes into quality and learning; A cautious value from an own measurement; Value from studies or suppliers | 3.2 |
+| Decide how much weight a study receives in a decision. | Basis of the decision; Hypothesis for your own experiment; Background only | 3.1 |
+| Decide which effect on speed to assume in planning. | None, benefit goes into quality and learning; A cautious value from your own measurement; Value from studies or suppliers | 3.2 |
 | Decide which signals of quality to observe while introducing agents. | Defects after release and changes undone; Size, complexity, duplicates; Opinion of reviewers and on-call staff | 3.3 |
 | Decide what the organization improves first. | Platform, tests and small batches; Policy and access to tools; Training and exchange | 3.4 |
 | Choose the effort for evidence before a decision. | Short record over four weeks; Experiment with chance; External study with experts | 3.5 |
@@ -61,7 +61,7 @@ record (Sections 16.2 and 23.3.1).
 | Decide how new questions about the use of AI are answered. | By the engineer, on the basis of principles; By a small group within two days; By a central office | 4.1 |
 | Choose how strict the stance is at the beginning. | Open, with few clear limits; Limited to certain tasks and repositories; Prohibited for certain areas | 4.2 |
 | Decide what is demanded of the author of a generated change. | Explanation on request; Short written answer to one question; Presentation to a second engineer | 4.3 |
-| Choose the protection for highly sensitive repositories. | Same tools with additional filter; Model in own operation; No AI tools in this place | 4.4 |
+| Choose the protection for highly sensitive repositories. | Same tools with additional filter; Self-hosted model; No AI tools in this place | 4.4 |
 | Decide how the list of non-delegated work is set. | By each team, with reasons; Common minimum for all; Checked by the environment | 4.5 |
 
 : Decisions from Chapter 4
@@ -96,7 +96,7 @@ record (Sections 16.2 and 23.3.1).
 | :--- | :--- | :--- |
 | Choose the way to structured data. | Schema guaranteed by the interface; Tool request with typed parameters; Free text with subsequent extraction | 7.1 |
 | Decide what happens with a value that does not fit. | Reject and hand over; Mark as unclear and continue; Ask the model again with the error | 7.2 |
-| Choose the cut of a tool. | One tool per user task; Several small tools to combine; General query tool, reading only | 7.3 |
+| Choose the scope of a tool. | One tool per user task; Several small tools to combine; General query tool, reading only | 7.3 |
 | Decide how tools are offered to an application. | Functions in the same program; MCP server of the domain team; Foreign server | 7.4 |
 | Choose the treatment of a new value in a list. | Readers reject unknown values; Readers mark unknown values and continue; New field beside the old one | 7.5 |
 
@@ -144,7 +144,7 @@ record (Sections 16.2 and 23.3.1).
 | :--- | :--- | :--- |
 | Choose the mode when you begin a task. | Completion or by hand; Conversation; Delegation | 11.1 |
 | Decide on a task with high damage and expensive checking. | By hand, agent as an opponent; In small steps, each one checked; First make checking cheaper, then delegate | 11.2 |
-| Choose the cut of a larger piece of work. | By behaviour, one visible function each; By layer: first the interface, then the content; Mechanical part separated from the thoughtful one | 11.3 |
+| Choose how to divide a larger piece of work. | By behaviour, one visible function each; By layer: first the interface, then the content; Mechanical part separated from the thoughtful one | 11.3 |
 | Choose how closely an agent is accompanied. | Plan and result; Plan, stopping points, result; Step by step | 11.4 |
 | Decide on the future of a successful prototype. | Delete and build anew; Adopt single parts after a review; Leave as a personal tool | 11.5 |
 
@@ -274,7 +274,7 @@ record (Sections 16.2 and 23.3.1).
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Decide on the cut of a team whose output has increased. | Same area, more depth; Larger area; Fewer people | 22.1 |
+| Decide on the area of a team whose output has increased. | Same area, more depth; Larger area; Fewer people | 22.1 |
 | Decide what is trained first. | Judging and reviewing; Specifying; Finding causes | 22.2 |
 | Decide on the use of agents while learning. | Without, for selected exercises; As a tutor: questions and hints; As a builder, with an explanation afterwards | 22.3 |
 | Decide how a skill is preserved. | Everyday use, reserved for people; Regular exercise; Give up on purpose | 22.4 |

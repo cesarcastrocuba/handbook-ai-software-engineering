@@ -11,9 +11,9 @@ it is saying the same thing for the fifth time, and somebody has to understand w
 doing. On all other days, the difference is hard to see, and with agents it becomes even harder.
 Beginners deliver results like professionals. Professionals forget what they no longer practise.
 Teams wonder whether they still need as many people, or different ones. This chapter treats the
-human side of the change. It covers how teams are cut, which skills count, how the young ones learn
-and how the experienced ones do not forget. The closing case takes place at a quarter past two in
-the morning. The module worked perfectly for eight months. During this time, nobody had read it.
+human side of the change. It covers how teams are sized, which skills count, how the young ones
+learn and how the experienced ones do not forget. The closing case takes place at a quarter past two
+in the morning. The module worked perfectly for eight months. During this time, nobody had read it.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Teams are to become smaller, larger or differently composed because of AI.
@@ -24,7 +24,7 @@ the morning. The module worked perfectly for eight months. During this time, nob
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
-Cut teams according to what they can understand, not what they can generate. Practise the skills
+Size teams according to what they can understand, not what they can generate. Practise the skills
 that are needed when the agent fails, deliberately and regularly. Invest in beginners, because
 nobody becomes experienced without having been one.
 :::
@@ -41,7 +41,7 @@ remain.
 **Definition.** Cognitive load is the amount a team must know and keep in mind in order to be
 responsible for its area.
 
-**Purpose.** It remains the measure for the cut of teams, including with agents.
+**Purpose.** It remains the measure for team boundaries, including with agents.
 
 **What it includes.** Skelton and Pais made it the basis of their team design. Agents lower the part
 of the load that comes from syntax, tools and searching. They raise another part: more code, more
@@ -61,8 +61,8 @@ then not look after it. The nine missing people did not only type.
 **What it includes.** It works for new products without a history, with good checks and people who
 master the entire breadth. It becomes risky with old systems, high damage and rotating on-call
 service. A minimum remains: at least two people for every area, enough for holidays, illness and
-nights. In the checkout, no team was made smaller. They took over work that had been lying around
-for years.
+nights. In the checkout, no team was made smaller in the end (Section 3.6). They took over work that
+had been lying around for years.
 
 **Why it is needed.** The famous team of one person with 50 agents exists. It has no holidays, no
 contradiction and no successor.
@@ -128,7 +128,7 @@ decide then what it is used for.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Decide on the cut of a team whose output has increased.
+Decide on the area of a team whose output has increased.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
@@ -257,8 +257,9 @@ Beginners were taught through simple tasks. Agents now do these. This section fi
 Whoever stops will notice it when nobody is left. In addition, beginners ask questions that nobody
 asks any more. A study by Brynjolfsson, Chandar and Chen on payroll data in the USA, revised in
 August 2026, found a clear pattern. In the occupations most exposed to AI, employment of people aged
-22 to 25 was 19% below that of less exposed peers. For experienced people, there was no such gap.
-The authors show a connection and not a law of nature.
+22 to 25 had not kept pace with that of less exposed peers. It was 19% lower than it would otherwise
+have been. For experienced people, there was no such gap. The authors show a connection and not a
+law of nature.
 
 **Why it is needed.** The calculation of each individual company is right: a beginner costs more
 than an agent. If all of them calculate in this way, there will be no experienced people in ten
@@ -271,11 +272,12 @@ from reading a solution.
 
 **Purpose.** It explains why quick results and learning can contradict each other.
 
-**What it includes.** Shen and Tamkin let engineers learn a new library in 2026. With AI help, they
-scored 50% on average in the subsequent test and 67% without. Those who used the help for questions
-and explanations did well. Those who had the solution written did not. Prather and colleagues
-observed in 2024 that struggling students using such tools considered themselves better than they
-were. The conclusion is not a ban but an order: first yourself, then the help.
+**What it includes.** Shen and Tamkin let 52 mostly junior engineers learn a new library, in an
+experiment published in 2026. With AI help, they scored 50% on average in the subsequent test and
+67% without. Those who used the help for questions and explanations did well. Those who had the
+solution written did not. Prather and colleagues observed in 2024 that struggling students using
+such tools considered themselves better than they were. The conclusion is not a ban but an order:
+first yourself, then the help.
 
 **Why it is needed.** One does not become strong by watching a machine lift weights. The result,
 however, is that the weight is on top.
@@ -379,7 +381,7 @@ take over the activity.
 **What it includes.** Question: what do we need when the agent fails or errs? Usually: finding
 causes in your own system, reading unknown code, understanding data, taking back a change, basic
 design. Not needed: remembering syntax, writing configuration by heart. Write a list per team, at
-most seven points. With each point stand two names who can do it.
+most seven points. Each point carries the names of two people who can do it.
 
 **Why it is needed.** We no longer do long division, and civilization has survived. We should still
 notice when a result is wrong by a factor of ten.
@@ -510,8 +512,8 @@ strongly.
 **What it includes.** Some blossom, because they can finally build what they have long had in mind.
 Others lose what they loved about the job: writing itself. Both are normal, and both are talked
 about. Possible emphases: architecture, quality, operation, accompanying, demanding parts of the
-code. Time for learning in working hours. Nobody is declared to be of yesterday because they are
-sceptical. The sceptics find the errors.
+code. Time for learning in working hours. Nobody is called old-fashioned for being sceptical. The
+sceptics find the errors.
 
 **Why it is needed.** "I became a programmer because I like programming" is a sentence that deserves
 an answer. "You will get used to it" is not one.
@@ -524,7 +526,7 @@ an answer. "You will get used to it" is not one.
 
 **What it includes.** What is planned, what is not, when will it be decided? What becomes of the
 time that is gained? Who is supported with learning? Statements about positions only by those who
-can decide them. The staff council is involved early. Questions are answered in the round, including
+can decide them. The works council is involved early. Questions are answered in the round, including
 the unpleasant ones. "We do not know" is permitted. The stance from Chapter 4 receives a section on
 people.
 
@@ -578,7 +580,7 @@ learning area. Accompanying counts in the appraisal.
 | :--- | :--- | :--- |
 | "I understand the code I am responsible for" (1 to 5) | 3.2 | 3.9 |
 | Modules with at least two people who can explain them | 23 of 41 | 38 of 41 |
-| People who bear on-call service alone | 9 | 21 |
+| People able to take an on-call shift on their own | 9 | 21 |
 | Time to the cause in exercises, median | 47 minutes | 19 minutes |
 | Beginners who want to stay | 3 of 5 | 5 of 5 |
 
@@ -598,7 +600,7 @@ with one name.
 He asked the agent. It read the code and named a probable cause within two minutes: the connection
 to the database. He restarted it. Nothing. The second proposal was a lock, and the third a faulty
 message. Each was well reasoned and cost 25 minutes. With the fourth, the agent suggested clearing
-the queue. His finger was already on the key. This would have deleted 14,000 orders. He did not do
+the queue. His finger was already on the key. This would have deleted 10,000 orders. He did not do
 it, because he did not know what the queue was for. "It was the only smart thing I did that night,"
 he said later. "I noticed that I had no idea."
 
@@ -649,7 +651,7 @@ line. Everybody else had the agent summarize it.
 2. Which skills gain weight, and which can be given up (Sections 22.2 and 22.4)?
 3. In what order should effort and help follow one another when learning (Section 22.3)?
 4. What can an interview still show (Section 22.5)?
-5. What saved the 14,000 orders, and what would have shortened the night (Section 22.6)?
+5. What saved the 10,000 orders, and what would have shortened the night (Section 22.6)?
 
 ## 22.8 Further Reading
 

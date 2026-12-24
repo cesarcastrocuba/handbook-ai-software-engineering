@@ -47,7 +47,10 @@ refused answer and a wrong answer.
 structure, cut off because a limit was reached. Refused: the model or a filter declines, sometimes
 for harmless reasons. Wrong: valid, complete and false. The first three are recognized by code at
 once. The fourth is recognized by a check of the content, by a user or by nobody. Each kind receives
-its own type in the code, its own number in monitoring and its own message for the user.
+its own type inside the adapter and its own number in monitoring. The adapter maps the kinds to the
+outcomes that the caller knows (Section 5.2). A missing answer becomes "unavailable". A refusal, an
+answer that stays broken, or one that fails the check of its content becomes "needs a person". "Not
+understood" is a valid answer in which the model reports an unclear question.
 
 **Why it is needed.** Many programs know two states: answer and error. A refusal then appears as an
 answer, and the customer reads "I cannot help with that" about their own order. The cut-off text
@@ -415,11 +418,11 @@ behaviour.
 
 **Purpose.** They allow other components to be built upon it.
 
-**What it includes.** "Always answers within four seconds, if necessary with a handover." "Never
-names an order of another customer." "Never triggers a payment above 20 euros." Each guarantee is
-enforced by code and secured by a test. Beside them stand statements with rates: "answers 60% of
-questions without a person". The two kinds are written in separate lists. Whoever reads the
-interface description knows what is certain and what is usual.
+**What it includes.** "Always ends the waiting after eight seconds, if necessary with a handover."
+"Never names an order of another customer." "Never triggers a payment above 20 euros." Each
+guarantee is enforced by code and secured by a test. Beside them stand statements with rates:
+"answers 60% of questions without a person". The two kinds are written in separate lists. Whoever
+reads the interface description knows what is certain and what is usual.
 
 **Why it is needed.** Callers build on what they observe. If the first answer was always polite and
 correct, somebody forwards it without a check. Only a written guarantee, or its explicit absence,
@@ -571,11 +574,11 @@ Nobody would have invented these.
 large surroundings that decide about maintainability. Their list of debts reads like a preview of
 today's systems. Most of these patterns are old, and they have received a new, friendly interface.
 
-**Example.** Within a year, the five teams built nine model-backed functions. The architect drew
-them with the five patterns. Eight could be described completely with them. The ninth, a proposal
-for resolving stock conflicts, needed a drawing of its own. In the discussion, it turned out to be a
-proposal and approval with a missing approval. The pattern had not failed. It had pointed at the
-gap.
+**Example.** Within a year, the five teams built nine model-backed functions, most of them inside
+existing components. The architect drew them with the five patterns. Eight could be described
+completely with them. The ninth, a proposal for resolving stock conflicts, needed a drawing of its
+own. In the discussion, it turned out to be a proposal and approval with a missing approval. The
+pattern had not failed. It had pointed at the gap.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Collecting patterns. A component receives a router, two extractors, a shadow and a judge, because
@@ -596,10 +599,10 @@ Choose the basic form of a new component.
 ## 5.6 Worked Example — A Port for the Order Assistant {#sec-port-order-assistant}
 
 **Context and constraints.** The order assistant had been running for a year. It answered 60% of
-questions within the deadline of four seconds. The supplier announced that the model would be
-retired in five months. The team searched for the calls and found the supplier's library in 14 files
-of the Order service. Prompts stood in six of them. The last change of model had taken three weeks
-and had caused two incidents. New functions were to continue in the meantime.
+questions without a person, within the goal of four seconds. The supplier announced that the model
+would be retired in five months. The team searched for the calls and found the supplier's library in
+14 files of the Order service. Prompts stood in six of them. The last change of model had taken
+three weeks and had caused two incidents. New functions were to continue in the meantime.
 
 **Alternatives considered.** Three ways were compared.
 
@@ -628,13 +631,12 @@ against the port and therefore against every adapter.
 **Costs and measures.** The conversion took seven weeks, one more than planned. The change to the
 new model then took two days of work and a week in shadow operation. The answers cost 21% less, as
 the smaller questions now went to a smaller model. In the following year, the team changed models
-twice more. Nobody outside the team noticed, and the supplier's announcement had lost its terror.
+twice more, each time within days. One of these changes went wrong.
 
-**Failure scenario.** The second change went less smoothly. The new model was more thorough and
-wrote longer answers. The limit for the length of an answer was still 400 tokens, chosen for its
-predecessor. When a model reaches this limit, it stops in the middle of the sentence. The supplier
-reports this precisely. Beside the text stands a field with the reason for the end, and it said
-"length limit".
+**Failure scenario.** It was the second one. The new model was more thorough and wrote longer
+answers. The limit for the length of an answer was still 400 tokens, chosen for its predecessor.
+When a model reaches this limit, it stops in the middle of the sentence. The supplier reports this
+precisely. Beside the text stands a field with the reason for the end, and it said "length limit".
 
 The adapter had an agent-written function for the translation. It took the text and returned
 `Answered`. The field with the reason had been read in the first version of the assistant, in one of

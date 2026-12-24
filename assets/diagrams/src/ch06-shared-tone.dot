@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- t [label="Shared fragment\n'tone' version 3"]; o [label="Order assistant:\nmore friendly"]; d [class="focal", label="Address check:\nadds a sentence\nto its output"]; p [label="Labels with\ntext in the\nstreet field"]; v [label="Fragment with\nversion per user,\ncases of all users"]; t -> o; t -> d -> p -> v; v -> t [style=dashed, constraint=false];
+ t [label="Shared fragment\n'tone', no version"]; o [label="Order assistant:\nmore friendly"]; d [class="focal", label="Address check:\nadds a sentence\nto its output"]; p [label="Labels with text\nin the second\naddress line"]; v [label="Fragment with\nversion per user,\ncases of all users"]; t -> o; t -> d -> p -> v; v -> t [style=dashed, constraint=false];
 }

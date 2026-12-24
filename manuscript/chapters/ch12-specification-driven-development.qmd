@@ -243,7 +243,7 @@ Decide on the number of stages for a feature.
 | :--- | :--- | :--- |
 | Everything in one page | Up to two days, one engineer | Quick; mixes the questions, which is acceptable here |
 | Specification and plan separately | Several days, architecture affected | Two readings by the right people |
-| All stages with gates | Several teams, high risk | Certain and slow; justified for few projects |
+| All stages with gates | Several teams, high risk | Safe but slow; justified for few projects |
 :::
 
 ## 12.3 Writing Specifications Agents Can Use {#sec-writing-specifications}
@@ -617,7 +617,7 @@ within the promised time. The specification had cost about nine days of work.
 **Failure scenario.** In the seventh week of operation, a customer in the north-east was standing in
 front of a closed store. On her phone was a message: "Your order is ready for collection today from
 14:00." It was a local holiday, which applied in one region and not in the others. She was not
-alone. In 23 stores, 1,240 orders had been accepted for this day.
+alone. In 23 stores, 190 orders had been accepted for this day.
 
 Rule 9 in the specification read: "The opening hours are taken from the store service." This was
 correct. The store service knew regular hours and national holidays. For regional ones, it supplied
@@ -682,7 +682,7 @@ they were closed. Somebody would only have had to ask.
 - Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
   2025.
 - GitHub. "Spec-driven development with AI: Get started with a new open source toolkit". 2025.
-- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
+- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
 - Adzic, G. *Specification by Example*. Manning, 2011.
 - Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986. Reprinted
   in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.

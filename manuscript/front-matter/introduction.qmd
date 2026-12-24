@@ -203,9 +203,9 @@ following assumptions matter:
   engineers in five teams look after 40 repositories there. The teams are responsible for cart,
   ordering, pricing, payment and fulfilment. A storefront team and a platform team work closely with
   them.
-- One component has a model inside and accompanies Part II: the order assistant. It answers
-  questions on orders in the web shop and changes addresses or creates returns within limits. The
-  *AI Systems Architecture Handbook* describes the system around it.
+- Several components have a model inside. One of them accompanies Part II: the order assistant. It
+  answers questions on orders in the web shop and changes addresses or creates returns within
+  limits. The *AI Systems Architecture Handbook* describes the system around it.
 - Coding agents have been in use for some time. At the beginning, there are several tools, eleven
   instruction files and no common idea of what is allowed.
 

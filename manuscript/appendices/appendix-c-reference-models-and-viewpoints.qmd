@@ -123,12 +123,12 @@ A mistake that occurs twice is prevented at the highest possible stage (Sections
 | :--- | :--- | :--- | :--- |
 | Green | Texts, patches, internal tools | All checks, limited size | None; weekly sample |
 | Yellow | Normal features | Evidence, agent review | One, beginning with the intention |
-| Red | Money, rights, contracts, stored data, new packages, network | Hidden cases, approved plan | Owner and a second person, in conversation |
+| Red | Money, rights, personal data, contracts, stored data, new packages, network | Hidden cases, approved plan | Owner and a second person, in conversation |
 
 : Classes of risk at the reference retailer (Section 15.6)
 
-A class is assigned by effect and not by folder. Everybody may raise it, and lowering needs a second
-person.
+A class is assigned by folder, kind of change and reach. Where a folder does not show the effect,
+the effect decides (Section 4.6). Everybody may raise it, and lowering needs a second person.
 
 ## C.8 Permissions of Coding Agents
 

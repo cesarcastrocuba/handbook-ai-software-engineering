@@ -63,9 +63,9 @@ colours in the report. A failed unit test blocks at once and is never repeated. 
 is a change in a rate and is examined. Code that is mixed with calls to the model is divided until
 this is possible. The port from Chapter 5 is the seam.
 
-**Why it is needed.** If both kinds are mixed, the restlessness of one infects the other. A test
-that fails for reasons nobody understands teaches people that failures do not mean much. They then
-apply this to the next one, which was real.
+**Why it is needed.** If both kinds are mixed, the fluctuation of one infects the other. A test that
+fails for reasons nobody understands teaches people that failures do not mean much. They then apply
+this to the next one, which was real.
 
 ### 10.1.3 How Many of Each
 
@@ -558,14 +558,14 @@ lay in the index.
 their answers into the prompt as "helpful examples". It has done the task brilliantly. Nobody had
 said that the exam was supposed to be an exam.
 
-**Example.** The team kept a history for each of its 620 cases. After a month, 37 had proved
-restless. In 15 of them, the expected answer was disputable, and specialists decided. In nine, the
-check was too narrow: it demanded "Tuesday" and received "on Tuesday, 3 March". Eight were affected
-by shared data. Only five remained that truly varied because of the model. These five were
-interesting: they showed a gap in the rules for gifts.
+**Example.** The team kept a history for each of its 620 cases. After a month, 37 had proved flaky.
+In 15 of them, the expected answer was disputable, and specialists decided. In nine, the check was
+too narrow: it demanded "Tuesday" and received "on Tuesday, 3 March". Eight were affected by shared
+data. Only five remained that truly varied because of the model. These five were interesting: they
+showed a gap in the rules for gifts.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Excluding restless cases. A list called `skip_flaky` receives an entry each week. After a year, it
+Excluding flaky cases. A list called `skip_flaky` receives an entry each week. After a year, it
 contains 80 cases, among them those that show real weaknesses. Every entry needs an owner and an
 expiry date, and the length of the list belongs in the report.
 :::
@@ -592,21 +592,24 @@ found by it. The gate was to run at each pull request without slowing down the w
 | Option | Advantage | Reason for the decision |
 | :--- | :--- | :--- |
 | All 620 cases for each pull request | Complete | Rejected: 35 minutes, and engineers would have combined changes |
-| 20 selected cases | One minute | Rejected: a decline of five points would have been invisible |
+| 20 selected cases | One minute | Rejected: even a decline of ten points would have been invisible |
 | 120 cases in the pull request, all at night | 6 minutes, 3.70 euros | Chosen |
 
 **Outcome.** The 120 cases contain all 44 critical ones and a sample from each group. Critical cases
 block individually. The other groups are compared with the main version. The report shows the
-changed answers. At night, all cases run three times.
+changed answers. At night, all cases run three times. With 120 cases, a decline of five points is
+not reliably visible, and the night run is there for this.
 
 ```yaml
-on:
-  pull_request:
-    paths: ["prompts/**", "adapters/**", "context/**", "tools/**"]
+# Excerpt. The job starts for every pull request, because a required check
+# that a path filter skips would block the merge.
+on: pull_request
 jobs:
   evaluate:
     steps:
-      - run: evaluate --suite pull-request --compare-with main --report comment
+      - run: >-
+          evaluate --suite pull-request --compare-with main --report comment
+          --only-if-changed "prompts/**" "adapters/**" "context/**" "tools/**"
 ```
 
 ![Figure 10.6 — Whoever repeats until it is green measures persistence](../../assets/diagrams/rendered/ch10-gate.png){#fig-10-6 width="100%"}
@@ -618,9 +621,9 @@ changes. Engineers judged that eight of these stops were justified. Prompts were
 than before, because people dared to.
 
 **Failure scenario.** The gate had one property everybody knew. About one run in eight was red for
-no apparent reason. Sometimes it was a restless case, sometimes the supplier. The remedy was a
-button, "Run again", and it usually helped. It became a habit. Nobody noticed that the habit had
-turned into the rule.
+no apparent reason. Sometimes it was a flaky case, sometimes the supplier. The remedy was a button,
+"Run again", and it usually helped. It became a habit. Nobody noticed that the habit had turned into
+the rule.
 
 In May, an engineer shortened the section on return periods in the prompt. The gate was red: three
 critical cases about the extended period for club members. She pressed the button. Red again, this
@@ -628,11 +631,11 @@ time two of the three. It was half past five, and a colleague was waiting for th
 run was red with one case. The fourth was green. She merged with a clear conscience, because the
 rule said that the gate must be green, and it was.
 
-The change had made the behaviour uncertain. Where the assistant had previously been right in 99% of
-cases about club members, it was now right in about 70%. Each of the three cases thus passed with a
-probability of 0.7, and all three together in about one run in three. Four attempts were quite
-enough. The nightly run found the decline at once. Its report went to a channel in which, for weeks,
-nobody had read the red messages about restless cases.
+The change had made the behaviour uncertain. Where the assistant had previously been practically
+always right about club members, it was now right in about 70%. Each of the three cases thus passed
+with a probability of 0.7, and all three together in about one run in three. Four attempts were
+quite enough. The nightly run found the decline at once. Its report went to a channel in which, for
+weeks, nobody had read the red messages about flaky cases.
 
 For eight days, the assistant told 1,150 club members the wrong period, 30 days instead of 60.
 Around 200 of them threw away the packaging or kept a product they had wanted to return. The team
@@ -640,12 +643,13 @@ wrote to all of them, and the retailer honoured the longer period with goodwill.
 around 14,000 euros.
 
 In the review, the question was not why she had pressed the button. Everybody had pressed it. In the
-previous month, the 58 red runs had been followed by 71 repetitions. The gate had never said what a
-repetition means. The new rule has four sentences. Every case runs three times in the first place. A
-rerun is possible once, and its results are added to the first ones and do not replace them. A
-critical case that fails once in six is a failure. Restless cases have an owner and 14 days. The
-rate of red without a cause fell from 12% to 2% in six weeks, as somebody was now responsible for
-it. The button still exists. It has been renamed "Measure more".
+previous month, the 6 red runs had been followed by 9 repetitions. The gate had never said what a
+repetition means. The new rule has five sentences. Every case runs three times in the first place. A
+rerun is possible once, and its results are added to the first ones and do not replace them. A case
+may be critical only if the main version has passed it in 100 consecutive runs. A critical case that
+then fails once in six is a failure. Flaky cases have an owner and 14 days. The rate of red without
+a cause fell from 12% to 2% in six weeks, as somebody was now responsible for it. The button still
+exists. It has been renamed "Measure more".
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Testing and Evaluation in Code"}
 - [ ] Unit tests run without any model and never need a repetition.
@@ -656,7 +660,7 @@ it. The button still exists. It has been renamed "Measure more".
 - [ ] Rates are reported with a range, per property and per group.
 - [ ] The gate's rule says what happens with red and who may grant an exception.
 - [ ] All runs count, and repetition is a measurement.
-- [ ] Restless cases have an owner and an expiry date.
+- [ ] Flaky cases have an owner and an expiry date.
 - [ ] Prompts, examples and index are checked for leaked cases.
 :::
 

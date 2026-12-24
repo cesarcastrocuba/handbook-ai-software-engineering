@@ -279,6 +279,11 @@
       "title": "16.8 The Complete Test Portfolio",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-test-portfolio"
     },
+    "SW:17.3": {
+      "number": "17.3",
+      "title": "17.3 Code Review as Architecture Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch17-code-quality.html#sec-code-review"
+    },
     "SW:17.4": {
       "number": "17.4",
       "title": "17.4 Static Analysis and Quality Gates",
@@ -434,6 +439,11 @@
       "title": "5.6 Mapping the Architecture to the Code Structure",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-architecture-code-mapping"
     },
+    "SW:6": {
+      "number": "6",
+      "title": "6. Modularity",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch06-modularity.html#sec-modularity"
+    },
     "SW:6.2": {
       "number": "6.2",
       "title": "6.2 Designing Module Interfaces",
@@ -443,11 +453,6 @@
       "number": "6.3",
       "title": "6.3 Enforcing Boundaries",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch06-modularity.html#sec-enforcing-boundaries"
-    },
-    "SW:7": {
-      "number": "7",
-      "title": "7. Design Patterns in Architectural Context",
-      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch07-design-patterns.html#sec-design-patterns"
     },
     "SW:8": {
       "number": "8",

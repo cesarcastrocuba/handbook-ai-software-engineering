@@ -104,7 +104,7 @@ difficult error, this is a bargain. For a text change, it is a hobby.
 
 **Purpose.** It keeps the attention that is necessary for commissioning and judging.
 
-**What it includes.** In the experience of the checkout teams, engineers can accompany three to four
+**What it includes.** In the experience of the checkout teams, engineers can accompany two to three
 tasks at the same time that need thinking. For routine changes with an automatic check, there are
 ten or more. The limit is set by the number of open results and not by the agents running. Those who
 switch write down in one sentence where they stopped. The work in progress is limited, as in Chapter
@@ -252,7 +252,7 @@ or started anew. Starting anew is a real option: with a good task, a new attempt
 state is often cheaper than resolving conflicts. Unfinished work is protected by a flag, see
 {SW:21.5}. {SW:21.4} describes trunk-based development.
 
-**Why it is needed.** While an agent has been waiting for a review for five days, 200 changes have
+**Why it is needed.** While an agent has been waiting for a review for five days, 100 changes have
 been merged. Its solution was right. It belongs to a different piece of software.
 
 ### 20.3.2 Merge Queues
@@ -269,7 +269,7 @@ tests, since every unreliable one now holds up everybody. {SSD:15.1} considers t
 pipeline.
 
 **Why it is needed.** Green means: green on the state at which the branch was created. With three
-changes a day, this was accurate enough. With 70, it is a statement about the past.
+changes a day in a repository, this was accurate enough. With 25, it is a statement about the past.
 
 ### 20.3.3 Resolving Conflicts
 
@@ -315,11 +315,12 @@ as well.
 **Why it is needed.** After a night with 60 merged changes, something is wrong in the morning. If
 they can be taken back individually, one looks for one of 60. If not, one takes back the night.
 
-**Example.** Before the introduction of the queue, the main branch of the checkout was red for an
-average of 70 minutes a day. In the first week with it, 31 combinations failed that had been green
-individually. One of them stuck in everybody's memory. An agent had introduced a limit of 50 items
-per cart. Another one, in the same hour, had written a test with 60 items for a school order. "They
-had never met," the engineer said, "but they already had an argument."
+**Example.** Only the largest repository of the checkout, with about 25 changes a day, needed a
+queue. Before, its main branch was red for an average of 70 minutes a day. In the first month with
+it, 31 combinations failed that had been green individually. One of them stuck in everybody's
+memory. An agent had introduced a limit of 50 items per cart. Another one, in the same hour, had
+written a test with 60 items for a school order. "They had never met," the engineer said, "but they
+already had an argument."
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The great integration on Friday. All week, agents work on 25 branches. On Friday, they are brought
@@ -371,7 +372,7 @@ Results only as proposals. If it is uncertain, it stops and leaves a note instea
 stop from Section 19.5 applies here in particular.
 
 **Why it is needed.** During the day, somebody notices when an agent goes astray. At night, it has
-seven hours for it. In Chapter 1, it used them for 214 commits.
+seven hours for it. In Chapter 1, it used many such nights for 214 commits.
 
 ### 20.4.3 Triggers from Events
 
@@ -409,9 +410,9 @@ e-mail. By the third week, there is a rule in the inbox for it.
 **Purpose.** It prevents the accumulation of forgotten automatic processes.
 
 **What it includes.** Every scheduled agent has an owner, a purpose with a figure and an expiry
-date. An extension takes place consciously. Evaluated are: accepted results, time for reading,
-costs. An inventory lists all of them, with trigger and rights. If the owner leaves the team, the
-agent stops until somebody takes it over.
+date. An extension takes place consciously. The evaluation covers accepted results, time for reading
+and costs. An inventory lists all of them, with trigger and rights. If the owner leaves the team,
+the agent stops until somebody takes it over.
 
 **Why it is needed.** Forgotten scripts were quiet and did the same every day. Forgotten agents have
 ideas.
@@ -484,8 +485,8 @@ information, and it pays for it by the token, every time anew.
 **What it includes.** Names for the same thing, handling of errors, structure of modules.
 Countermeasures: the glossary, templates, the rules from Chapter 17 and one person per area who sees
 everything. For new areas, one agent and one person first create the pattern. Then others follow.
-The Technology Radar advised caution in 2026 with swarms of coding agents, which have still to prove
-themselves.
+The Technology Radar of April 2026 advised caution with swarms of coding agents, which have still to
+prove themselves.
 
 **Why it is needed.** A cathedral was built by hundreds, according to one plan. Without a plan,
 hundreds build a village. Villages can be charming but not when you are looking for the payment
@@ -640,7 +641,7 @@ congratulated them.
 - Hadfield, J. et al. "How We Built Our Multi-Agent Research System". Anthropic, 2025.
 - Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
-- Thoughtworks. *Technology Radar*, volume 34, 2026.
+- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
 - Conway, M. E. "How Do Committees Invent?" *Datamation*, 1968.
 - Hong, S. et al. "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework". *ICLR*,

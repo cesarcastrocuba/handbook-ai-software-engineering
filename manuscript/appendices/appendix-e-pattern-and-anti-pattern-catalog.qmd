@@ -14,7 +14,7 @@ work well.
 
 | Pattern | Problem it solves | Solution in brief | Section |
 | :--- | :--- | :--- | :--- |
-| Port in the language of the domain | The supplier's library spreads through the code | An own interface with a few operations, one adapter each | 5.2.1 |
+| Port in the language of the domain | The supplier's library spreads through the code | A separate interface with a few operations, one adapter each | 5.2.1 |
 | Outcomes as types | Callers forget that a model can refuse or be missing | Each possible result is a type the compiler asks about | 5.4.3 |
 | Rules in code | A limit depends on obedience | The model understands, the code decides | 5.3.1, 5.3.2 |
 | Path without a model | An outage of the supplier stops the business | A simple, tested alternative that still helps | 5.4.4 |
@@ -159,7 +159,7 @@ work well.
 | The replacement that becomes a model | To make tests realistic, it searches for keywords and constructs answers. After a year, it has 600 lines. | Let a replacement return what the test tells it. Realism belongs in the evaluation. | 10.2 |
 | One number for everything | Correctness, tone, length and safety flow into a score of 87.4. It rises when the tone gets better and the facts get worse. | Report the properties separately, and let each one have its own threshold. | 10.3 |
 | The gate in advisory mode | It runs, reports red and blocks nothing, "until it is stable". | Begin with five critical cases that block from the first day, and extend. | 10.4 |
-| Excluding restless cases | A list called `skip_flaky` receives an entry each week. After a year, it contains 80 cases, among them those that show real weaknesses. | Every entry needs an owner and an expiry date, and the length of the list belongs in the report. | 10.5 |
+| Excluding flaky cases | A list called `skip_flaky` receives an entry each week. After a year, it contains 80 cases, among them those that show real weaknesses. | Every entry needs an owner and an expiry date, and the length of the list belongs in the report. | 10.5 |
 
 : Anti-patterns in Part II
 
