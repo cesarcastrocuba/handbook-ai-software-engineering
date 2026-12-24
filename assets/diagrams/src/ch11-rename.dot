@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task: 'Just rename\nthe status field'"]; d [class="focal", label="Delegated:\n14 lines, tests\ngreen"]; c [label="Field is part of\nthe contract"]; r [label="31 repositories\nread it"]; o [label="Orders without\nstatus, 3 hours"]; q [label="Fifth question:\nwho else\nreads this?"]; t -> d -> c -> r -> o -> q;
+}

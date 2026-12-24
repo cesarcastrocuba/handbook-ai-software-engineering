@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task"]; q1 [label="Can the result\nbe checked\ncheaply?"]; q2 [label="How bad is an\nunnoticed error?"]; d [class="focal", label="Delegate"]; c [label="Work together,\ncheck each step"]; h [label="By hand, agent\nas opponent"]; t -> q1 -> q2; q2 -> d [label="little"]; q2 -> c [label="much"]; q1 -> h [style=dashed, label="no"];
+}

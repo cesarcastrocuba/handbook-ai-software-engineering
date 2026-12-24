@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ c [label="Completion:\nperson writes,\ntool continues"]; v [label="Conversation:\nboth work on\none problem"]; d [class="focal", label="Delegation:\nagent works,\nperson checks"]; b [label="Background:\nagent starts by\nan event"]; c -> v -> d -> b;
+}

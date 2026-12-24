@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-agent-runtime-design.qmd
   - chapters/ch09-quality-attributes-of-model-backed-components.qmd
   - chapters/ch10-testing-and-evaluation-in-code.qmd
+  - chapters/ch11-from-assistance-to-delegation.qmd
 back: []
 appendices: []
 references: []
