@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Product owner:\npurpose, rules"]; a [label="Architect:\nboundaries, rules\nas code"]; e [class="focal", label="Engineer:\ntask, verification,\nownership"]; g [label="Agent:\nproposals within\nlimits"]; p [label="Platform team:\nenvironment, rights,\nrecords"]; b -> e; a -> e; e -> g; g -> e [style=dashed, label="change"]; p -> g;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Software with models:\nbehaviour varies"]; r [class="focal", label="One repository,\none team,\none architecture"]; a [label="Software by agents:\nvolume grows"]; c [label="Same checks:\nboundaries, tests,\nreview, ownership"]; p -> r; a -> r; r -> c;
+}

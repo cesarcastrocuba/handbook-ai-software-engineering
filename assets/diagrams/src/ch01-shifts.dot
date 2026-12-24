@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Writing is cheap"]; b [label="Behaviour varies"]; c [label="Text controls\nsoftware"]; d [label="Tools change\nevery quarter"]; e [label="Contributors\nwithout memory"]; f [class="focal", label="Practices: limits on size,\nevaluation, versions,\nreplaceability, written context"]; a -> f; b -> f; c -> f; d -> f; e -> f;
+}
