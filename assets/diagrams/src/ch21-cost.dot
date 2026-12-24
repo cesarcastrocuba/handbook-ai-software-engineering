@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Tokens and\nlicences: 4%"]; p [label="Platform and\npipeline: 7%"]; w [label="People: clarify,\nbuild, review: 78%"]; r [label="Rework and\nincidents: 11%"]; c [class="focal", label="Cost per change\nthat lasts"]; t -> c; p -> c; w -> c; r -> c;
+}

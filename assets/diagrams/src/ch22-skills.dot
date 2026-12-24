@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ f [label="Foundation:\nprogramming, data,\nsystems"]; s [label="Specify:\nsay what is\nintended"]; j [class="focal", label="Judge: read,\ntest, doubt"]; d [label="Design and\ndecide"]; o [label="Operate and\nfind causes"]; a [label="Direct agents"]; f -> s; f -> j; f -> d; f -> o; f -> a;
+}

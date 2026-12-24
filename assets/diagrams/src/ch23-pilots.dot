@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Pilot with\na question"]; e [label="Evidence, also\nof failures"]; g [class="focal", label="People who\nshow others"]; t [label="Next teams\nadapt it"]; r [label="Common\ncollection"]; p -> e -> g -> t; t -> r -> g [style=dashed];
+}

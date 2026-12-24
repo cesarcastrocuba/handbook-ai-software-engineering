@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ j [label="Work of the\nnext two years"]; k [label="Skills"]; i [class="focal", label="Interview:\nwith agent, and\nwithout"]; l [label="Levels: by\nresponsibility and\njudgement"]; g [label="Growth plan"]; j -> k -> i; k -> l -> g;
+}

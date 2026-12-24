@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Systems: what\nhappens"]; p [label="People: how it\nis, and why"]; c [class="focal", label="Contradictions\nare the most\ninteresting"]; a [label="One improvement\nper quarter"]; s -> c; p -> c; c -> a; a -> p [style=dashed, label="report back"];
+}

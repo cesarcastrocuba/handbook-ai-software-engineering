@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ f [label="Changes in months:\nmodels, tools,\nprices"]; m [label="Changes in years:\nmethods, roles,\nplatforms"]; s [class="focal", label="Remains: say what is\nintended, prove it,\nanswer for it"]; f -> m -> s;
+}

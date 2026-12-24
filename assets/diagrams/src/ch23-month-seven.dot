@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Month 7: provider\nchanges the\ndefault model"]; n [class="focal", label="22 teams use\n'latest'"]; b [label="Larger changes,\ndifferent style"]; q [label="Rejected: 18%\nto 41%"]; s [label="Three weeks: teams\nblame themselves"]; k [label="Pinned version,\nown tasks daily"]; m -> n -> b -> q -> s; n -> k [style=dashed, label="correction"];
+}

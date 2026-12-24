@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="1 Assist:\nindividuals,\nclear rules"]; b [label="2 Delegate:\ntasks, tests,\ninstructions"]; c [class="focal", label="3 Shape: checks,\nplatform, classes"]; d [label="4 Extend:\nparallel, night,\nmigrations"]; a -> b -> c -> d; c -> b [style=dashed, label="step back is\nallowed"];
+}

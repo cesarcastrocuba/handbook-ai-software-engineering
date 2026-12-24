@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="More agents"]; m [label="More results"]; r [class="focal", label="Capacity to\nreview and decide"]; q [label="Queue grows"]; o [label="Older branches,\nmore conflicts"]; c [label="Rework"]; n -> m -> r; r -> q -> o -> c; c -> r [style=dashed];
+}

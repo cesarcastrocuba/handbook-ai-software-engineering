@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Building:\nmuch faster"]; u [class="focal", label="Understanding and\noperating: hardly\nfaster"]; s [label="Size of the area\nfor one team"]; p [label="Platform team"]; e [label="Enabling: a few\nexperienced people"]; b -> s; u -> s; p -> u [style=dashed, label="relieves"]; e -> u [style=dashed];
+}

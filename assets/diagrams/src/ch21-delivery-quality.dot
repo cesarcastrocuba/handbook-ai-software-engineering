@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Speed: time\nto production,\nfrequency"]; q [label="Stability: change\nfailure rate,\nrecovery"]; d [label="Durability: rework,\nstructure"]; r [class="focal", label="Read together,\nper team, over\nquarters"]; e [label="Conversation:\nwhat is behind it?"]; s -> r; q -> r; d -> r; r -> e;
+}

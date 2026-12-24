@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Page for\nlearning"]; s [label="Area manager\nadds a ranking:\n'runs per person'"]; g [class="focal", label="Goal in the\nquarterly review"]; r [label="Runs +210%"]; e [label="Merged +3%,\n19,000 euros"]; h [label="Three engineers\ntalk"]; k [label="Agreement signed,\nranking deleted"]; d -> s -> g -> r -> e -> h -> k;
+}

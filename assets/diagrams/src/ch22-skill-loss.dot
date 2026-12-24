@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Agent does it\nreliably"]; p [label="People practise\nless"]; s [class="focal", label="Skill fades,\nunnoticed"]; f [label="Agent fails:\nnight, novelty"]; h [label="Nobody can"]; e [label="Exercise on a\nschedule"]; a -> p -> s -> f -> h; e -> s [style=dashed, label="keeps alive"];
+}

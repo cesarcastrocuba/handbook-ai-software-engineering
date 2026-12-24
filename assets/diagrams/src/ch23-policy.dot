@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [class="focal", label="Rule with reason,\nowner, expiry"]; e [label="Evidence: errors,\nexceptions, use"]; l [label="Loosen"]; t [label="Tighten"]; m [label="Replace by a\ntechnical check"]; r -> e; e -> l; e -> t; e -> m; l -> r [style=dashed]; t -> r [style=dashed];
+}

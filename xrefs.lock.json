@@ -49,6 +49,11 @@
       "title": "18. Regulatory Notification and Reporting",
       "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch18-regulatory-notification.html#sec-regulatory-notification"
     },
+    "DIR:20": {
+      "number": "20",
+      "title": "20. Exercises and Adversary Emulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch20-exercises-adversary-emulation.html#sec-exercises-emulation"
+    },
     "DIR:21": {
       "number": "21",
       "title": "21. Detection and Response in the Age of AI",
@@ -159,6 +164,11 @@
       "title": "15. Securing the CI/CD System",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-securing-cicd"
     },
+    "SSD:15.1": {
+      "number": "15.1",
+      "title": "15.1 Threat Model of a Pipeline",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-pipeline-threat-model"
+    },
     "SSD:15.2": {
       "number": "15.2",
       "title": "15.2 Runner Isolation and Ephemeral Builders",
@@ -168,6 +178,11 @@
       "number": "15.4",
       "title": "15.4 Protecting Source Control",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-protecting-source-control"
+    },
+    "SSD:17.1": {
+      "number": "17.1",
+      "title": "17.1 Policy Engines and Languages",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch17-policy-as-code-and-guardrails.html#sec-policy-engines"
     },
     "SSD:5": {
       "number": "5",
@@ -304,6 +319,11 @@
       "title": "21.2 Configuration and Environment Parity",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-configuration"
     },
+    "SW:21.4": {
+      "number": "21.4",
+      "title": "21.4 Trunk-Based Development and Continuous Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
+    },
     "SW:21.5": {
       "number": "21.5",
       "title": "21.5 Feature Flags and Progressive Delivery",
@@ -353,6 +373,11 @@
       "number": "23.5",
       "title": "23.5 Large-Scale Change and Deprecation",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-large-scale-change"
+    },
+    "SW:24.2": {
+      "number": "24.2",
+      "title": "24.2 Team Topologies and Cognitive Load",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch24-socio-technical-architecture.html#sec-team-topologies"
     },
     "SW:24.3": {
       "number": "24.3",

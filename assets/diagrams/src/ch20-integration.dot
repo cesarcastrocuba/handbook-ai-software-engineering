@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Change A:\ngreen"]; b [label="Change B:\ngreen"]; q [class="focal", label="Queue: A, then\nB on top of A"]; t [label="Tests of the\ncombination"]; m [label="Main branch"]; r [label="Back to\nthe agent"]; a -> q; b -> q; q -> t -> m; t -> r [style=dashed, label="fails"];
+}
