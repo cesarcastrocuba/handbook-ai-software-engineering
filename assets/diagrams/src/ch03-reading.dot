@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ h [label="Headline:\n'55% faster'"]; w [label="Who and\nwhich tasks?"]; m [label="What was\nmeasured?"]; c [label="Compared\nwith what?"]; u [label="How certain,\nwhich year?"]; s [class="focal", label="Statement with\nconditions"]; h -> w -> m -> c -> u -> s;
+}

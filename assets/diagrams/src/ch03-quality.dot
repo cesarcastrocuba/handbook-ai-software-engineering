@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ v [label="More code\nper week"]; t [label="Weak tests,\nlarge changes"]; g [label="Strong tests,\nsmall changes"]; b [class="focal", label="Quality in\noperation"]; d [label="More rework,\ncomplexity, warnings"]; s [label="Stable, with\nmore tests"]; v -> t -> b -> d; v -> g -> b -> s;
+}

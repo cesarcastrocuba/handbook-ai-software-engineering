@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Use of AI"]; g [label="Good foundations:\nplatform, small batches,\nclear policy"]; w [label="Weak foundations"]; m [class="focal", label="Amplifier"]; p [label="More throughput,\nstability under\nobservation"]; n [label="More work in\nprogress, more\nfailures"]; a -> m; g -> m; w -> m; m -> p; m -> n;
+}

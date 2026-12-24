@@ -3,6 +3,7 @@ front: []
 chapters:
   - chapters/ch01-ai-software-engineering-foundations.qmd
   - chapters/ch02-how-models-and-coding-agents-behave.qmd
+  - chapters/ch03-what-the-evidence-says.qmd
 back: []
 appendices: []
 references: []

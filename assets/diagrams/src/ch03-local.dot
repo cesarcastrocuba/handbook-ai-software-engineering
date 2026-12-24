@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Question and\ndecision"]; d [label="Design:\nassign tasks\nby chance"]; m [label="Measure time,\nquality, opinion"]; a [class="focal", label="Evaluate as agreed\nbeforehand"]; r [label="Decide, publish,\nset a date"]; q -> d -> m -> a -> r; r -> q [style=dashed, constraint=false];
+}
