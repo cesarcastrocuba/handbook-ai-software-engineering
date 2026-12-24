@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Question"]; l [label="Load facts\n(in parallel)"]; w [label="Waiting at\nthe supplier"]; f [class="focal", label="First word"]; g [label="Remaining\ntext"]; c [label="Checks"]; a [label="Answer usable"]; q -> l -> w -> f -> g -> c -> a;
+}

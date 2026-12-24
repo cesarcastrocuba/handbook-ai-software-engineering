@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ i [label="Intention stored\nwith key K"]; c [label="Call with K"]; t [label="No answer"]; q [class="focal", label="Repeat with\nthe same K"]; s [label="Service knows K:\nreturns the first\nresult"]; d [label="One refund"]; i -> c -> t -> q -> s -> d;
+}

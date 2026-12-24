@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Router:\nwhich way?"]; g [label="Grounded answer:\nfacts first"]; e [label="Extractor:\ntext to fields"]; t [label="Tool user:\nmodel requests,\ncode acts"]; p [label="Proposal and\napproval"]; s [class="focal", label="Shadow:\ncompare without\neffect"]; r -> g; r -> e; r -> t; t -> p; g -> s [style=dashed]; e -> s [style=dashed]; p -> s [style=dashed];
+}

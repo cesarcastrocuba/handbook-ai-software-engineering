@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="New model:\nlonger answers"]; l [label="Supplier reports:\n'length limit'"]; a [class="focal", label="Adapter: takes\nonly the text"]; o [label="Outcome:\nAnswered"]; c [label="Customer reads\nhalf an answer"]; k [label="Unknown reason\n= failure"]; m -> l -> a -> o -> c; c -> k [style=dashed, label="correction"]; k -> a [style=dashed, constraint=false];
+}

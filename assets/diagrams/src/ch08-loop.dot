@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="State"]; c [label="Assemble\ncontext"]; m [label="Model proposes\na step"]; g [class="focal", label="Runtime checks:\nallowed, valid,\nwithin budget?"]; t [label="Execute tool"]; r [label="Record the\nresult"]; e [label="End: done,\nhandover, limit"]; s -> c -> m -> g -> t -> r; r -> s [style=dashed]; g -> e;
+}

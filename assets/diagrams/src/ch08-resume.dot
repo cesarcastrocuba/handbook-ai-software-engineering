@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ o [label="Stored state,\nold format:\nconfirmed_at"]; n [label="New code reads\ncustomer_ok"]; m [class="focal", label="Field missing:\ndefault = false"]; q [label="380 customers\nasked again"]; d [label="41 returns\nregistered twice"]; v [label="State with version,\nunknown = stop"]; o -> n -> m -> q -> d; m -> v [style=dashed, label="correction"];
+}

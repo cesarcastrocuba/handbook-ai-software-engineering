@@ -5,6 +5,12 @@ chapters:
   - chapters/ch02-how-models-and-coding-agents-behave.qmd
   - chapters/ch03-what-the-evidence-says.qmd
   - chapters/ch04-principles-and-an-engineering-ai-stance.qmd
+  - chapters/ch05-model-backed-components-and-boundaries.qmd
+  - chapters/ch06-prompts-and-context-as-software-artifacts.qmd
+  - chapters/ch07-structured-output-tools-and-contracts.qmd
+  - chapters/ch08-agent-runtime-design.qmd
+  - chapters/ch09-quality-attributes-of-model-backed-components.qmd
+  - chapters/ch10-testing-and-evaluation-in-code.qmd
 back: []
 appendices: []
 references: []

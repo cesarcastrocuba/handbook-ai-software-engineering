@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Model"]; t [class="focal", label="Tool:\nregister_return"]; c [label="Code: rights, rules,\nidempotency"]; s1 [label="Orders"]; s2 [label="Warehouse"]; r [label="Result: state,\nnext step, or an\nexplained error"]; m -> t [label="typed request"]; t -> c; c -> s1; c -> s2; c -> r; r -> m [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ r [label="Role and goal"]; k [label="Rules with\nreasons"]; t [label="Tools and\nformat"]; e [label="Few examples"]; f [class="focal", label="Facts of\nthis case"]; q [label="Question,\nmarked as data"]; r -> k -> t -> e -> f -> q;
+}

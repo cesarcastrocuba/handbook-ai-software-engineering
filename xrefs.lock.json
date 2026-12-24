@@ -1,5 +1,29 @@
 {
   "books": {
+    "DIR": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "slug": "detection-response-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "f48a258ff640ff1b84357e8625cdfb212074f6f8846403e5ef671fd157809ed9",
+      "tag": "v1.6.1"
+    },
+    "SA": {
+      "edition": "6.7.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.7.0/book-source.zip",
+      "source_sha256": "1cb7950033bab758bd82592fc9177e647fb98c32593e05855d1a44a2a3933e47",
+      "tag": "v6.7.0"
+    },
+    "SEC": {
+      "edition": "1.6.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.6.1/book-source.zip",
+      "source_sha256": "a69dce00b7f5824feeac033a76da1e2a7ab1434d8db1aad570af019accbeb85e",
+      "tag": "v1.6.1"
+    },
     "SSD": {
       "edition": "1.6.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
@@ -20,20 +44,170 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "DIR:21": {
+      "number": "21",
+      "title": "21. Detection and Response in the Age of AI",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch21-detection-response-ai.html#sec-detection-response-ai"
+    },
+    "SA:19": {
+      "number": "19",
+      "title": "19. AI and Machine Learning Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_ch_19"
+    },
+    "SA:19.7": {
+      "number": "19.7",
+      "title": "19.7 AI Economics and Trade-offs",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_7"
+    },
+    "SEC:17": {
+      "number": "17",
+      "title": "17. Application and API Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch17-application-and-api-security.html#sec-application-api-security"
+    },
+    "SEC:20": {
+      "number": "20",
+      "title": "20. Security Architecture for AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-ai-systems-security"
+    },
+    "SEC:20.2": {
+      "number": "20.2",
+      "title": "20.2 Securing Models, Data and Retrieval",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-securing-models-retrieval"
+    },
+    "SEC:20.3": {
+      "number": "20.3",
+      "title": "20.3 Guardrails, Isolation and Tool Use for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch20-security-architecture-for-ai-systems.html#sec-guardrails-agents"
+    },
+    "SEC:9.5": {
+      "number": "9.5",
+      "title": "9.5 Identity for AI Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-ai-agent-identity"
+    },
     "SSD:10": {
       "number": "10",
       "title": "10. Securing AI-Assisted Development",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-securing-ai-assisted-development"
+    },
+    "SSD:15": {
+      "number": "15",
+      "title": "15. Securing the CI/CD System",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-securing-cicd"
+    },
+    "SW:10.6": {
+      "number": "10.6",
+      "title": "10.6 Caching",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html#sec-caching"
+    },
+    "SW:10.7": {
+      "number": "10.7",
+      "title": "10.7 Schema Evolution and Data Migration",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch10-data-design.html#sec-schema-evolution"
+    },
+    "SW:12": {
+      "number": "12",
+      "title": "12. API and Interface Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-design"
+    },
+    "SW:12.3": {
+      "number": "12.3",
+      "title": "12.3 Errors, Pagination and Idempotency",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-errors-idempotency"
+    },
+    "SW:12.4": {
+      "number": "12.4",
+      "title": "12.4 Evolution and Versioning",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch12-api-design.html#sec-api-evolution"
+    },
+    "SW:14.5": {
+      "number": "14.5",
+      "title": "14.5 Event Schemas and Evolution",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch14-messaging-events.html#sec-event-schemas"
+    },
+    "SW:15.2": {
+      "number": "15.2",
+      "title": "15.2 Sagas: Orchestration and Choreography",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch15-distributed-workflows-resilience.html#sec-sagas"
+    },
+    "SW:15.4": {
+      "number": "15.4",
+      "title": "15.4 Timeouts, Retries and Circuit Breakers",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch15-distributed-workflows-resilience.html#sec-timeouts-retries-breakers"
+    },
+    "SW:16.4": {
+      "number": "16.4",
+      "title": "16.4 Integration and Component Tests",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-integration-component-tests"
+    },
+    "SW:16.5": {
+      "number": "16.5",
+      "title": "16.5 Consumer-Driven Contract Testing",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-contract-testing"
+    },
+    "SW:16.6": {
+      "number": "16.6",
+      "title": "16.6 Executable Specifications (BDD)",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-executable-specifications"
+    },
+    "SW:16.8": {
+      "number": "16.8",
+      "title": "16.8 The Complete Test Portfolio",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-test-portfolio"
+    },
+    "SW:19.1": {
+      "number": "19.1",
+      "title": "19.1 Latency, Throughput and Contention",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch19-performance-concurrency.html#sec-latency-throughput"
+    },
+    "SW:2.2": {
+      "number": "2.2",
+      "title": "2.2 Cohesion, Coupling and Connascence",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch02-design-principles.html#sec-cohesion-coupling"
+    },
+    "SW:20.1": {
+      "number": "20.1",
+      "title": "20.1 Instrumentation: Logs, Metrics and Traces",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch20-observability-operability.html#sec-instrumentation"
+    },
+    "SW:20.3": {
+      "number": "20.3",
+      "title": "20.3 Service-Level Objectives for Components",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch20-observability-operability.html#sec-component-slos"
     },
     "SW:21": {
       "number": "21",
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
     },
+    "SW:21.5": {
+      "number": "21.5",
+      "title": "21.5 Feature Flags and Progressive Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-feature-flags"
+    },
     "SW:25": {
       "number": "25",
       "title": "25. AI in Software Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-software-architecture"
+    },
+    "SW:3": {
+      "number": "3",
+      "title": "3. Quality Attribute Tactics",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch03-quality-attribute-tactics.html#sec-quality-attribute-tactics"
+    },
+    "SW:3.2": {
+      "number": "3.2",
+      "title": "3.2 Modifiability and Testability Tactics",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch03-quality-attribute-tactics.html#sec-modifiability-testability"
+    },
+    "SW:5.2": {
+      "number": "5.2",
+      "title": "5.2 Hexagonal Architecture (Ports and Adapters)",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-hexagonal-architecture"
+    },
+    "SW:5.5": {
+      "number": "5.5",
+      "title": "5.5 Functional Core, Imperative Shell",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch05-domain-centric-architectures.html#sec-functional-core-imperative-shell"
     },
     "SW:7": {
       "number": "7",
@@ -44,6 +218,11 @@
       "number": "8",
       "title": "8. Strategic Domain-Driven Design",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch08-strategic-ddd.html#sec-strategic-ddd"
+    },
+    "SW:9.6": {
+      "number": "9.6",
+      "title": "9.6 Anti-Corruption Layers and Legacy Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch09-tactical-domain-modeling.html#sec-anti-corruption"
     }
   }
 }

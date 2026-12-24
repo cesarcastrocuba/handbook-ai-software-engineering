@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ a [label="Order assistant"]; b [label="Assistant of the\ncontact centre"]; c [label="Coding agent\n(reading only)"]; s [class="focal", label="MCP server\nfor orders"]; k [label="Checks: identity,\nrights, limits"]; o [label="Order service"]; a -> s; b -> s; c -> s; s -> k -> o;
+}

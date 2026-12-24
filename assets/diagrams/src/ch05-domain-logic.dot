@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Customer: 'The kettle\ncame broken, I want\nmy money'"]; m [class="focal", label="Model:\nunderstands text"]; f [label="Facts:\nreason = damaged\nwish = refund"]; r [label="Code: deadline,\nvalue, history,\nrights"]; x [label="Decision:\nrefund 24.90"]; g [label="Model:\nformulates the\nanswer"]; q -> m -> f -> r -> x -> g;
+}

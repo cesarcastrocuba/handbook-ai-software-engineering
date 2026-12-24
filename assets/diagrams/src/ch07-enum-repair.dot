@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Warehouse: new state\nPARTIALLY_SHIPPED"]; v [label="Validation:\nunknown value"]; r [class="focal", label="Repair: nearest\nvalue = SHIPPED"]; m [label="Assistant: 'Your\norder is on\nits way'"]; c [label="Customer waits for\nthe second parcel"]; u [label="Unknown stays\nunknown, alert"]; w -> v -> r -> m -> c; v -> u [style=dashed, label="correction"];
+}
