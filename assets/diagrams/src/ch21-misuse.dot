@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Figure describes\nthe work"]; t [class="focal", label="Figure becomes\na target"]; b [label="Behaviour adapts"]; f [label="Figure improves,\nwork does not"]; r [label="Rule: teams own\ntheir figures"]; m -> t -> b -> f; r -> t [style=dashed, label="prevents"];
+}

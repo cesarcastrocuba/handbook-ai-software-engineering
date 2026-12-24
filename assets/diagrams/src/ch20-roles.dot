@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Person: goal\nand decision"]; c [label="Coordinator"]; b [label="Builder:\nmay write"]; r [class="focal", label="Reviewer: fresh\ncontext, may\nonly read"]; s [label="Researcher:\nreads widely,\nreports briefly"]; t [label="Tests and rules"]; p -> c; c -> s; c -> b; b -> t -> r; r -> c [style=dashed, label="findings"];
+}

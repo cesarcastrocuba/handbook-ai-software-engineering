@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="New version\nannounced"]; p [class="focal", label="Pinned version\nstays in use"]; t [label="Own tasks:\nold against new"]; f [label="Few teams first"]; a [label="All, old one\nstays reachable"]; n -> p; n -> t -> f -> a; f -> p [style=dashed, label="back"];
+}

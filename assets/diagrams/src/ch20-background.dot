@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Trigger: time,\nevent"]; l [class="focal", label="Commission with\nlimits: scope,\ncost, number"]; w [label="Work"]; r [label="Few results,\ngood ones"]; o [label="Owner reads\nand decides"]; e [label="No benefit for\n4 weeks: end"]; t -> l -> w -> r -> o; o -> l [style=dashed, label="adjusts"]; o -> e;
+}

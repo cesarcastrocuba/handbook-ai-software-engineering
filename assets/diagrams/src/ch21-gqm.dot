@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ d [label="Decision to\nbe made"]; q [label="Question"]; m [class="focal", label="Few figures,\neach with a\ncounterpart"]; b [label="State before,\ncomparison"]; a [label="Answer with\nuncertainty"]; d -> q -> m -> b -> a; a -> d [style=dashed];
+}

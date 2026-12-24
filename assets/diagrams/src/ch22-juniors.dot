@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ t [label="Task slightly\ntoo difficult"]; o [class="focal", label="Own attempt\nwithout agent"]; a [label="Agent as tutor:\nquestions, hints"]; e [label="Explain to a\nperson"]; r [label="Real responsibility,\na little larger"]; t -> o -> a -> e -> r; r -> t [style=dashed];
+}

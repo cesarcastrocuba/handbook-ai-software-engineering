@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Large task"]; q [class="focal", label="Shared files,\ncontracts,\ndecisions?"]; p [label="Parallel: own\nworkspace each"]; s [label="First the common\npart, then parallel"]; o [label="One after\nanother"]; i [label="Integration"]; w -> q; q -> p [label="none"]; q -> s [label="few"]; q -> o [label="many"]; p -> i; s -> i; o -> i;
+}

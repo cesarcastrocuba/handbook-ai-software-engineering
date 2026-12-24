@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ m [label="Module by agent,\ngreen, 8 months"]; n [class="focal", label="Nobody has\nread it"]; i [label="02:15: orders\nstop"]; a [label="Agent proposes\n4 wrong causes"]; h [label="3 hours, 11 people\non the phone"]; c [label="Cause: queue\nfull by design"]; e [label="Two names and\nan exercise per\nmodule"]; m -> n -> i -> a -> h -> c -> e;
+}
