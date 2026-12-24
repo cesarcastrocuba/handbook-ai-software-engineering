@@ -105,8 +105,8 @@ then loses exactly those who benefit most. This kind of selection cannot be corr
 calculation.
 
 **Why it is needed.** A result with freelancers on a small new program says little about experts in
-a large code base that they know well. The two sentences at the beginning of this chapter come from
-exactly these two situations. They do not contradict each other at all.
+a large, familiar code base. The two sentences at the beginning of this chapter come from exactly
+these two situations. They do not contradict each other at all.
 
 ### 3.1.5 The Age of a Result
 
@@ -727,6 +727,6 @@ has 24 hours to answer, and so far the answer has always come within the hour.
   Contributions". *IEEE Symposium on Security and Privacy*, 2022.
 - Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.
 - Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". 2026.
-- Stack Overflow. *Developer Survey 2025*.
+- Stack Overflow. *Developer Survey*, 2025 and 2026.
 - Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments: A Practical Guide to
   A/B Testing*. Cambridge University Press, 2020.

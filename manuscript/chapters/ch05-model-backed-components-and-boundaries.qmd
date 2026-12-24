@@ -48,9 +48,9 @@ structure, cut off because a limit was reached. Refused: the model or a filter d
 for harmless reasons. Wrong: valid, complete and false. The first three are recognized by code at
 once. The fourth is recognized by a check of the content, by a user or by nobody. Each kind receives
 its own type inside the adapter and its own number in monitoring. The adapter maps the kinds to the
-outcomes that the caller knows (Section 5.2). A missing answer or one that stays broken becomes
-"unavailable". A refusal, or an answer that fails the check of its content, becomes "needs a
-person".
+outcomes that the caller knows (Section 5.2). A missing answer becomes "unavailable". A refusal, an
+answer that stays broken, or one that fails the check of its content becomes "needs a person". "Not
+understood" is a valid answer in which the model reports an unclear question.
 
 **Why it is needed.** Many programs know two states: answer and error. A refusal then appears as an
 answer, and the customer reads "I cannot help with that" about their own order. The cut-off text

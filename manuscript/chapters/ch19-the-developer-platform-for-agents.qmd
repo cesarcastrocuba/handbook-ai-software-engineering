@@ -86,8 +86,9 @@ tools.
 
 **Why it is needed.** Three properties together are dangerous: access to private data, contact with
 foreign content and a way out. Simon Willison calls them the "lethal trifecta". If one is missing, a
-planted instruction can hardly steal data, and the way out is the easiest one to remove. It can
-still change code, so reviews and the protected rules of Section 19.2 remain necessary.
+planted instruction can hardly steal data, and the way out is the easiest one to remove. The
+instruction can still change code, so reviews and the protected rules of Section 19.2 remain
+necessary.
 
 ### 19.1.4 Test Data
 

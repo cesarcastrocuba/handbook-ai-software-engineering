@@ -75,7 +75,7 @@ in the version that was current in December
 - Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
 - Spracklen, J. et al. "We Have a Package for You! A Comprehensive Analysis of Package
   Hallucinations by Code Generating LLMs". *USENIX Security Symposium*, 2025.
-- Stack Overflow. *Developer Survey 2025*.
+- Stack Overflow. *Developer Survey*, 2025 and 2026.
 - Vaswani, A. et al. "Attention Is All You Need". *NeurIPS*, 2017.
 - Yang, J. et al. "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering".
   *NeurIPS*, 2024.
@@ -302,7 +302,6 @@ in the version that was current in December
 - Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
 - Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*. Apress,
   2019.
-- Stack Overflow. *Developer Survey*, 2025 and 2026.
 - Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
   1997.
 - Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard

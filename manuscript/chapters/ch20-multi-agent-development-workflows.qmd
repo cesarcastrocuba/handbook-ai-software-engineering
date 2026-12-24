@@ -252,7 +252,7 @@ or started anew. Starting anew is a real option: with a good task, a new attempt
 state is often cheaper than resolving conflicts. Unfinished work is protected by a flag, see
 {SW:21.5}. {SW:21.4} describes trunk-based development.
 
-**Why it is needed.** While an agent has been waiting for a review for five days, 200 changes have
+**Why it is needed.** While an agent has been waiting for a review for five days, 100 changes have
 been merged. Its solution was right. It belongs to a different piece of software.
 
 ### 20.3.2 Merge Queues

@@ -682,7 +682,7 @@ they were closed. Somebody would only have had to ask.
 - Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
   2025.
 - GitHub. "Spec-driven development with AI: Get started with a new open source toolkit". 2025.
-- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
+- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
 - Adzic, G. *Specification by Example*. Manning, 2011.
 - Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986. Reprinted
   in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.

@@ -367,9 +367,10 @@ does not change the total. The sum of the partial refunds never exceeds the amou
 load returns the same. If a case fails, the tool reduces it to the smallest one that still fails.
 
 ```python
-@given(orders(), permutations_of_items())
-def test_total_does_not_depend_on_order(order, permutation):
-    assert total(order) == total(order.with_items(permutation))
+@given(orders(), st.data())
+def test_total_does_not_depend_on_order(order, data):
+    shuffled = data.draw(st.permutations(order.items))
+    assert total(order) == total(order.with_items(shuffled))
 ```
 
 **Why it is needed.** Examples show what we have thought of. Our errors are in the rest. A machine

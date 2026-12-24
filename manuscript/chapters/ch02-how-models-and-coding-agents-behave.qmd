@@ -141,7 +141,7 @@ Decide what to do when an answer is unsatisfactory.
 | :--- | :--- | :--- |
 | Correct in the same conversation | Direction is right, a detail is wrong | Fast; earlier errors remain in the context |
 | Start again with a better request | Direction is wrong | Clean; needs a clear description of the task |
-| Write it yourself | Third attempt fails | Certain; also shows what the description lacked |
+| Write it yourself | Third attempt fails | Safe; also shows what the description lacked |
 :::
 
 ## 2.2 Nondeterminism and Its Consequences {#sec-nondeterminism-consequences}
@@ -569,7 +569,7 @@ change to the instructions and each new tool can be judged within a day. The dis
 **Definition.** Reading critically means extracting from an announcement what is relevant to one's
 own decision.
 
-**Purpose.** It protects against restlessness and against missing real progress.
+**Purpose.** It protects against constant switching and against missing real progress.
 
 **What it includes.** Five questions. Which tasks were measured? Who measured, with what interest?
 With which settings and at what cost? How large is the difference compared with the variation? What

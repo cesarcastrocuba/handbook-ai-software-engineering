@@ -134,7 +134,7 @@ Decide how new questions about the use of AI are answered.
 | :--- | :--- | :--- |
 | By the engineer, on the basis of principles | Experienced people, reversible consequences | Fast; differences are accepted |
 | By a small group within two days | Data, rights or external effects involved | Consistent; must really answer in time |
-| By a central office | Legal questions, contracts | Certain; slow, should remain rare |
+| By a central office | Legal questions, contracts | Safe; slow, should remain rare |
 :::
 
 ## 4.2 A Clear AI Stance {#sec-clear-ai-stance}
@@ -483,7 +483,7 @@ Choose the protection for highly sensitive repositories.
 | :--- | :--- | :--- |
 | Same tools with additional filter | Sensitive parts can be recognized | Simple; depends on the filter |
 | Self-hosted model | Strict requirements, enough volume | Full control; weaker models, more effort |
-| No AI tools in this place | Few, stable, critical components | Certain; people there need an explanation and time |
+| No AI tools in this place | Few, stable, critical components | Safe; people there need an explanation and time |
 :::
 
 ## 4.5 What Not to Delegate {#sec-what-not-to-delegate}

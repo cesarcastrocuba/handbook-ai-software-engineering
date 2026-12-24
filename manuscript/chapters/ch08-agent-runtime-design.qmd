@@ -256,7 +256,7 @@ Choose how running processes survive a new release.
 | :--- | :--- | :--- |
 | Translate old states | Small change to the format | All run with the new code; translation needs tests |
 | Finish with the old version | Short processes, big change | No translation; two versions for a time |
-| End in an orderly way and hand over | Few processes, meaning has changed | Certain; people must take over |
+| End in an orderly way and hand over | Few processes, meaning has changed | Safe; people must take over |
 :::
 
 ## 8.3 Sandboxes and Permissions {#sec-sandboxes-permissions}
@@ -474,7 +474,7 @@ Decide what follows an unknown outcome.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Query the state with the key | Service offers a query | Certain; one more call |
+| Query the state with the key | Service offers a query | Safe; one more call |
 | Repeat with the same key | Service recognizes keys | Simple; key must be stored beforehand |
 | Hand over to a person | Neither is possible, the value matters | Slow; the tool should be improved |
 :::

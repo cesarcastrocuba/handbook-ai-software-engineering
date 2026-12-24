@@ -343,7 +343,7 @@ lists less reliably. Put rules that always apply into checks and keep the task t
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the cut of a larger piece of work.
+Choose how to divide a larger piece of work.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
@@ -672,7 +672,7 @@ permitted in titles.
   Assistants: Successes and Challenges". *ICSE*, 2024.
 - Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
-- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
+- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
 - Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
 - Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.

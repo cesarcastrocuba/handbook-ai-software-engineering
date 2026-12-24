@@ -341,7 +341,7 @@ Choose the means for a mass change.
 | :--- | :--- | :--- |
 | Transformation by a tool | Pattern can be described exactly | Repeatable; special cases remain |
 | Agent for each unit | Pattern varies, check is automatic | Flexible; errors vary, so check each one |
-| By hand | Fewer than about 15 places or very sensitive | Certain; no preparation |
+| By hand | Fewer than about 15 places or very sensitive | Safe; no preparation |
 :::
 
 ## 18.4 Incremental Replacement {#sec-incremental-replacement}
@@ -598,10 +598,10 @@ On this Friday, the new module sold 40 espresso machines at less than cost price
 customer. He was a dealer. Others followed when it got around in a forum. The price was right. Only
 the limit was missing. At half past ten, a clerk in the warehouse noticed that a pallet was going to
 a private address. By then, there were 5,300 orders above the limit. The switch led back to the old
-module within a minute, since it was still able to run. This had been planned for the first year.
-For the months after the end of support, extended support had been bought, and the old module was
-closed to the outside. It was the decision that saved the day. The loss was 173,000 euros. The
-deliveries were honoured, as the prices had been displayed.
+module within a minute, since it was still able to run. This had been planned for the first year,
+and it was the decision that saved the day. For the months after the end of support, extended
+support had been bought, and the old module was closed to the outside. The loss was 173,000 euros.
+The deliveries were honoured, as the prices had been displayed.
 
 The experienced engineer, already retired, was reached by telephone in the evening. "Type K? Of
 course," he said. "Why did nobody ask me?" He had been asked 340 questions. This one had not been

@@ -85,9 +85,11 @@ colleague. Now it is a statistical property of the code and is applied a hundred
 
 **Purpose.** It explains why structure is lost without anybody damaging it.
 
-**What it includes.** GitClear, a provider of analysis tools, evaluated 623 million changes from 2023 to 2026. The share of moved lines, a sign of refactoring, had been 21% in an earlier evaluation for 2022. It fell to 3.8% in the measured part of 2026. Repeated blocks
-rose by 81% between 2023 and 2026. Whether agents alone are the reason cannot be concluded from
-this. The direction fits what teams observe: something is added, and nothing is brought together.
+**What it includes.** GitClear, a provider of analysis tools, evaluated 623 million changes from
+2023 to 2026. The share of moved lines, a sign of refactoring, had been 21% in an earlier evaluation
+for 2022. It fell to 3.8% in the measured part of 2026. Repeated blocks rose by 81% between 2023 and
+2026. Whether agents alone are the reason cannot be concluded from this. The direction fits what
+      teams observe: something is added, and nothing is brought together.
 
 **Why it is needed.** A person who writes the same thing for the third time becomes annoyed and
 tidies up. This annoyance was one of the most important tools of our profession. An agent writes it
@@ -437,7 +439,7 @@ Choose the reaction to a change that worsens the structure.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Block | A rule with a clear intention is violated | Certain; exception only through the owner |
+| Block | A rule with a clear intention is violated | Safe; exception only through the owner |
 | Report in the review | Judgement needed: duplicate, size, direction | Person decides; can be overlooked |
 | Observe the trend | No single change is to blame | Leads to planned tidying up |
 :::

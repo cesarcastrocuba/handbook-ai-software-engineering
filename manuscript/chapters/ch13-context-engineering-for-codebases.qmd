@@ -601,7 +601,8 @@ each that refers to the common one.
 ## Different from what you expect
 - Amounts are integers in cents, type `Money`. Never `float`.
 - Never retry a capture. Ask for its state first (docs/decisions/0014.md).
-- Reports still read `payment_events_old` (until the new table is filled, planned 1 July; then delete this line).
+- Reports still read `payment_events_old` until the new table is filled
+  (planned 1 July; then delete this line).
 
 ## Stop and ask
 - Changes in `contracts/`; more than ten files; a test that contradicts the task.

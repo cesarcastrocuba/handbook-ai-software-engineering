@@ -2,9 +2,9 @@
 
 This appendix brings together the standards, specifications, laws and frameworks that matter for
 building software with models and with coding agents. Each entry gives the edition on which the text
-relies, its use and the chapters to which it belongs. An asterisk marks entries that no chapter
-names. They complete the picture, and their numbers point to chapters on a related subject. The
-References give the full details of the sources that the chapters recommend.
+relies, its use and the chapters to which it belongs. An asterisk after the name marks entries that
+no chapter names. They complete the picture, and their numbers point to chapters on a related
+subject. The References give the full details of the sources that the chapters recommend.
 
 **How to read the catalogue.** *Laws* bind, within their scope. *Standards* describe requirements or
 guidance that can be adopted. *Specifications* define protocols and formats. *Frameworks and
@@ -21,13 +21,13 @@ current edition before you rely on a field name, a clause or a date.
 | AGENTS.md | Agentic AI Foundation, open format | Instructions for agents in a repository | 13, 23 |
 | Agent Skills | Open specification, agentskills.io | Reusable procedures that are loaded when needed | 13, 19 |
 | JSON Schema | Draft 2020-12 | Form of outputs and tool parameters | 7 |
-| OpenAPI Specification | OpenAPI Initiative, version 3.1 or later | Description of interfaces, comparison of versions | 7, 17* |
-| CloudEvents | Cloud Native Computing Foundation, version 1.0 | Common envelope for events | 11, 17* |
-| Trace Context | W3C Recommendation, 2021 | One trace across services and agents | 9* |
+| OpenAPI Specification* | OpenAPI Initiative, version 3.1 or later | Description of interfaces, comparison of versions | 7, 17 |
+| CloudEvents* | Cloud Native Computing Foundation, version 1.0 | Common envelope for events | 11, 17 |
+| Trace Context* | W3C Recommendation, 2021 | One trace across services and agents | 9 |
 | Semantic conventions for generative AI | OpenTelemetry; status Development | Names of fields for calls, tools and agents | 9, 19 |
 | MADR | Markdown Architectural Decision Records, version 4.0.0 | Form of a decision record | 16 |
-| Conventional Commits | Version 1.0.0 | Machine-readable kinds of changes | 15, 20* |
-| Semantic Versioning | Version 2.0.0 | Promise on the compatibility of a version | 7, 20* |
+| Conventional Commits* | Version 1.0.0 | Machine-readable kinds of changes | 15, 20 |
+| Semantic Versioning* | Version 2.0.0 | Promise on the compatibility of a version | 7, 20 |
 
 : Protocols and formats
 
@@ -42,7 +42,7 @@ current edition before you rely on a field name, a clause or a date.
 | Application Security Verification Standard | OWASP, version 5.0, 2025 | Requirements that a review can check | 15 |
 | Top 10 for LLM Applications | OWASP, edition 2026 | Common weaknesses of components with a model | 7 |
 | Top 10 for Agentic Applications | OWASP, for 2026 | Common weaknesses of agents, including coding agents | 8, 19 |
-| SPDX and CycloneDX | SPDX 3.0, 2024; OWASP Foundation | Inventory of components | 19* |
+| SPDX and CycloneDX* | SPDX 3.0, 2024; OWASP Foundation | Inventory of components | 19 |
 
 : References on secure development
 
@@ -53,14 +53,14 @@ development with AI.
 
 | Reference | Issuer and edition | Use in development | See |
 | :--- | :--- | :--- | :--- |
-| ISO/IEC 25010 | ISO/IEC, 2023 | Names of quality attributes | 9* |
-| ISO/IEC 25059 | ISO/IEC, 2023 | Quality model for AI systems | 9, 10* |
-| ISO/IEC/IEEE 29148 | ISO/IEC/IEEE, 2018 | Properties of good requirements | 12* |
+| ISO/IEC 25010* | ISO/IEC, 2023 | Names of quality attributes | 9 |
+| ISO/IEC 25059* | ISO/IEC, 2023 | Quality model for AI systems | 9, 10 |
+| ISO/IEC/IEEE 29148* | ISO/IEC/IEEE, 2018 | Properties of good requirements | 12 |
 | EARS | Mavin and others, 2009 | Simple forms of sentences for requirements | 12 |
-| ISO/IEC/IEEE 42010 | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 16* |
+| ISO/IEC/IEEE 42010* | ISO/IEC/IEEE, 2022 | Views and descriptions of an architecture | 16 |
 | C4 model | Brown, c4model.com | Levels of architecture diagrams | 16 |
-| ISO/IEC/IEEE 29119 | ISO/IEC/IEEE, several parts | Terms and documents of testing | 10, 14* |
-| ISO/IEC TS 42119-2 | ISO/IEC, 2025 | Overview of testing AI systems | 10* |
+| ISO/IEC/IEEE 29119* | ISO/IEC/IEEE, several parts | Terms and documents of testing | 10, 14 |
+| ISO/IEC TS 42119-2* | ISO/IEC, 2025 | Overview of testing AI systems | 10 |
 
 : References on quality, requirements and architecture
 
@@ -74,8 +74,8 @@ AI Governance Handbook* treats the AI Act in detail.
 | Product liability | Directive (EU) 2024/2853 | Software is a product; missing updates can be a defect | 4 |
 | Cyber Resilience Act | Regulation (EU) 2024/2847 | Security over the life of products with digital elements | 4 |
 | AI Act | Regulation (EU) 2024/1689, amended by (EU) 2026/1744 | Duties for systems that contain models, according to their use | 4 |
-| General Data Protection Regulation | Regulation (EU) 2016/679 | Personal data in prompts, logs, cases and test data | 4, 9, 10* |
-| Copyright in the digital single market | Directive (EU) 2019/790 | Text and data mining, reservation of rights | 4* |
+| General Data Protection Regulation* | Regulation (EU) 2016/679 | Personal data in prompts, logs, cases and test data | 4, 9, 10 |
+| Copyright in the digital single market* | Directive (EU) 2019/790 | Text and data mining, reservation of rights | 4 |
 
 : Laws with consequences for development
 

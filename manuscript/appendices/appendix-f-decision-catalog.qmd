@@ -96,7 +96,7 @@ record (Sections 16.2 and 23.3.1).
 | :--- | :--- | :--- |
 | Choose the way to structured data. | Schema guaranteed by the interface; Tool request with typed parameters; Free text with subsequent extraction | 7.1 |
 | Decide what happens with a value that does not fit. | Reject and hand over; Mark as unclear and continue; Ask the model again with the error | 7.2 |
-| Choose the cut of a tool. | One tool per user task; Several small tools to combine; General query tool, reading only | 7.3 |
+| Choose the scope of a tool. | One tool per user task; Several small tools to combine; General query tool, reading only | 7.3 |
 | Decide how tools are offered to an application. | Functions in the same program; MCP server of the domain team; Foreign server | 7.4 |
 | Choose the treatment of a new value in a list. | Readers reject unknown values; Readers mark unknown values and continue; New field beside the old one | 7.5 |
 
@@ -144,7 +144,7 @@ record (Sections 16.2 and 23.3.1).
 | :--- | :--- | :--- |
 | Choose the mode when you begin a task. | Completion or by hand; Conversation; Delegation | 11.1 |
 | Decide on a task with high damage and expensive checking. | By hand, agent as an opponent; In small steps, each one checked; First make checking cheaper, then delegate | 11.2 |
-| Choose the cut of a larger piece of work. | By behaviour, one visible function each; By layer: first the interface, then the content; Mechanical part separated from the thoughtful one | 11.3 |
+| Choose how to divide a larger piece of work. | By behaviour, one visible function each; By layer: first the interface, then the content; Mechanical part separated from the thoughtful one | 11.3 |
 | Choose how closely an agent is accompanied. | Plan and result; Plan, stopping points, result; Step by step | 11.4 |
 | Decide on the future of a successful prototype. | Delete and build anew; Adopt single parts after a review; Leave as a personal tool | 11.5 |
 

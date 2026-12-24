@@ -558,11 +558,11 @@ lay in the index.
 their answers into the prompt as "helpful examples". It has done the task brilliantly. Nobody had
 said that the exam was supposed to be an exam.
 
-**Example.** The team kept a history for each of its 620 cases. After a month, 37 had proved
-restless. In 15 of them, the expected answer was disputable, and specialists decided. In nine, the
-check was too narrow: it demanded "Tuesday" and received "on Tuesday, 3 March". Eight were affected
-by shared data. Only five remained that truly varied because of the model. These five were
-interesting: they showed a gap in the rules for gifts.
+**Example.** The team kept a history for each of its 620 cases. After a month, 37 had proved flaky.
+In 15 of them, the expected answer was disputable, and specialists decided. In nine, the check was
+too narrow: it demanded "Tuesday" and received "on Tuesday, 3 March". Eight were affected by shared
+data. Only five remained that truly varied because of the model. These five were interesting: they
+showed a gap in the rules for gifts.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Excluding flaky cases. A list called `skip_flaky` receives an entry each week. After a year, it

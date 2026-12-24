@@ -255,10 +255,10 @@ on to all calls.
 
 **Purpose.** It prevents parts from working on something that nobody is waiting for any more.
 
-**What it includes.** The deadline applies to the whole operation, for instance four seconds. Every
-part receives what remains. A retry takes place only if enough time is left. With streaming, there
-are two limits: until the first word and between two words. Calls whose deadline has passed are
-ended at the supplier as well. {SW:15.4} describes the basis.
+**What it includes.** The deadline applies to the whole operation, for instance eight seconds where
+the goal is four. Every part receives what remains. A retry takes place only if enough time is left.
+With streaming, there are two limits: until the first word and between two words. Calls whose
+deadline has passed are ended at the supplier as well. {SW:15.4} describes the basis.
 
 **Why it is needed.** Each layer has a timeout of ten seconds, and each considers this moderate.
 Three layers in sequence make thirty. The user left after eight, and the system is still working on

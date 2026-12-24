@@ -255,7 +255,7 @@ Decide what happens with a value that does not fit.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Reject and hand over | Effect on money, goods or promises | Certain; costs work by people |
+| Reject and hand over | Effect on money, goods or promises | Safe; costs work by people |
 | Mark as unclear and continue | Later steps can handle "unclear" | Process continues; the rate must be observed |
 | Ask the model again with the error | Form is wrong, content is probably right | Usually succeeds; at most two attempts |
 :::
@@ -365,7 +365,7 @@ a friendly sign.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose the cut of a tool.
+Choose the scope of a tool.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
@@ -589,7 +589,7 @@ Choose the treatment of a new value in a list.
 
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
-| Readers reject unknown values | Wrong handling is expensive | Certain; the extension must be coordinated |
+| Readers reject unknown values | Wrong handling is expensive | Safe; the extension must be coordinated |
 | Readers mark unknown values and continue | Display, reports | Robust; needs a counter with an owner |
 | New field beside the old one | Many unknown readers | Old readers undisturbed; ambiguous for a while |
 :::
