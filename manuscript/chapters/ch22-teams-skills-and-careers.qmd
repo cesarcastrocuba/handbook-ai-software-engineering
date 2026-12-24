@@ -257,9 +257,9 @@ Beginners were taught through simple tasks. Agents now do these. This section fi
 Whoever stops will notice it when nobody is left. In addition, beginners ask questions that nobody
 asks any more. A study by Brynjolfsson, Chandar and Chen on payroll data in the USA, revised in
 August 2026, found a clear pattern. In the occupations most exposed to AI, employment of people aged
-22 to 25 had not kept pace with that of less exposed peers and was 19% lower than it would have
-been. For experienced people, there was no such gap. The authors show a connection and not a law of
-nature.
+22 to 25 had not kept pace with that of less exposed peers. It was 19% lower than it would otherwise
+have been. For experienced people, there was no such gap. The authors show a connection and not a
+law of nature.
 
 **Why it is needed.** The calculation of each individual company is right: a beginner costs more
 than an agent. If all of them calculate in this way, there will be no experienced people in ten
