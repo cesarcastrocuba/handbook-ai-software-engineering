@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="Wish of the\nbusiness"]; u [class="focal", label="Understanding:\nrules, exceptions,\nconsequences"]; d [label="Design:\nboundaries,\nnames, data"]; c [label="Writing code:\nnow cheap"]; v [label="Proof that it works\nand stays changeable"]; w -> u -> d -> c -> v; v -> u [style=dashed, constraint=false, label="learning"];
+}

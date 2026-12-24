@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ w [label="A piece of work"]; j [label="Judgement: values,\npriorities, risk"]; l [label="Learning: knowledge\nthe team must have"]; e [label="Effect: cannot be\nundone or checked"]; k [class="focal", label="People do it.\nAgents may prepare"]; d [label="Delegate with\nchecks"]; w -> j; w -> l; w -> e; j -> k; l -> k; e -> k; w -> d [style=dashed, label="none applies"];
+}

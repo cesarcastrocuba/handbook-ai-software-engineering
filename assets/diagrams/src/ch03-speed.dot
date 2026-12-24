@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ n [label="New, small task,\nunknown field"]; k [label="Known repository,\nexpert, high\nquality bar"]; f [class="focal", label="Effect on time"]; p [label="Large gain,\nstudies from 2023"]; q [label="Loss in early 2025,\nuncertain gain\nin 2026"]; n -> f; k -> f; f -> p; f -> q;
+}

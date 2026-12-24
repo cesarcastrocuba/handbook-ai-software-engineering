@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ b [label="Public benchmark:\nshortlist"]; q [label="Questions:\ntasks, contamination,\ntests, harness, cost"]; o [class="focal", label="Own tasks:\n30 to 60, solved\nand reviewed"]; d [label="Decision with\ndate"]; b -> q -> o -> d; d -> o [style=dashed, constraint=false, label="repeat quarterly"];
+}

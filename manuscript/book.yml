@@ -1,7 +1,10 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
 front: []
 chapters:
-  - chapters/01-example.qmd
+  - chapters/ch01-ai-software-engineering-foundations.qmd
+  - chapters/ch02-how-models-and-coding-agents-behave.qmd
+  - chapters/ch03-what-the-evidence-says.qmd
+  - chapters/ch04-principles-and-an-engineering-ai-stance.qmd
 back: []
 appendices: []
 references: []

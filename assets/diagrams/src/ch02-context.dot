@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ s [label="Instructions"]; h [label="History"]; f [label="Files, results\nof tools"]; c [class="focal", label="Context:\nlimited, read anew\neach time"]; m [label="Model:\nprobabilities of\nthe next token"]; t [label="Token chosen,\nadded to the text"]; s -> c; h -> c; f -> c; c -> m -> t; t -> c [style=dashed, constraint=false, label="repeat"];
+}

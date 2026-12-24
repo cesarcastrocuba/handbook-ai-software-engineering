@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ p [label="Enterprise policy:\nrisk, law, values"]; s [class="focal", label="Engineering stance:\none page,\ndecides cases"]; e [label="Environment:\nrights, approved tools,\nchecks"]; r [label="Repository:\ninstructions for\nthis code"]; w [label="Daily work"]; p -> s; s -> e; s -> r; e -> w; r -> w; w -> s [style=dashed, constraint=false, label="new cases"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ q [label="Same request"]; a [label="Run 1: right"]; b [label="Run 2: right,\nother design"]; c [label="Run 3: wrong"]; r [class="focal", label="Rate, range and\nkinds of error"]; d [label="Decision:\naccept, limit,\nchange"]; q -> a; q -> b; q -> c; a -> r; b -> r; c -> r; r -> d;
+}
