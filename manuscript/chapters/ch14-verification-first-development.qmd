@@ -646,9 +646,9 @@ runs at night report, and what they find becomes a test.
 | Reading by a person | Every line, at once | By risk (15.6) | By risk, text first | The text always, the code in samples, in full for the class Red |
 
 The table is a starting point. For money, rights, personal data and security, the automatic checks
-of the next column to the right apply as well, and some tests are hidden from the author. The
-reading does not shrink. Such a change is in the class Red of Section 15.6, and the owner and a
-second person read it, whatever the way of working.
+of the next column to the right apply as well. Some tests are hidden from the author. The reading
+does not shrink. Such a change is in the class Red of Section 15.6, and the owner and a second
+person read it, whatever the way of working.
 
 The last column applies where a language model generates the code. For a generator with fixed rules,
 less is enough. Its version is pinned, the pipeline generates again and compares, and tests cover
