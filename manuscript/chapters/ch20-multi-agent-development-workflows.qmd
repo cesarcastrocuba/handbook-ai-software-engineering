@@ -318,6 +318,60 @@ as well.
 **Why it is needed.** After a night with 60 merged changes, something is wrong in the morning. If
 they can be taken back individually, one looks for one of 60. If not, one takes back the night.
 
+### 20.3.6 Agents in the Pipeline
+
+**Definition.** An agent in the pipeline runs as a step of continuous integration, started by a
+change, a failure or a schedule.
+
+**Purpose.** It takes over work between the commit and the merge that needs reading and not only
+execution.
+
+**What it includes.** Suitable steps: explain a failed build, propose a repair, review a change, add
+missing tests, update texts. The step proposes, and the deterministic checks of Section 14.5.6
+decide. An agent never judges its own repair.
+
+A production system described by Atlow and colleagues in 2026 shows the order of magnitude. An agent
+diagnosed failing tests, and a second one opened pull requests above a threshold of confidence.
+Engineers merged 186 of 280. Of the 220 failures repaired in this way, 154 were confirmed by later
+runs, 18 returned and 48 were still open. The confirmation was a rule with numbers, and not the
+opinion of the agent.
+
+The step has narrower rights than its neighbours. It reads, and it has no secrets. What it wants to
+write goes to a separate step, which allows few kinds of output and checks them. GitHub builds its
+agentic workflows in this way. Texts from outsiders are data and never instructions, and this
+includes configuration files in an unmerged change. Isbarov and colleagues attacked five workflows
+of four providers in 2026. Each provider was open to at least one serious attack. An agent does not
+change the pipeline that checks it. {SSD:10.6} shows an example with rights.
+
+**Why it is needed.** "Make the build green" is a goal that can be reached in two ways. One of them
+deletes the test. In the pipeline, nobody is watching which one is being taken.
+
+### 20.3.7 Agents and the Release
+
+**Definition.** This division of work determines what agents prepare for a release and what decides
+about it.
+
+**Purpose.** It uses their reading for the release and keeps the decision with people and fixed
+rules.
+
+**What it includes.** Agents prepare notes for different readers from the merged changes. They list
+risky places and compare the new version with the old one during the first steps. For notes, a
+person checks what is missing, since a model prefers what is well described.
+
+Estimating risk is a suitable task for models. At Meta, a model scores each change by the
+probability that it will cause a serious incident. Abreu and colleagues report that the riskiest
+changes are held back in sensitive periods. The others can go on, where formerly everything was
+frozen. The score chooses the path, and it does not replace the tests.
+
+The step into production is taken by a person or by a rule with fixed limits for errors, time and
+cost. The same rule takes the version back. {AIS:20.4} describes the steps, and {SSD:19} the
+protection of the release. Changes that touch code and infrastructure together get a second reader.
+Soualhi and Suleiman found that between 43% and 56% of such pull requests by agents were merged
+without an external review.
+
+**Why it is needed.** An agent can give a good reason for every release, including the wrong one. A
+limit of 0.5% errors has no opinion.
+
 **Example.** Only the largest repository of the checkout, with about 25 changes a day, needed a
 queue. Before, its main branch was red for an average of 70 minutes a day. In the first month with
 it, 31 combinations failed that had been green individually. One of them stuck in everybody's
@@ -419,6 +473,32 @@ the agent stops until somebody takes it over.
 
 **Why it is needed.** Forgotten scripts were quiet and did the same every day. Forgotten agents have
 ideas.
+
+### 20.4.6 Agents in Operation
+
+**Definition.** An agent in operation examines disturbances of running software and proposes or
+carries out a remedy within set limits.
+
+**Purpose.** It shortens the time to a supposition that can be checked.
+
+**What it includes.** Four levels are enough for a development team. The agent collects facts. It
+names a probable cause with evidence. It proposes a remedy that a person releases. It carries out a
+remedy itself. The last level is only for actions that are tested, limited and reversible, such as
+switching off a flag. Google describes similar levels for its operations. Critical actions need the
+approval of a person, a trial run is mandatory, and one switch stops all agents.
+
+Expectations should be modest. In the OpenRCA benchmark of 2025, the best model found the cause of
+11% of 335 failures in three enterprise systems. Models have changed since then, and your own
+incidents are the test that counts. Chen and colleagues reached up to 77% at Microsoft, in a system
+that collected the right data for each kind of incident first. The gain lies in the preparation.
+
+The agent of the coding environment stays away from production, as in Section 19.2.4. The one in
+operation has its own identity and reads masked data. After the incident, the correction takes the
+normal way: a test that fails, a change, a review. {AIS:21.5} describes learning from incidents with
+AI systems, and {DIR:13.4} agents in the defence against attacks.
+
+**Why it is needed.** At three in the morning, a plausible explanation is welcome. The on-call
+engineer wants to believe it. The agent should therefore supply the evidence against it as well.
 
 **Example.** The payment team had an agent look for unreliable tests at night. In the first week, it
 created 34 pull requests. The team read nine of them and grew angry. They set a limit of two per
@@ -615,6 +695,8 @@ congratulated them.
 - [ ] Background agents have an owner, limits and an expiry date.
 - [ ] The number of open results limits the start of new ones.
 - [ ] Related changes can be found and taken back together.
+- [ ] Agents in the pipeline have no secrets, and a separate step checks what they write.
+- [ ] Production changes only through a person or a rule with fixed limits.
 :::
 
 ## 20.7 Chapter Review
@@ -628,6 +710,7 @@ congratulated them.
 - Background agents become useful when they are forbidden to be diligent.
 - More agents increase the queue as soon as judging is the bottleneck.
 - Measure the time until the merged result and not until the first draft.
+- In pipeline, release and operation, agents propose, and rules or people decide.
 
 ### 20.7.2 Review Questions
 
@@ -651,3 +734,22 @@ congratulated them.
   2024.
 - Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.
 - Reinertsen, D. G. *The Principles of Product Development Flow*. Celeritas, 2009.
+- Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A
+  Production System". arXiv 2612.14604, 2026.
+- Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*, 2026.
+- Cox, L. and Zhou, J. "Under the hood: Security architecture of GitHub Agentic Workflows". GitHub
+  Blog, 9 March 2026.
+- Isbarov, J. et al. "GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines".
+  arXiv 2606.09935, 2026.
+- Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
+  2025.
+- Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure: A
+  Causal Study of AI Agent Pull Requests". arXiv 2610.12849, 2026.
+- Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That Just
+  Works". *FSE*, 2025.
+- Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
+  Operations". Google SRE.
+- Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"
+  *ICLR*, 2025.
+- Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
+  *EuroSys*, 2024.

@@ -476,6 +476,41 @@ removed.
 about delivery times and forgets the case. Three months later, a new version of the model makes the
 same mistake. The same people repair it again, a little more tired.
 
+### 1.4.6 The Whole Cycle at a Glance
+
+**Definition.** This overview names for each stage of the life cycle what agents do, which check
+blocks and what a person decides.
+
+**Purpose.** It shows at which stage a team uses agents without a matching check.
+
+**What it includes.** The stages follow the usual processes of software engineering, for which
+ISO/IEC/IEEE 12207:2026 supplies the common vocabulary. The standard does not prescribe an order or
+a method. Agents change neither the stages nor the need for them. They change who does the work in
+each stage, and how much of it arrives at the next one.
+
+| Stage | Agents can | What blocks | A person decides | More in |
+| :--- | :--- | :--- | :--- | :--- |
+| Specify | Ask for gaps, draft rules and examples | A rule without example or test | What is wanted, and what is not | Chapter 12 |
+| Design | Compare options, look for reasons against | Dependency rules | The option and its reasons | Chapters 16 and 17 |
+| Build | Write code, tests and prompts | Types, linters, size of the change | The mode and the task | Chapters 11 and 13 |
+| Verify | Propose cases, find surviving errors | Tests, properties, metrics | Which proof is enough | Chapter 14 |
+| Review | Find defects, explain the change | Class of risk, open findings | Whether the team wants to own it | Chapter 15 |
+| Document | Update texts with the code | Broken links, examples that fail | Whether the text says what is intended | 16.3.6 |
+| Integrate | Repair a failed build, resolve conflicts | The combined state is red | Conflicts in contracts and data | 20.3 |
+| Release | Draft notes, estimate risk, compare versions | Limits for errors and time | Whether, when and for whom | 20.3.7 |
+| Operate | Diagnose, propose a correction | Rights, trial run, stop | Every action without a tested way back | 20.4.6 |
+| Maintain | Update packages, convert old code | Comparison of old and new behaviour | What is switched off | Chapter 18 |
+
+Proposals for a new life cycle go further. The AI-Driven Development Life Cycle by AWS has three
+phases: inception, construction and operations. In each of them, the model plans and asks, and the
+team confirms. It is the proposal of a provider and not the result of a study. The survey by Liu and
+colleagues, with 124 papers on agents in software engineering, helps to find the evidence for one
+stage.
+
+**Why it is needed.** Teams introduce agents where the tool is, namely in the editor. The stages
+before and after keep their old speed. The table is read by row: if the second column is in use and
+the third is empty, the gap has been found.
+
 **Example.** The ordering team measured where the time went for 30 changes. Before agents, a median
 change took 3.1 days: 1.6 for writing, 0.7 for review, 0.8 for the rest. With agents, writing took
 0.4 days and review 1.5. The total was 2.6 days, a gain of 16% and not the 75% that writing alone
@@ -676,6 +711,7 @@ most productive colleague was me".
 - [ ] Every change has a person who can explain it.
 - [ ] The team knows how much time review takes, and plans from it.
 - [ ] Repeated review comments become rules or tests.
+- [ ] For every stage with agents, a blocking check and a deciding person are named.
 - [ ] Automatic contributors have their own identity and an owner.
 - [ ] Statements on the abilities of tools carry a date.
 :::
@@ -691,6 +727,7 @@ most productive colleague was me".
 - Text that controls behaviour is part of the program.
 - Verification needs independence from the author, whether human or model.
 - Only a person can answer for a change.
+- Every stage in which agents work needs its own check and its own decision by a person.
 
 ### 1.7.2 Review Questions
 
@@ -719,3 +756,8 @@ most productive colleague was me".
 - Fan, A. et al. "Large Language Models for Software Engineering: Survey and Open Problems". *ICSE,
   Future of Software Engineering*, 2023.
 - Karpathy, A. "Software 2.0". 2017.
+- ISO/IEC/IEEE 12207:2026. *Systems and software engineering: Software life cycle processes*. 2026.
+- Raja SP. "AI-Driven Development Life Cycle: Reimagining Software Engineering". AWS DevOps Blog, 31
+  July 2025.
+- Liu, J. et al. "Large Language Model-Based Agents for Software Engineering: A Survey". arXiv
+  2409.02977, 2024, revised 2025.

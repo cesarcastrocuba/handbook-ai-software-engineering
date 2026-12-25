@@ -322,6 +322,28 @@ describes tested documentation.
 **Why it is needed.** The most dangerous document is the good one from last year. It convinces by
 its care, and it leads the on-call engineer to a server that has not existed since May.
 
+### 16.3.6 Documentation in the Same Pull Request
+
+**Definition.** This rule requires that a change of behaviour and the texts that describe it arrive
+in the same pull request.
+
+**Purpose.** It prevents documents from becoming outdated on the day of the change.
+
+**What it includes.** The task for the agent names the texts that belong to the module. A map in the
+repository connects folders with documents. A check in the pipeline turns yellow when code has
+changed and none of its texts have. The author then updates the text or states why it remains valid.
+The owner of the document approves the content, and not only the owner of the code. Texts are marked
+as generated or written, so that nobody corrects a generated page by hand.
+
+The rule needs both halves. De Michele and Tantithamthavorn examined 29,669 pull requests by agents.
+In 63% of them, code changed without a change in the documentation. Not every one of these needed a
+new text. Yamasaki and colleagues looked at the opposite case, documentation written by agents. On
+average, 87% of the added lines remained, and people seldom corrected them. The authors do not take
+this as proof of quality, and see a gap in reviewing.
+
+**Why it is needed.** An agent that changes the code reads the old description first. If it is
+wrong, the next change is wrong as well, and politely explained.
+
 **Example.** For the checkout, an agent extracted the dependencies between the services from the
 traces of a week. The diagram was compared with that of the architect. 38 of 41 connections agreed.
 Two were missing in the architect's picture, both of them nightly exports. One existed only in the
@@ -623,6 +645,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
 - [ ] The record names the reason that really tipped the scales.
 - [ ] Options were compared by scenarios with numbers.
 - [ ] Intended and actual architecture are compared regularly.
+- [ ] Changed behaviour and its description arrive in the same pull request.
 - [ ] Findings of reviews have an owner and a date.
 - [ ] A named person decided and can explain it without the document.
 :::
@@ -638,6 +661,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
 - The value of documentation lies in the difference between intention and reality.
 - Recommendations contain values, even if nobody has chosen them.
 - "This has not been measured" is one of the most useful sentences in a decision.
+- A text that changes with the code is current, and only its owner can say whether it is right.
 
 ### 16.7.2 Review Questions
 
@@ -664,3 +688,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
 - Tyree, J. and Akerman, A. "Architecture Decisions: Demystifying Architecture". *IEEE Software*,
   2005.
 - Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
+- De Michele, W. and Tantithamthavorn, K. "Documentation Drift in AI-Generated Pull Requests". arXiv
+  2610.27381, 2026.
+- Yamasaki, K. et al. "Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests".
+  *MSR*, 2026.
