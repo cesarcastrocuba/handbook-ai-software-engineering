@@ -425,6 +425,44 @@ similarly.
 **Why it is needed.** An agent can give a good reason for every release, including the wrong one. A
 limit of 0.5% errors has no opinion.
 
+### 20.3.8 Infrastructure Written by Agents
+
+**Definition.** In this way of working, agents write the description of servers, networks and
+rights, and a separate path checks and applies it.
+
+**Purpose.** It uses their speed for a kind of code in which one line can open a database to the
+world.
+
+**What it includes.** The agent changes files in the repository and nothing else. It has no
+credentials for the cloud account (Section 19.2.4). If it needs the current state, a tool with
+read-only access supplies it. The pipeline calculates the plan with an identity that can only read,
+since this step can already run code from modules. After approval, a second identity applies exactly
+this plan and records the result. An agent that repairs something directly in the account leaves a
+state that no file describes.
+
+| Level | What it stops |
+| :--- | :--- |
+| Rules in the instructions of the agent | Many errors, none reliably |
+| Policy check on files and plan | Open networks, broad rights, missing encryption |
+| Check by the platform before the change | Deletion of a resource that is still in use |
+| Upper limits of the account | Whatever nobody may ever do, whoever asks |
+| Person before production | Deletions, rights, networks, data |
+
+The guidance of a large cloud provider from July 2026 places controls at two points, when writing
+and in the pipeline. In December, it added checks that look at recent use before a change. Some only
+warn by default, and a parameter lets an authorized person pass a block. Agents and pipelines do not
+get this right. Whether a check blocks is therefore part of the setup and is tested with a harmful
+change.
+
+The person reads the plan and not only the files. Three questions are enough at first: What is
+deleted or replaced? Which rights grow? What becomes reachable from outside? Data get a backup and a
+lock against deletion before an agent works near them. The *Secure Software Delivery Handbook*
+describes the checks for such code in {SSD:16}.
+
+**Why it is needed.** The agent changes the name of a database to match a convention. In the file,
+this is one word. In the plan, it can be "destroy and create", with the data gone. Whoever reads
+only the file approves it.
+
 **Example.** Only the largest repository of the checkout, with about 25 changes a day, needed a
 queue. Before, its main branch was red for an average of 70 minutes a day. In the first month with
 it, 31 combinations failed that had been green individually. One of them stuck in everybody's
@@ -802,6 +840,8 @@ congratulated them.
 - [ ] Goals name evidence, what must not change and a limit; loops have an expiry date.
 - [ ] Tasks, instructions and checks lie outside the agent product, so that a provider can be
   replaced.
+- [ ] Agents change infrastructure only through files, and a person reads the plan for deletions,
+  rights and networks.
 :::
 
 ## 20.7 Chapter Review
@@ -869,3 +909,7 @@ congratulated them.
 - GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
 - Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
   Parallel LLM-Agent Development". arXiv 2609.25396, 2026.
+- Begimher, D. and Cortegaca, D. "Balancing Speed and Safety: A Control Framework for AI Coding
+  Agents". AWS Security Blog, 30 July 2026.
+- Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
+  Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.

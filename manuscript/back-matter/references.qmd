@@ -259,6 +259,8 @@ in the version that was current in December
   2025.
 - Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A
   Production System". arXiv 2612.14604, 2026.
+- Begimher, D. and Cortegaca, D. "Balancing Speed and Safety: A Control Framework for AI Coding
+  Agents". AWS Security Blog, 30 July 2026.
 - Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.
 - Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.
 - Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
@@ -289,6 +291,8 @@ in the version that was current in December
 - Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.
 - Ladisa, P. et al. "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains". *IEEE
   Symposium on Security and Privacy*, 2023.
+- Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
+  Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.
 - Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the IEEE*,
   1980.
 - MADR. *Markdown Architectural Decision Records*, version 4.0.0. adr.github.io.

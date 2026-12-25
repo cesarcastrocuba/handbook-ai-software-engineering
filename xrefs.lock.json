@@ -600,6 +600,11 @@
       "title": "15.4 Protecting Source Control",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-protecting-source-control"
     },
+    "SSD:16": {
+      "number": "16",
+      "title": "16. Infrastructure as Code Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch16-infrastructure-as-code-security.html#sec-iac-security"
+    },
     "SSD:17.1": {
       "number": "17.1",
       "title": "17.1 Policy Engines and Languages",
