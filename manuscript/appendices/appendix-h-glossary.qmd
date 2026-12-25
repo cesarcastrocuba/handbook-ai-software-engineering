@@ -73,7 +73,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Indirect prompt injection | Instructions for a model that are hidden in content it reads. | 15.4.5, 19.4.3 |
 | Judge | A model that evaluates outputs by stated criteria. | 10.3.3 |
 | Lead time | The time from the commissioning of a change until it is in use. DORA measures a shorter part, from commit to production. | 21.2 |
-| Loop (scheduled) | The repetition of a task at an interval until somebody ends it. | 20.4.7 |
+| Loop (scheduled) | The repetition of a task at an interval until it is stopped or expires. | 20.4.7 |
 | Merge queue | A mechanism that tests changes in the order and combination in which they will be merged. | 20.3.2 |
 | Metamodel | The elements of a practice and the relations between them. | C.1 |
 | Metric gate | A check that stops a change when a measured property of the code crosses an agreed limit. | 14.3.6 |

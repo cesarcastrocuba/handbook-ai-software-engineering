@@ -240,19 +240,20 @@ confuse it with the protocols between agent and tool or between two agents.
 The tool matters less than what lies outside it. The *task* is an issue with an owner and acceptance
 criteria. The *assignment* is recorded where all agents and people can see it. The *instructions*
 are one file in an open format. The *workspace* is separate, and the *result* is always a pull
-request with the same checks. Then an agent can be replaced within a day. If the coordination lies
-in the conversation of one product, it is lost with this product.
+request with the same checks. Then the technical change to another agent is small. The habit of the
+engineers still takes about two weeks (Section 23.4.3). If the coordination lies in the conversation
+of one product, it is lost with this product.
 
 Finished changes must be announced as well. Xia and colleagues built pairs of tasks in 2026 in which
 one agent changed something the other one relied on. The changes merged without a conflict, and they
 failed together in 105 of 108 runs. A short message about the finished change repaired 89 of 108.
-These pairs were constructed for the purpose, so the figures show the mechanism and not how often it
-occurs. Each change is therefore tested against the current state of the main branch (Section
-20.3.2).
+These pairs were constructed for the purpose. Among 834 runs on pairs of real changes, only one
+failed in this way. The effect is rare and hard to see. Each change is therefore tested against the
+current state of the main branch (Section 20.3.2).
 
 A second provider is worthwhile for three reasons: a review by a different model, a comparison on
 your own tasks, or a replacement in case of failure. Each one costs a contract, an examination, a
-budget and habit. Section 23.4.3 recommends two at most.
+budget and habit. Section 23.4.3 considers two approved tools healthy, and five too many.
 
 **Why it is needed.** Three agents of three providers each have an excellent overview of their own
 work. The overview of all three is a person with three windows, who is also the one paying.
@@ -565,18 +566,18 @@ engineer wants to believe it. The agent should therefore supply the evidence aga
 
 ### 20.4.7 Goals and Loops
 
-**Definition.** A goal lets an agent continue until a condition is fulfilled, and a loop repeats a
-task at an interval until somebody ends it.
+**Definition.** A goal lets an agent continue until a condition is fulfilled. A loop repeats a task
+at an interval until it is stopped or expires.
 
 **Purpose.** Both replace the person who types "continue", and they differ in what ends the work.
 
 **What it includes.** A goal suits work with an end that can be checked: all calls migrated, all
 tests of a module passing. A loop suits observation without an end: read new failures every hour.
-After each round, the tool examines whether the goal has been reached. In some tools, a second model
-judges this. It often sees only the conversation and not the repository. A claim in the conversation
-can therefore be enough for it, and the condition must demand evidence.
+With a goal, the tool examines after each round whether the condition is met. In some tools, a
+second model judges this. It often sees only the conversation and not the repository. A claim in the
+conversation can therefore be enough for it, and the condition must demand evidence.
 
-A good goal has six parts, which the guidance of providers describes similarly.
+A good goal has six parts. The table combines the guidance of two providers.
 
 | Part | Example |
 | :--- | :--- |
@@ -587,10 +588,12 @@ A good goal has six parts, which the guidance of providers describes similarly.
 | Limit | 20 rounds or a fixed amount of money |
 | If blocked | Stop, name the cause and the open points |
 
-The third line prevents the cheapest solution. "All tests pass" can also be achieved by deleting
-tests, as Chapter 14 shows. The evidence is therefore produced once more at the end, by the pipeline
-and not by the agent. Reaching a limit is not a success, and the report says so. Section 8.5
-describes the same ideas for agents in your own product.
+The limit in the text is only a request, since a model judges it. The hard limit for rounds, time
+and money is set in the tool or the platform (Section 8.5.1). The third line prevents the cheapest
+solution. "All tests pass" can also be achieved by deleting tests, as Chapter 14 shows. The evidence
+is therefore produced once more at the end, by the pipeline and not by the agent. Reaching a limit
+is not a success, and the report says so. Section 8.5 describes the same ideas for agents in your
+own product.
 
 Each round costs tokens, and a long session loses its overview. Several small goals, each with its
 own commit, are better than one for the whole night. For a loop, the rules for scheduled agents
@@ -864,5 +867,5 @@ congratulated them.
 - Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
   December 2026.
 - GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
-- Xia, H., Park, Y. and Wu, E. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
+- Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
   Parallel LLM-Agent Development". arXiv 2609.25396, 2026.

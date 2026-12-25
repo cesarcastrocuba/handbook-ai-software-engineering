@@ -249,7 +249,7 @@ in the version that was current in December
 - Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR, 2025.
 - Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
-- Xia, H., Park, Y. and Wu, E. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
+- Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
   Parallel LLM-Agent Development". arXiv 2609.25396, 2026.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
 
