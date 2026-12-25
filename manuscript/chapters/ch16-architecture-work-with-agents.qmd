@@ -330,16 +330,20 @@ in the same pull request.
 **Purpose.** It prevents documents from becoming outdated on the day of the change.
 
 **What it includes.** The task for the agent names the texts that belong to the module. A map in the
-repository connects folders with documents. A check in the pipeline turns yellow when code has
-changed and none of its texts have. The author then updates the text or states why it remains valid.
-The owner of the document approves the content, and not only the owner of the code. Texts are marked
-as generated or written, so that nobody corrects a generated page by hand.
+repository connects folders with documents. A check in the pipeline warns when code has changed and
+none of its texts have. The author then updates the text or states why it remains valid. The owner
+of the document approves the content, and not only the owner of the code. Texts that change together
+with code take the class of the code (Section 15.6). Instruction files for agents never count as
+mere texts. Texts are marked as generated or written, so that nobody corrects a generated page by
+hand.
 
-The rule needs both halves. De Michele and Tantithamthavorn examined 29,669 pull requests by agents.
-In 63% of them, code changed without a change in the documentation. Not every one of these needed a
-new text. Yamasaki and colleagues looked at the opposite case, documentation written by agents. On
-average, 87% of the added lines remained, and people seldom corrected them. The authors do not take
-this as proof of quality, and see a gap in reviewing.
+The rule has two halves: the text is changed, and somebody reads it. De Michele and Tantithamthavorn
+examined 29,669 pull requests by agents. In 63% of them, code changed without a change in the
+documentation. Not every one of these needed a new text, and the study has no comparison with
+people. Yamasaki and colleagues looked at documentation that agents did write. Only 4% of the files
+were changed by both agents and people. Where a person edited a file after an agent, most of the
+agent's text usually remained. The authors do not take this as proof of quality. They ask how
+closely anybody had read it.
 
 **Why it is needed.** An agent that changes the code reads the old description first. If it is
 wrong, the next change is wrong as well, and politely explained.
@@ -661,7 +665,7 @@ meeting was what it would cost to measure it. For three of the four, the answer 
 - The value of documentation lies in the difference between intention and reality.
 - Recommendations contain values, even if nobody has chosen them.
 - "This has not been measured" is one of the most useful sentences in a decision.
-- A text that changes with the code is current, and only its owner can say whether it is right.
+- A program can check that a text changed with the code, and only its owner can say if it is right.
 
 ### 16.7.2 Review Questions
 

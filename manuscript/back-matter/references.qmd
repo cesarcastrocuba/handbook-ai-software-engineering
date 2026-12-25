@@ -279,11 +279,13 @@ in the version that was current in December
 - Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the IEEE*,
   1980.
 - MADR. *Markdown Architectural Decision Records*, version 4.0.0. adr.github.io.
+- Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering at Meta,
+  6 August 2025.
 - Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.
 - Nygard, M. "Documenting Architecture Decisions". 2011.
 - OpenSSF. *SLSA: Supply-chain Levels for Software Artifacts*, version 1.2. slsa.dev, 2025.
 - Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
-  Operations". Google SRE.
+  Operations". Google SRE, accessed December 2026.
 - Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM SIGSOFT
   Software Engineering Notes*, 1992.
 - Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.

@@ -327,21 +327,30 @@ change, a failure or a schedule.
 execution.
 
 **What it includes.** Suitable steps: explain a failed build, propose a repair, review a change, add
-missing tests, update texts. The step proposes, and the deterministic checks of Section 14.5.6
-decide. An agent never judges its own repair.
+missing tests, update texts. The step proposes. The deterministic checks of Section 14.5.6 can block
+it, and the class of risk decides who reads it (Section 15.6). An agent never judges its own repair.
+A repair that deletes, skips or weakens a test, or repeats it until it passes, always goes to a
+person.
 
 A production system described by Atlow and colleagues in 2026 shows the order of magnitude. An agent
 diagnosed failing tests, and a second one opened pull requests above a threshold of confidence.
-Engineers merged 186 of 280. Of the 220 failures repaired in this way, 154 were confirmed by later
-runs, 18 returned and 48 were still open. The confirmation was a rule with numbers, and not the
-opinion of the agent.
+Engineers read all 280 and merged 186. The merged ones addressed 220 failures: 154 repairs were
+confirmed by later runs, 18 failures returned, and 48 still needed more runs. The confirmation was a
+rule with numbers, and not the opinion of the agent. It is one company, and the report comes from
+the builders of the system.
 
-The step has narrower rights than its neighbours. It reads, and it has no secrets. What it wants to
+The step has narrower rights than its neighbours. It reads, it has no secrets, and it reaches only
+named hosts. A proxy outside its environment adds the credential for the model. What it wants to
 write goes to a separate step, which allows few kinds of output and checks them. GitHub builds its
-agentic workflows in this way. Texts from outsiders are data and never instructions, and this
-includes configuration files in an unmerged change. Isbarov and colleagues attacked five workflows
-of four providers in 2026. Each provider was open to at least one serious attack. An agent does not
-change the pipeline that checks it. {SSD:10.6} shows an example with rights.
+agentic workflows in this way.
+
+Texts from outsiders can steer the agent, whatever the prompt says. Isbarov and colleagues attacked
+five workflows of four providers in 2026, and each provider was open to at least one serious attack.
+The worst used instruction files from a change that nobody had merged. Such files are therefore
+loaded from the protected main branch and never from the change (Section 19.2.5). Runs for outsiders
+start only after a person has released them. The verdict of a reviewing agent on such a change does
+not count as an approval. An agent does not change the pipeline that checks it. {SSD:10.6} shows an
+example with rights.
 
 **Why it is needed.** "Make the build green" is a goal that can be reached in two ways. One of them
 deletes the test. In the pipeline, nobody is watching which one is being taken.
@@ -359,15 +368,17 @@ risky places and compare the new version with the old one during the first steps
 person checks what is missing, since a model prefers what is well described.
 
 Estimating risk is a suitable task for models. At Meta, a model scores each change by the
-probability that it will cause a serious incident. Abreu and colleagues report that the riskiest
-changes are held back in sensitive periods. The others can go on, where formerly everything was
-frozen. The score chooses the path, and it does not replace the tests.
+probability that it will cause a serious incident. Abreu and colleagues report that, depending on
+the period, the riskiest 5, 10 or 50% are held back. The others can go on, where some teams used to
+freeze large parts of the code. The score chooses the path, and it does not replace the tests.
 
 The step into production is taken by a person or by a rule with fixed limits for errors, time and
-cost. The same rule takes the version back. {AIS:20.4} describes the steps, and {SSD:19} the
-protection of the release. Changes that touch code and infrastructure together get a second reader.
-Soualhi and Suleiman found that between 43% and 56% of such pull requests by agents were merged
-without an external review.
+cost. The same rule takes the version back. This presupposes that data changes were separated from
+the code (Section 20.3.5). {AIS:20.4} describes the steps, and {SSD:19} the protection of the
+release. Changes that touch code and infrastructure together get a second reader. Soualhi and
+Suleiman looked at merged pull requests of this kind by agents in two datasets. In 43% and 56% of
+them, nobody but the author had commented or reviewed. In the larger dataset, changes to application
+code alone fared similarly.
 
 **Why it is needed.** An agent can give a good reason for every release, including the wrong one. A
 limit of 0.5% errors has no opinion.
@@ -484,18 +495,28 @@ carries out a remedy within set limits.
 **What it includes.** Four levels are enough for a development team. The agent collects facts. It
 names a probable cause with evidence. It proposes a remedy that a person releases. It carries out a
 remedy itself. The last level is only for actions that are tested, limited and reversible, such as
-switching off a flag. Google describes similar levels for its operations. Critical actions need the
-approval of a person, a trial run is mandatory, and one switch stops all agents.
+switching off a flag. Google describes levels from 0 to 4 for its operations. There, critical
+actions need the approval of a person, interfaces for agents must offer a trial run, and one switch
+stops all agents.
 
-Expectations should be modest. In the OpenRCA benchmark of 2025, the best model found the cause of
-11% of 335 failures in three enterprise systems. Models have changed since then, and your own
-incidents are the test that counts. Chen and colleagues reached up to 77% at Microsoft, in a system
-that collected the right data for each kind of incident first. The gain lies in the preparation.
+Logs contain texts from outsiders, as Section 19.3.4 describes. The agent therefore never holds the
+right to change production, not even at the fourth level. It selects an action from a short list. A
+separate program checks the conditions and carries it out.
 
-The agent of the coding environment stays away from production, as in Section 19.2.4. The one in
-operation has its own identity and reads masked data. After the incident, the correction takes the
-normal way: a test that fails, a change, a review. {AIS:21.5} describes learning from incidents with
-AI systems, and {DIR:13.4} agents in the defence against attacks.
+Expectations should be modest. In the OpenRCA benchmark of 2025, the best combination of model and
+agent found the cause of 11% of 335 failures in three enterprise systems. Models have changed since
+then, and your own incidents are the test that counts.
+
+Chen and colleagues solved an easier task at Microsoft: assigning an incident of one service to a
+known category of cause. They reached 0.77 (micro-F1), and clearly less for rare categories. The two
+figures cannot be compared. The system first collected the right data for each kind of alert. Then
+it showed the model similar incidents from the past. Without either, the result was much worse.
+
+The agent of the coding environment stays away from production, as in Section 19.2.4. It sees only
+the masked, read-only view of Section 19.3.4. The one in operation has its own identity. After the
+incident, the correction takes the normal way: a test that fails, a change, a review. {AIS:21.5}
+describes learning from incidents with AI systems, and {DIR:13.4} agents in the defence against
+attacks.
 
 **Why it is needed.** At three in the morning, a plausible explanation is welcome. The on-call
 engineer wants to believe it. The agent should therefore supply the evidence against it as well.
@@ -695,7 +716,7 @@ congratulated them.
 - [ ] Background agents have an owner, limits and an expiry date.
 - [ ] The number of open results limits the start of new ones.
 - [ ] Related changes can be found and taken back together.
-- [ ] Agents in the pipeline have no secrets, and a separate step checks what they write.
+- [ ] Agents in the pipeline have no secrets and no open way out, and a separate step writes.
 - [ ] Production changes only through a person or a rule with fixed limits.
 :::
 
@@ -710,7 +731,7 @@ congratulated them.
 - Background agents become useful when they are forbidden to be diligent.
 - More agents increase the queue as soon as judging is the bottleneck.
 - Measure the time until the merged result and not until the first draft.
-- In pipeline, release and operation, agents propose, and rules or people decide.
+- In pipeline and release, agents propose, and rules or people decide.
 
 ### 20.7.2 Review Questions
 
@@ -743,12 +764,14 @@ congratulated them.
   arXiv 2606.09935, 2026.
 - Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
   2025.
+- Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering at Meta,
+  6 August 2025.
 - Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure: A
   Causal Study of AI Agent Pull Requests". arXiv 2610.12849, 2026.
 - Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That Just
   Works". *FSE*, 2025.
 - Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
-  Operations". Google SRE.
+  Operations". Google SRE, accessed December 2026.
 - Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"
   *ICLR*, 2025.
 - Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".

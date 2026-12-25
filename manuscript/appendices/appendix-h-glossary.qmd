@@ -17,7 +17,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Adapter | The component that translates between a port and one supplier or technology. | 5.2.2 |
 | Agent identity | A technical identity of an agent, separate from the person who commissioned the run. | 19.2.1 |
 | Agent in operation | An agent that examines disturbances of running software and proposes or carries out a remedy within limits. | 20.4.6 |
-| Agent in the pipeline | An agent that runs as a step of continuous integration and proposes, while deterministic checks decide. | 20.3.6 |
+| Agent in the pipeline | An agent that runs as a step of continuous integration and proposes, while checks can block and the merge follows the class of risk. | 20.3.6 |
 | AGENTS.md | An open format for a file with instructions for coding agents in a repository. | 13.1 |
 | Amplifier | The finding that AI strengthens existing strengths and weaknesses of an organization. | 3.4.2 |
 | Answerability | The duty of a person to explain a change and to bear its consequences. | 4.1.1 |

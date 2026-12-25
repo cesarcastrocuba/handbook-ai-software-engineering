@@ -135,8 +135,8 @@ Delivery Handbook*. A team should answer each question once.
 | Deleted and changed tests are shown first | View of a pull request | 15.2.2 |
 | New packages turn a change red | Rule and last case | 15.4.2 |
 | Agent reviewers say what they did not examine | Text of a finding | 15.6 |
-| Text and code change in the same pull request | Yellow check, last five cases | 16.3.6 |
-| Agents in the pipeline have no secrets | Rights of the step | 20.3.6 |
+| Text and code change in the same pull request | Warning of the check, last five cases | 16.3.6 |
+| Agents in the pipeline have no secrets and no open way out | Rights of the step | 20.3.6 |
 | A person or a fixed rule releases | Last release | 20.3.7 |
 | Somebody besides the author can explain the change | Question to a colleague | 15.5.4 |
 
