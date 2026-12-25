@@ -254,6 +254,9 @@ Choose how a supplier's answer enters a test.
 An evaluation is a test that knows shades. This section writes it as code. The *AI Systems
 Architecture Handbook* treats its content and planning.
 
+At system level, the *AI Systems Architecture Handbook* covers metrics, checks by code and models as
+judges in {AIS:14.3}.
+
 ![Figure 10.3 — One case runs through the component, and several checks judge the result](../../assets/diagrams/rendered/ch10-evaluation.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 The Case as Data
@@ -362,6 +365,9 @@ Choose how a property is judged.
 
 An evaluation that somebody must remember to run will be forgotten on the wrong day. This section
 puts it into the pipeline.
+
+At system level, the *AI Systems Architecture Handbook* covers graded quality gates and regression
+control for the system in {AIS:14.5}.
 
 ![Figure 10.4 — Three rhythms with different depth and cost](../../assets/diagrams/rendered/ch10-ci.png){#fig-10-4 width="100%"}
 
@@ -552,7 +558,7 @@ examples, the index or a tuned model.
 for similar texts in the bundle and the index. Coding agents that improve a prompt do not see the
 secret cases. Anybody who has seen an error may use it, and then the case moves from the secret to
 the open group. The *AI Systems Architecture Handbook* tells of a case in which most of the answers
-lay in the index.
+lay in the index ({AIS:5.6}).
 
 **Why it is needed.** An agent is asked to raise the rate. It reads the failed cases and writes
 their answers into the prompt as "helpful examples". It has done the task brilliantly. Nobody had

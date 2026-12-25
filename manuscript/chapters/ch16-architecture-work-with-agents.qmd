@@ -242,6 +242,9 @@ Decide what a record is written for.
 Drawing used to be work, and therefore diagrams were old. This section takes advantage of the fact
 that this has changed.
 
+At system level, the *AI Systems Architecture Handbook* covers technical documentation generated
+from the pipeline in {AIS:22.1}.
+
 ![Figure 16.3 — The code says what is, the model says what should be](../../assets/diagrams/rendered/ch16-diagrams.png){#fig-16-3 width="100%"}
 
 ### 16.3.1 Diagrams as Text
@@ -347,6 +350,9 @@ Decide on the source of a diagram.
 A review examines whether an architecture achieves its goals. This section uses agents to prepare it
 and people to conduct it.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers when an architecture review of
+an AI system is needed in {AIG:20.2}.
+
 ![Figure 16.4 — Preparation by agents leaves the people time for the difficult questions](../../assets/diagrams/rendered/ch16-arch-review.png){#fig-16-4 width="100%"}
 
 ### 16.4.1 Preparation
@@ -450,6 +456,9 @@ Choose the form of the review.
 
 Some decisions could be made by a model, and quite well. This section explains why they are
 nevertheless not handed over.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers where AI helps architects and
+how their role changes in {AIG:20.5}.
 
 ![Figure 16.5 — A decision needs somebody who can carry its consequences](../../assets/diagrams/rendered/ch16-human.png){#fig-16-5 width="100%"}
 

@@ -265,6 +265,9 @@ Decide what happens with a value that does not fit.
 A tool gives the model an ability. Its description is a user interface for a user that never
 complains.
 
+At system level, the *AI Systems Architecture Handbook* covers tools as system interfaces and their
+scope in {AIS:8.1}.
+
 ![Figure 7.3 — A good tool is cut to a task and tells the model what to do next](../../assets/diagrams/rendered/ch07-tools.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Tasks Instead of Endpoints
@@ -379,6 +382,10 @@ Choose the scope of a tool.
 If several applications need the same tools, a common protocol is worthwhile. This section deals
 with building a server for the Model Context Protocol.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
+for agents in {AIG:19.4}. At system level, the *AI Systems Architecture Handbook* covers what the
+Model Context Protocol provides and when it is not needed in {AIS:8.2}.
+
 ![Figure 7.4 — One server, many clients, and rights that are checked behind it](../../assets/diagrams/rendered/ch07-mcp.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 What the Protocol Provides
@@ -392,7 +399,7 @@ applications offer tools and data to models.
 finds and calls them. The specification is maintained under the Agentic AI Foundation. This book
 refers to the version of 28 July 2026. The protocol defines messages, discovery and authorization.
 It does not define what a good tool is, who may use it or whether its description is honest.
-{SEC:20.3} and the *AI Systems Architecture Handbook* treat security and architecture.
+{SEC:20.3} and the *AI Systems Architecture Handbook* in {AIS:8.2} treat security and architecture.
 
 **Why it is needed.** A standard is worthwhile from the second client on. For a single application
 with its own tools, a function call is simpler, faster and easier to test. The protocol should solve

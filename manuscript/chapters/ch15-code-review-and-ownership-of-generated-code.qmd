@@ -355,6 +355,9 @@ Decide on the role of a reviewing agent.
 Generated code has typical weaknesses. {SSD:10} treats the secure handling of assistants. This
 section selects what a reviewer must know.
 
+At system level, the *AI Systems Architecture Handbook* covers containing prompt injection by
+separating reading and acting in {AIS:16.2}.
+
 ![Figure 15.4 — The dangerous places are few, and they can be named](../../assets/diagrams/rendered/ch15-security.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 Known Findings

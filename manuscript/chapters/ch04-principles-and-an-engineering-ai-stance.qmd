@@ -33,6 +33,9 @@ explained well enough for an engineer to decide the next case alone.
 
 Principles guide when no rule fits. This section proposes five and shows how they are used.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers principles and strategic
+guardrails for AI in the enterprise in {AIG:2.5}.
+
 ![Figure 4.1 — Few principles decide the cases that no rule foresaw](../../assets/diagrams/rendered/ch04-principles.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 People Answer
@@ -141,6 +144,9 @@ Decide how new questions about the use of AI are answered.
 
 DORA's research names a clear and communicated stance on AI as one of the capabilities that go with
 greater benefit. This section shows what makes a stance clear.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers acceptable use, data classes and
+the fast path against shadow AI in {AIG:14.5}.
 
 ![Figure 4.2 — From the policy of the enterprise to the next keystroke](../../assets/diagrams/rendered/ch04-stance.png){#fig-4-2 width="100%"}
 
@@ -261,6 +267,9 @@ Choose how strict the stance is at the beginning.
 "Who is responsible?" seems to be a simple question. This section shows where it becomes
 complicated.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers mandate and accountability for
+AI at the governing body in {AIG:9.1}.
+
 ![Figure 4.3 — Three questions a person answers before a change is merged](../../assets/diagrams/rendered/ch04-accountability.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 Author, Reviewer and Owner
@@ -342,7 +351,7 @@ December 2026. For products with digital elements, the Cyber Resilience Act dema
 security over the period of support. Its main duties apply from 11 December 2027, and duties to
 report since 11 September 2026. Contracts with customers may prohibit or limit AI tools. The use of
 a coding assistant is usually not high-risk under the AI Act, and evaluating developers with AI can
-be. The *Enterprise AI Governance Handbook* treats these rules.
+be. The *Enterprise AI Governance Handbook* treats these rules in {AIG:11.4} and {AIG:14.5}.
 
 **Why it is needed.** "The model did it" is not a defence in any of these texts. For engineers, one
 consequence matters most: records. Who decided on what basis, and what was checked? Whoever can show
@@ -374,6 +383,9 @@ Decide what is demanded of the author of a generated change.
 
 Whoever works with a model sends something away and takes something in. This section covers both
 directions.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers liability, consumer, employment
+and sector rules in {AIG:11.4}.
 
 ![Figure 4.4 — What leaves the building and what comes in](../../assets/diagrams/rendered/ch04-data-flow.png){#fig-4-4 width="100%"}
 

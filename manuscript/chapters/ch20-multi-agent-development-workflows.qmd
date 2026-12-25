@@ -139,6 +139,9 @@ Decide how a task is divided.
 
 Agents can be given roles, as in a team. This section examines when that helps.
 
+At system level, the *AI Systems Architecture Handbook* covers orchestration topologies for agents
+in a product in {AIS:11.2}.
+
 ![Figure 20.2 — A role is worthwhile when it brings a different view, right or context](../../assets/diagrams/rendered/ch20-roles.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 What a Role Really Is
