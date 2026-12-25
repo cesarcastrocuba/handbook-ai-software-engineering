@@ -420,8 +420,9 @@ understand.
 **Purpose.** It makes erosion a subject of conversation before it becomes a crisis.
 
 **What it includes.** One page: violations and exceptions, duplicated blocks, files per feature,
-cycles, age of the oldest exception. For each, the trend over twelve months and one sentence. The
-team looks at it once a month for ten minutes. For management, there is a translation: "A new
+cycles, age of the oldest exception. The distance of each module from a good balance of stability
+and abstraction can be added ({SW:17.5.2}). For each, the trend over twelve months and one sentence.
+The team looks at it once a month for ten minutes. For management, there is a translation: "A new
 discount costs eleven days today, and it was five." Not used for comparing teams.
 
 **Why it is needed.** The structure of software is invisible to everybody who does not write it.

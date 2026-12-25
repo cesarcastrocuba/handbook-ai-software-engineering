@@ -154,7 +154,7 @@ record (Sections 16.2 and 23.3.1).
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose the level for a part of the system. | None, only a good ticket; Specification for the task; Specification kept with the code | 12.1 |
+| Choose the level for a part of the system. | None, only a good ticket; Specification for the task; Specification kept with the code; Specification as the only source | 12.1 |
 | Decide on the number of stages for a feature. | Everything in one page; Specification and plan separately; All stages with gates | 12.2 |
 | Choose the form of the rules. | Short sentences with numbers; Tables with examples; Executable scenarios | 12.3 |
 | Decide how drift is found. | Rules linked with tests; Regular comparison by a model; Reading by the owner each quarter | 12.4 |

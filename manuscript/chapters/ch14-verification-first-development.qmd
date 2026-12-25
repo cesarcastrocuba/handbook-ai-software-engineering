@@ -325,6 +325,34 @@ about taste are left to the formatter. An owner looks at the list twice a year.
 thicket. An agent finds its way through it by adapting the code to the rules, and it is then correct
 and strange.
 
+### 14.3.6 Metrics as Gates
+
+**Definition.** A metric gate stops a change when a measured property of the code crosses an agreed
+limit.
+
+**Purpose.** It judges the form of code that nobody has read line by line.
+
+**What it includes.** Two groups of measures are useful. The first looks at a function. Cyclomatic
+complexity counts its paths. The CRAP score by Savoia and Evans combines this number with the
+coverage by tests. A function with ten paths scores 110 without tests, 10.8 with 80% coverage and 10
+with full coverage. The second group looks at modules. Robert C. Martin described how unstable a
+module is, how abstract it is, and how far it lies from a good balance of the two. {SW:17.5}
+explains the formulas, the usual limits and the misuse.
+
+Agents change the limits and not the measures. The usual limit for CRAP is 30, a starting point from
+a time when people did all the work. Martin suggested in April 2026 that agents be held below about
+4 to 6. The score is never lower than the complexity, so a limit of 6 also means fewer than six
+paths per function. The agent then splits functions and adds tests until the number is right. It can
+also split without sense and test without asserting. So names are read, and mutation testing checks
+the tests. The limits apply to new and changed code, as in Section 17.4.2.
+
+**Why it is needed.** Martin says that he no longer reviews the code of his agents. He relies on
+acceptance tests and measures coverage, dependencies, complexity, module size and mutation testing
+instead. Grady Booch answered that he reviews all of it. In his view, such numbers say nothing about
+new weaknesses or dead code. The numbers support a part of each position. They find code that is
+hard to change. They do not find a rule that is wrong. This book uses them to decide where people
+read first, and not whether people read.
+
 **Example.** In the checkout, there was an agreement that the pricing module must not know the
 payment module. It stood in a decision record from 2022. A script found eleven violations, nine of
 them from the previous four months. It took a day to turn the agreement into a rule and three days
@@ -350,7 +378,8 @@ Choose the treatment of existing violations of a new rule.
 ## 14.4 Property-Based and Mutation Testing {#sec-property-mutation}
 
 Two techniques answer two questions. Does the code hold for cases nobody has thought of? Do the
-tests notice errors at all?
+tests notice errors at all? Two relatives follow at the end: fuzzing for hostile inputs, and formal
+proof for the few rules that must never fail.
 
 ![Figure 14.4 — One technique challenges the code, the other challenges the tests](../../assets/diagrams/rendered/ch14-property.png){#fig-14-4 width="100%"}
 
@@ -438,6 +467,45 @@ minutes.
 **Why it is needed.** Introducing it everywhere at the same time produces lists of thousands of
 survivors. Nobody reads them, and the technique is considered useless. In a module with 400 lines of
 tax rules, it finds an error on the first afternoon.
+
+### 14.4.6 Fuzzing
+
+**Definition.** Fuzzing feeds a program with a large number of unexpected and broken inputs and
+watches for crashes and violated limits.
+
+**Purpose.** It finds the inputs that no honest user would send.
+
+**What it includes.** The common tools change inputs at random and keep those that reach new paths.
+No expected result is needed, only a sign of failure: a crash, an endless loop, too much memory.
+Suitable targets read data from outside: parsers, file imports, interfaces, the output of a model. A
+run in the pull request takes minutes, and a longer one takes place at night. Agents can write the
+small programs that start the target. Google reported in November 2024 that targets created or
+improved by AI had found 26 new vulnerabilities in open-source projects. One of them, in OpenSSL,
+had probably existed for two decades. {SSD:8.4} places the technique among the security tests.
+
+**Why it is needed.** Properties test what is permitted. Attackers begin with what is not. Generated
+code usually handles the normal case well and unusual broken inputs badly or not at all.
+
+### 14.4.7 Formal Verification
+
+**Definition.** Formal verification proves with mathematical means that code fulfils a formal
+specification for all inputs.
+
+**Purpose.** It replaces samples with certainty, for a small and important part.
+
+**What it includes.** The rule is written in a formal language, and a checker accepts the proof or
+rejects it. The checker does not trust the author, so a model may write the code and the proof. Two
+conditions apply. The model may not change the specification, and the pipeline rejects proofs that
+skip a step or assume the result. Bursuc and colleagues published a benchmark of 12,504 formal
+specifications in 2025 and tried nine models without special training on a part of it. At least one
+of the models solved 82% of the tasks in Dafny, 44% in Verus and 27% in Lean. The best single model
+reached 68%, 31% and 18%. The specification was given in each case. Candidates are a calculation of
+money, a check of rights, a protocol between services. Lighter relatives are available everywhere:
+strict types, and conditions before and after a function.
+
+**Why it is needed.** "Proved" is a strong word, and it refers only to the formula. If the formula
+forgets the holidays, the holidays are proved to be forgotten. The hard question moves to the
+specification, and there it has always been.
 
 **Example.** The pricing team wrote six properties for the combination of discounts. The first run
 took nine seconds and found a counterexample: three items at 0.01 euros with a discount of 50%. The
@@ -546,6 +614,51 @@ automatically is complete. One that is filled by hand is filled before the audit
 the answer lies in the pull request, the review takes an hour. If it lies in memories, it takes a
 week and hurts.
 
+### 14.5.6 Which Checks Block in Which Way of Working
+
+**Definition.** This assignment names the deterministic checks that a change must pass, depending on
+how much of the code people still read.
+
+**Purpose.** It makes the strength of the proof grow as the reading shrinks.
+
+**What it includes.** In a deterministic check, a program and not a model gives the verdict, by a
+fixed rule. Only such checks block on their own. The table connects them with the modes of Section
+11.1 and the levels of Section 12.1. Work in the background counts as delegation. "Blocks" means
+that the merge is impossible without an exception recorded by the owner. "Reports" means that a
+person sees the result and decides.
+
+Three checks need a condition before they can block. Property tests and fuzzing draw their inputs at
+random. In the pull request they run with a recorded seed and with all inputs that have failed
+before. Mutation testing blocks on new survivors in changed lines, and not on a percentage. The long
+runs at night report, and what they find becomes a test.
+
+| Check | Completion or conversation | Delegation, by ticket or spec-first | Spec-anchored | Spec-as-source |
+| :--- | :--- | :--- | :--- | :--- |
+| Types, linters, search for weaknesses (14.3.2) | Blocks | Blocks | Blocks | Blocks |
+| Dependency rules and contracts (17.2, 17.4) | Blocks | Blocks | Blocks | Blocks |
+| Tests derived from the rules (14.1) | Blocks | Blocks | Blocks | Blocks, partly hidden |
+| Each rule linked to a test or another recorded check (12.4.1) | Not needed | Reports | Blocks | Blocks |
+| Metrics of changed code (14.3.6) | Reports | Blocks | Blocks | Blocks |
+| Properties and mutation testing (14.4) | Reports | Reports | Blocks for rules | Blocks |
+| Fuzzing of inputs from outside (14.4.6) | Reports | Reports | Reports | Blocks |
+| Generated files unchanged by hand (12.1.4) | Not needed | Not needed | Not needed | Blocks |
+| Formal proof (14.4.7) | Not needed | Not needed | Blocks for a critical rule, if a proof exists | Blocks for a critical rule, if a proof exists |
+| Reading by a person | Every line, at once | By risk (15.6) | By risk, text first | The text always, the code in samples, in full for the class Red |
+
+The table is a starting point. For money, rights, personal data and security, the automatic checks
+of the next column to the right apply as well. Some tests are hidden from the author. The reading
+does not shrink. Such a change is in the class Red of Section 15.6, and the owner and a second
+person read it, whatever the way of working.
+
+The last column applies where a language model generates the code. For a generator with fixed rules,
+less is enough. Its version is pinned, the pipeline generates again and compares, and tests cover
+the contract. Reviewing agents are missing on purpose. As a rule they advise (Section 15.3.1). Where
+a team lets them block at defined findings, this comes on top of the table and replaces no row.
+
+**Why it is needed.** Teams choose a way of working for its speed and keep the checks they had. The
+gap between the two is where the errors arrive. Whoever wants to read less code pays the price in
+the last column. Today this is worthwhile only in the narrow areas of Section 12.1.4.
+
 **Example.** The payment team turned its template upside down. Previously it had said: "What have
 you done?" Now it says: "How can I see that it is right, in two minutes?" The first pull requests
 had three pictures and a paragraph. After some weeks, most had two links and a sentence on what was
@@ -641,6 +754,8 @@ result."
 - [ ] Some cases are hidden from the author of the code.
 - [ ] Important rules of the architecture are enforced as fitness functions.
 - [ ] Modules with many combinations have properties and mutation tests.
+- [ ] Metrics limit new and changed code, and people read first where they are worst.
+- [ ] The checks that block match how much of the code people still read.
 - [ ] Reports say how often each rule was actually tested.
 - [ ] The evidence names what was not checked.
 :::
@@ -653,16 +768,17 @@ result."
 - A test that arose from the code confirms the code and not the intention.
 - An agent does what counts, so make sure that the right thing counts.
 - Asking not to cheat hardly helps, and checks outside its reach do.
-- Properties look for the cases nobody has thought of.
-- Mutation testing asks the tests whether they would have noticed.
+- Properties look for cases nobody thought of, and mutation testing asks whether the tests notice.
+- Metrics show code that is hard to change, and never a rule that is wrong.
+- The less people read, the more deterministic checks must block.
 - "0 differences" means nothing without the number of comparisons.
 
 ### 14.7.2 Review Questions
 
 1. Why should test and code not come from the same context (Section 14.1)?
 2. What makes a signal honest (Section 14.2)?
-3. When is a rule better expressed as a fitness function than as an instruction (Section 14.3)?
-4. Which different questions do property tests and mutation tests answer (Section 14.4)?
+3. Which different questions do property tests and mutation tests answer (Section 14.4)?
+4. Which checks must block when nobody edits the code by hand (Section 14.5)?
 5. Which three checks could have revealed the special case (Section 14.6)?
 
 ## 14.8 Further Reading
@@ -685,3 +801,13 @@ result."
   Source Software*, 2019.
 - Chen, T. Y. et al. "Metamorphic Testing: A Review of Challenges and Opportunities". *ACM Computing
   Surveys*, 2018.
+- Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
+- Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.
+- Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript in the
+  repository osolmaz/slophammer, GitHub.
+- Radhakrishna, M. V. "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI". Tech
+  Tips, Tricks & Trivia, 15 April 2026.
+- Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with AI".
+  Google Security Blog, 20 November 2024.
+- Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
+  2509.22908, 2025.
