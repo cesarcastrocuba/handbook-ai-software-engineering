@@ -180,6 +180,7 @@ Delivery Handbook*. A team should answer each question once.
 | Each run leaves a record outside its environment | Record of last night | 19.5.1 |
 | All runs can be stopped | Date and duration of the last test | 19.5.4 |
 | Changes to the image need two people | Protection of the repository | 19.6 |
+| Agents change infrastructure only through files; a person reads the plan | Test with a deletion | 20.3.8 |
 
 : Checklist for platform and security
 

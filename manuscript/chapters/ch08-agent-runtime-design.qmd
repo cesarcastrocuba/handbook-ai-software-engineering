@@ -302,6 +302,11 @@ credentials in environment variables. After the end, everything is deleted, and 
 result leaves the environment. The isolation is tested by trying to escape from it. Chapter 19
 treats environments for coding agents.
 
+Such a program can also call the tools of the application itself, instead of passing every result
+through the model. The *AI Systems Architecture Handbook* explains in {AIS:8.1} when this is
+worthwhile. The calls leave the isolated environment only through the tool layer, which checks
+rights and parameters as usual.
+
 **Why it is needed.** Analyses are often easier with generated code than with twenty special tools.
 This is an excellent use, inside a box. Outside the box, a request for a chart becomes a program
 with the rights of the server.
