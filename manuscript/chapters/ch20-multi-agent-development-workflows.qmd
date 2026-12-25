@@ -349,8 +349,8 @@ five workflows of four providers in 2026, and each provider was open to at least
 The worst used instruction files from a change that nobody had merged. Such files are therefore
 loaded from the protected main branch and never from the change (Section 19.2.5). Runs for outsiders
 start only after a person has released them. The verdict of a reviewing agent on such a change does
-not count as an approval. An agent does not change the pipeline that checks it. {SSD:10.6} shows an
-example with rights.
+not count as an approval. An agent does not change the pipeline that checks it. The *Secure Software
+Delivery Handbook* shows an example with rights in {SSD:10.6}.
 
 **Why it is needed.** "Make the build green" is a goal that can be reached in two ways. One of them
 deletes the test. In the pipeline, nobody is watching which one is being taken.
@@ -374,11 +374,12 @@ freeze large parts of the code. The score chooses the path, and it does not repl
 
 The step into production is taken by a person or by a rule with fixed limits for errors, time and
 cost. The same rule takes the version back. This presupposes that data changes were separated from
-the code (Section 20.3.5). {AIS:20.4} describes the steps, and {SSD:19} the protection of the
-release. Changes that touch code and infrastructure together get a second reader. Soualhi and
-Suleiman looked at merged pull requests of this kind by agents in two datasets. In 43% and 56% of
-them, nobody but the author had commented or reviewed. In the larger dataset, changes to application
-code alone fared similarly.
+the code (Section 20.3.5). The *AI Systems Architecture Handbook* describes the steps in {AIS:20.4}.
+The *Secure Software Delivery Handbook* covers the protection of the release in {SSD:19}. Changes
+that touch code and infrastructure together get a second reader. Soualhi and Suleiman looked at
+merged pull requests of this kind by agents in two datasets. In 43% and 56% of them, nobody but the
+author had commented or reviewed. In the larger dataset, changes to application code alone fared
+similarly.
 
 **Why it is needed.** An agent can give a good reason for every release, including the wrong one. A
 limit of 0.5% errors has no opinion.
@@ -514,9 +515,10 @@ it showed the model similar incidents from the past. Without either, the result 
 
 The agent of the coding environment stays away from production, as in Section 19.2.4. It sees only
 the masked, read-only view of Section 19.3.4. The one in operation has its own identity. After the
-incident, the correction takes the normal way: a test that fails, a change, a review. {AIS:21.5}
-describes learning from incidents with AI systems, and {DIR:13.4} agents in the defence against
-attacks.
+incident, the correction takes the normal way: a test that fails, a change, a review. The *AI
+Systems Architecture Handbook* covers learning from incidents with AI systems in {AIS:21.5}. The
+*Detection and Incident Response Handbook* covers agents in the defence against attacks in
+{DIR:13.4}.
 
 **Why it is needed.** At three in the morning, a plausible explanation is welcome. The on-call
 engineer wants to believe it. The agent should therefore supply the evidence against it as well.
