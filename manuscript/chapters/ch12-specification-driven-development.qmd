@@ -92,17 +92,19 @@ it. Its usual name is spec-as-source. It is the strict form of the method: nobod
 
 **Purpose.** It promises to move work completely to the level of intention.
 
-**What it includes.** The idea is old: model-driven development attempted it with diagrams. It works
-where the generator is a program with fixed rules. Clients and server stubs are generated from the
-description of an interface. Control software for engines is generated from models. A language model
-is a different generator. It accepts imprecise language and does not produce the same code twice.
-Böckeler observed this even with detailed specifications. Suitable areas for it today are narrow:
-conversions, forms, code with complete tests. For everything else, the level is an experiment.
+**What it includes.** The idea is old: model-driven development attempted it with diagrams. It has
+lasted in narrow areas where the generator is a program with fixed rules. Piskala names two: server
+stubs from the description of an interface, and control software for engines from models. A language
+model is a different generator. It accepts imprecise language and does not produce the same code
+twice. Böckeler observed this even with detailed specifications. Suitable areas for it today are
+narrow: conversions, forms, code with complete tests. For everything else, the level is an
+experiment.
 
-Whoever tries it out needs four rules. Generated files are marked and lie in their own folder. The
-pipeline rejects a change to them that does not come from the generator. The model, the instructions
-and the text are recorded with each version. And the checks are stronger than the text, because they
-take the place of the reader. Section 14.5.6 names them.
+Whoever tries it out needs four rules. Generated files are marked and lie in their own folder. Only
+the generation job may write to this folder, and the pipeline compares the files with the checksums
+that the job recorded. The model, the instructions and the text are recorded with each version. And
+the checks cover what the text leaves open, because they take the place of the reader. Section
+14.5.6 names them.
 
 **Why it is needed.** If the code is not read, everything that the text leaves out is decided by the
 generator, anew each time. A compiler does this too, but its decisions are specified, tested and the
@@ -124,10 +126,10 @@ need not be discussed for every ticket. It can change when a part becomes import
 A bug fix of three lines with a specification of two pages convinces everybody that specifications
 are nonsense.
 
-The level is not the same as the mode of work in Section 11.1. The mode says who writes, and the
-level says what the text is worth afterwards. An assistant that only completes lines needs no
-specification at all. Delegation needs at least a good ticket. The two choices together decide which
-checks are necessary, as Section 14.5.6 shows.
+The level is not the same as the mode of work in Section 11.1. The mode says who holds the thread,
+and the level says what the text is worth afterwards. An assistant that only completes lines needs
+no specification at all. Delegation needs at least a good ticket. The two choices together decide
+which checks are necessary, as Section 14.5.6 shows.
 
 **Example.** The checkout teams went through 30 tasks of the last quarter and asked which would have
 benefited from a specification. The answer was seven. Four of these had been delivered late, and

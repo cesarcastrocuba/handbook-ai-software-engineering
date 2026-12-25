@@ -339,17 +339,19 @@ with full coverage. The second group looks at modules. Robert C. Martin describe
 module is, how abstract it is, and how far it lies from a good balance of the two. {SW:17.5}
 explains the formulas, the usual limits and the misuse.
 
-Agents change the limits and not the measures. The usual limit for CRAP is 30, because people have
-to do the work. Martin suggested in April 2026 that agents be held below about 4 to 6. The agent
-then splits functions and adds tests until the number is right. The limits apply to new and changed
-code, as in Section 17.4.2.
+Agents change the limits and not the measures. The usual limit for CRAP is 30, a starting point from
+a time when people did all the work. Martin suggested in April 2026 that agents be held below about
+4 to 6. The score is never lower than the complexity, so a limit of 6 also means fewer than six
+paths per function. The agent then splits functions and adds tests until the number is right. It can
+also split without sense and test without asserting. So names are read, and mutation testing checks
+the tests. The limits apply to new and changed code, as in Section 17.4.2.
 
-**Why it is needed.** Martin says that he no longer reviews the code of his agents. He measures
-coverage, dependencies, complexity, module size and mutation testing instead. Grady Booch answered
-that he reviews all of it. In his view, such numbers say nothing about new weaknesses or dead code.
-Both are right about what the numbers can do. They find code that is hard to change. They do not
-find a rule that is wrong. This book uses them to decide where people read first, and not whether
-people read.
+**Why it is needed.** Martin says that he no longer reviews the code of his agents. He relies on
+acceptance tests and measures coverage, dependencies, complexity, module size and mutation testing
+instead. Grady Booch answered that he reviews all of it. In his view, such numbers say nothing about
+new weaknesses or dead code. The numbers support a part of each position. They find code that is
+hard to change. They do not find a rule that is wrong. This book uses them to decide where people
+read first, and not whether people read.
 
 **Example.** In the checkout, there was an agreement that the pricing module must not know the
 payment module. It stood in a decision record from 2022. A script found eleven violations, nine of
@@ -473,8 +475,8 @@ watches for crashes and violated limits.
 
 **Purpose.** It finds the inputs that no honest user would send.
 
-**What it includes.** The tool changes inputs at random and keeps those that reach new paths. No
-expected result is needed, only a sign of failure: a crash, an endless loop, too much memory.
+**What it includes.** The common tools change inputs at random and keep those that reach new paths.
+No expected result is needed, only a sign of failure: a crash, an endless loop, too much memory.
 Suitable targets read data from outside: parsers, file imports, interfaces, the output of a model. A
 run in the pull request takes minutes, and a longer one takes place at night. Agents can write the
 small programs that start the target. Google reported in November 2024 that targets created or
@@ -482,7 +484,7 @@ improved by AI had found 26 new vulnerabilities in open-source projects. One of 
 had probably existed for two decades. {SSD:8.4} places the technique among the security tests.
 
 **Why it is needed.** Properties test what is permitted. Attackers begin with what is not. Generated
-code usually handles the normal case well and the third kind of broken input not at all.
+code usually handles the normal case well and unusual broken inputs badly or not at all.
 
 ### 14.4.7 Formal Verification
 
@@ -492,12 +494,14 @@ specification for all inputs.
 **Purpose.** It replaces samples with certainty, for a small and important part.
 
 **What it includes.** The rule is written in a formal language, and a checker accepts the proof or
-rejects it. The checker is deterministic, so it does not matter that a model wrote the code and the
-proof. Bursuc and colleagues examined this in 2025 with 12,504 formal specifications. Models without
-special training solved 82% of the tasks in Dafny, 44% in Verus and 27% in Lean. The specification
-was given in each case. Candidates are a calculation of money, a check of rights, a protocol between
-services. Lighter relatives are available everywhere: strict types, and conditions before and after
-a function.
+rejects it. The checker does not trust the author, so a model may write the code and the proof. Two
+conditions apply. The model may not change the specification, and the pipeline rejects proofs that
+skip a step or assume the result. Bursuc and colleagues published a benchmark of 12,504 formal
+specifications in 2025 and tried nine models without special training on a part of it. At least one
+of the models solved 82% of the tasks in Dafny, 44% in Verus and 27% in Lean. The best single model
+reached 68%, 31% and 18%. The specification was given in each case. Candidates are a calculation of
+money, a check of rights, a protocol between services. Lighter relatives are available everywhere:
+strict types, and conditions before and after a function.
 
 **Why it is needed.** "Proved" is a strong word, and it refers only to the formula. If the formula
 forgets the holidays, the holidays are proved to be forgotten. The hard question moves to the
@@ -617,31 +621,43 @@ how much of the code people still read.
 
 **Purpose.** It makes the strength of the proof grow as the reading shrinks.
 
-**What it includes.** A deterministic check gives the same answer for the same code, and no model
-takes part in the verdict. Only such checks block on their own. The table connects them with the
-modes of Section 11.1 and the levels of Section 12.1. "Blocks" means that the merge is impossible.
-"Reports" means that a person sees the result and decides.
+**What it includes.** In a deterministic check, a program and not a model gives the verdict, by a
+fixed rule. Only such checks block on their own. The table connects them with the modes of Section
+11.1 and the levels of Section 12.1. Work in the background counts as delegation. "Blocks" means
+that the merge is impossible without an exception recorded by the owner. "Reports" means that a
+person sees the result and decides.
 
-| Check | Assistance only | Delegation, spec-first | Spec-anchored | Spec-as-source |
+Three checks need a condition before they can block. Property tests and fuzzing draw their inputs at
+random. In the pull request they run with a recorded seed and with all inputs that have failed
+before. Mutation testing blocks on new survivors in changed lines, and not on a percentage. The long
+runs at night report, and what they find becomes a test.
+
+| Check | Completion or conversation | Delegation, by ticket or spec-first | Spec-anchored | Spec-as-source |
 | :--- | :--- | :--- | :--- | :--- |
 | Types, linters, search for weaknesses (14.3.2) | Blocks | Blocks | Blocks | Blocks |
 | Dependency rules and contracts (17.2, 17.4) | Blocks | Blocks | Blocks | Blocks |
 | Tests derived from the rules (14.1) | Blocks | Blocks | Blocks | Blocks, partly hidden |
-| Each rule linked to a test (12.4.1) | Not needed | Reports | Blocks | Blocks |
+| Each rule linked to a test or another recorded check (12.4.1) | Not needed | Reports | Blocks | Blocks |
 | Metrics of changed code (14.3.6) | Reports | Blocks | Blocks | Blocks |
 | Properties and mutation testing (14.4) | Reports | Reports | Blocks for rules | Blocks |
 | Fuzzing of inputs from outside (14.4.6) | Reports | Reports | Reports | Blocks |
 | Generated files unchanged by hand (12.1.4) | Not needed | Not needed | Not needed | Blocks |
-| Formal proof (14.4.7) | Not needed | Not needed | One critical rule, if any | One critical rule, if any |
-| Reading by a person | Every line, at once | By risk (15.6) | By risk, text first | The text always, the code in samples |
+| Formal proof (14.4.7) | Not needed | Not needed | Blocks for a critical rule, if a proof exists | Blocks for a critical rule, if a proof exists |
+| Reading by a person | Every line, at once | By risk (15.6) | By risk, text first | The text always, the code in samples, in full for the class Red |
 
-The table is a starting point. Money, rights and security move a change one column to the right,
-whatever the way of working. Reviewing agents are missing on purpose, since they advise and do not
-block (Section 15.3).
+The table is a starting point. For money, rights, personal data and security, the automatic checks
+of the next column to the right apply as well, and some tests are hidden from the author. The
+reading does not shrink. Such a change is in the class Red of Section 15.6, and the owner and a
+second person read it, whatever the way of working.
+
+The last column applies where a language model generates the code. For a generator with fixed rules,
+less is enough. Its version is pinned, the pipeline generates again and compares, and tests cover
+the contract. Reviewing agents are missing on purpose. As a rule they advise (Section 15.3.1). Where
+a team lets them block at defined findings, this comes on top of the table and replaces no row.
 
 **Why it is needed.** Teams choose a way of working for its speed and keep the checks they had. The
-gap between the two is where the errors arrive. Whoever wants to stop reading code can do so, for
-the price in the last column.
+gap between the two is where the errors arrive. Whoever wants to read less code pays the price in
+the last column. Today this is worthwhile only in the narrow areas of Section 12.1.4.
 
 **Example.** The payment team turned its template upside down. Previously it had said: "What have
 you done?" Now it says: "How can I see that it is right, in two minutes?" The first pull requests
