@@ -42,6 +42,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Contract test | A test that checks whether both sides of an interface have the same understanding. | 7.5.3 |
 | Cost per lasting change | All costs of development in a period, divided by the changes that are still in place later. | 21.4 |
 | Counterpart | A second figure that gets worse when the first is improved at its expense. | 21.1.4 |
+| CRAP score | A measure of a function that combines its complexity with its coverage by tests. | 14.3.6 |
 | Critical case | An evaluation case of which a single failure blocks the release. | 10.4.2 |
 | Definition of done | The conditions under which a change counts as complete, for people and agents alike. | 14.5.1 |
 | Delegation (mode) | Handing over a complete task whose result is checked afterwards. | 11.1.3 |
@@ -56,6 +57,8 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Failing closed | Refusing the operation when a protection is not available. | 19.6 |
 | Fitness function | An automated check of an architectural property. | 14.3.1 |
 | Flaky test | A test with changing results for the same code. | 10.5.1 |
+| Formal verification | A mathematical proof, checked by a machine, that code fulfils a formal specification for all inputs. | 14.4.7 |
+| Fuzzing | Feeding a program with many unexpected and broken inputs to find crashes and violated limits. | 14.4.6 |
 | Goodhart's law | A measure that becomes a target ceases to be a good measure. | 21.5.1 |
 | Grounding | The comparison of statements in an output with the data on which they should rest. | 7.2.4 |
 | Harness | Everything around a model that turns it into a working agent, such as loop, tools, context and checks. | 2.5.3 |
@@ -66,6 +69,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Lead time | The time from the commissioning of a change until it is in use. DORA measures a shorter part, from commit to production. | 21.2 |
 | Merge queue | A mechanism that tests changes in the order and combination in which they will be merged. | 20.3.2 |
 | Metamodel | The elements of a practice and the relations between them. | C.1 |
+| Metric gate | A check that stops a change when a measured property of the code crosses an agreed limit. | 14.3.6 |
 | Mode of work | The way in which a person and an agent share a task. | 11.1 |
 | Model-backed component | A component whose behaviour depends partly on a model. | 1.1.1, 5 |
 | Mutation testing | Introducing small errors into code to see whether the tests notice them. | 14.4.3 |
@@ -87,6 +91,9 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Shadow | A new version that receives real inputs without its output taking effect. | 5.5.4 |
 | Skill | A described procedure that an agent loads when a task requires it. | 13.4 |
 | Slice | One use of an old system that is completely replaced and switched over. | 18.4.2 |
+| Spec-anchored | A level at which the specification stays in the repository and is changed together with the code. | 12.1.3 |
+| Spec-as-source | A level at which people edit only the specification and the code is generated from it. | 12.1.4 |
+| Spec-first | A level at which a specification is written before a task and serves only this task. | 12.1.2 |
 | Specification | A description of intended behaviour that can be violated by an implementation. | 12.1.1 |
 | Stage of adoption | One of four stages, from assistants for individuals to parallel and scheduled agents. | 23.1.1 |
 | Stance | A short set of rules, with reasons, by which engineers use AI. | 4.2 |

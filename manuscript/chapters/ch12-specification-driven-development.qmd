@@ -70,14 +70,17 @@ hang in a museum.
 
 ### 12.1.3 Kept Alongside
 
-**Definition.** At this level, the specification remains and is changed together with the code.
+**Definition.** At this level, the specification remains and is changed together with the code. Its
+usual name is spec-anchored.
 
 **Purpose.** It preserves the intention for parts that live for a long time and are changed by many.
 
 **What it includes.** The text lies in the repository, beside the module it describes. A change in
-behaviour begins in the text. Checks in the pipeline connect sentences and tests. It is worthwhile
-for rules of the business, for interfaces and for areas with audits. It costs maintenance, and it is
-chosen for few parts. Section 12.4 shows how the agreement is secured.
+behaviour begins in the text. People may still change the code by hand, and this makes it the middle
+way. Checks in the pipeline connect sentences and tests. It is worthwhile for rules of the business,
+for interfaces and for areas with audits. Piskala considers it the best level for most systems in
+production. This book is more careful: it costs maintenance, and it is chosen for few parts. Section
+12.4 shows how the agreement is secured.
 
 **Why it is needed.** For the calculation of refunds, somebody asks each year, "Why is it like
 this?" The code answers what it does. Only a text can say that it was intended.
@@ -85,15 +88,21 @@ this?" The code answers what it does. Only a text can say that it was intended.
 ### 12.1.4 The Text as the Only Source
 
 **Definition.** At this level, people edit only the specification, and the code is generated from
-it.
+it. Its usual name is spec-as-source. It is the strict form of the method: nobody touches the code.
 
 **Purpose.** It promises to move work completely to the level of intention.
 
-**What it includes.** The idea is old: model-driven development attempted it with diagrams. The
-difference is that a model accepts imprecise language and does not generate the same code twice.
-Suitable areas today are narrow: clients for interfaces, conversions, forms, code with complete
-tests. For everything else, the level is an experiment. Whoever tries it out needs a check that is
-stronger than the text.
+**What it includes.** The idea is old: model-driven development attempted it with diagrams. It works
+where the generator is a program with fixed rules. Clients and server stubs are generated from the
+description of an interface. Control software for engines is generated from models. A language model
+is a different generator. It accepts imprecise language and does not produce the same code twice.
+Böckeler observed this even with detailed specifications. Suitable areas for it today are narrow:
+conversions, forms, code with complete tests. For everything else, the level is an experiment.
+
+Whoever tries it out needs four rules. Generated files are marked and lie in their own folder. The
+pipeline rejects a change to them that does not come from the generator. The model, the instructions
+and the text are recorded with each version. And the checks are stronger than the text, because they
+take the place of the reader. Section 14.5.6 names them.
 
 **Why it is needed.** If the code is not read, everything that the text leaves out is decided by the
 generator, anew each time. A compiler does this too, but its decisions are specified, tested and the
@@ -115,6 +124,11 @@ need not be discussed for every ticket. It can change when a part becomes import
 A bug fix of three lines with a specification of two pages convinces everybody that specifications
 are nonsense.
 
+The level is not the same as the mode of work in Section 11.1. The mode says who writes, and the
+level says what the text is worth afterwards. An assistant that only completes lines needs no
+specification at all. Delegation needs at least a good ticket. The two choices together decide which
+checks are necessary, as Section 14.5.6 shows.
+
 **Example.** The checkout teams went through 30 tasks of the last quarter and asked which would have
 benefited from a specification. The answer was seven. Four of these had been delivered late, and
 three had been built twice. For the other 23, it would have been additional work. "Seven out of
@@ -134,6 +148,7 @@ Choose the level for a part of the system.
 | None, only a good ticket | Small, clear, reversible | No overhead; relies on tests |
 | Specification for the task | Several days of work, several participants | Better first attempt; text may expire |
 | Specification kept with the code | Money, contracts, audits | Intention is preserved; needs maintenance and checks |
+| Specification as the only source | Narrow area, fixed form, complete checks | Nobody edits the code; the checks must replace the reader |
 :::
 
 ## 12.2 From Specification to Plan and Tasks {#sec-spec-to-plan}
@@ -664,6 +679,7 @@ they were closed. Somebody would only have had to ask.
 
 - A specification is now an input that a tireless reader follows literally.
 - It may be thrown away after the task, and it is still worthwhile.
+- Where nobody touches the code, the checks must do the work of the reader.
 - Examples are the most precise and the most readable part.
 - What the text does not say is decided by whoever builds it.
 - The value of a specification lies in its ability to contradict the code.

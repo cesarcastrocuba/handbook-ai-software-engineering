@@ -177,6 +177,10 @@ in the version that was current in December
 - Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
 - Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
   2025.
+- Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
+  2509.22908, 2025.
+- Chang, O., Liu, D. and Metzman, J. "Leveling Up Fuzzing: Finding more vulnerabilities with AI".
+  Google Security Blog, 20 November 2024.
 - Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
   Coding". 2025.
 - Chen, T. Y. et al. "Metamorphic Testing: A Review of Challenges and Opportunities". *ACM Computing
@@ -199,6 +203,8 @@ in the version that was current in December
   Assistants: Successes and Challenges". *ICSE*, 2024.
 - MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal of Open
   Source Software*, 2019.
+- Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript in the
+  repository osolmaz/slophammer, GitHub.
 - Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
 - Mathews, N. S. and Nagappan, M. "Test-Driven Development for Code Generation". arXiv 2402.13521,
   2024.
@@ -218,7 +224,10 @@ in the version that was current in December
 - Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
 - Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
   Assistants". arXiv 2602.00180, 2026.
+- Radhakrishna, M. V. "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI". Tech
+  Tips, Tricks & Trivia, 15 April 2026.
 - Sadowski, C. et al. "Modern Code Review: A Case Study at Google". *ICSE-SEIP*, 2018.
+- Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.
 - Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
 - Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR, 2025.

@@ -114,6 +114,8 @@ Delivery Handbook*. A team should answer each question once.
 | Some cases are hidden from the author | Separate storage | 14.6 |
 | Messages of checks name the way out | Last three messages | 14.2.2, 17.2.2 |
 | Complex rules have properties or mutation tests | Rate and trend | 14.4 |
+| Metrics limit new and changed code | Limits in the pipeline, last stopped change | 14.3.6 |
+| Blocking checks match how much of the code is still read | Table of checks per way of working | 14.5.6 |
 | Reports count how often a rule was tested | Zero is shown in red | 14.6 |
 
 : Checklist for repository and verification
