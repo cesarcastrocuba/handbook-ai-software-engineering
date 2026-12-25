@@ -768,8 +768,7 @@ result."
 - A test that arose from the code confirms the code and not the intention.
 - An agent does what counts, so make sure that the right thing counts.
 - Asking not to cheat hardly helps, and checks outside its reach do.
-- Properties look for the cases nobody has thought of.
-- Mutation testing asks the tests whether they would have noticed.
+- Properties look for cases nobody thought of, and mutation testing asks whether the tests notice.
 - Metrics show code that is hard to change, and never a rule that is wrong.
 - The less people read, the more deterministic checks must block.
 - "0 differences" means nothing without the number of comparisons.
@@ -778,10 +777,9 @@ result."
 
 1. Why should test and code not come from the same context (Section 14.1)?
 2. What makes a signal honest (Section 14.2)?
-3. When is a rule better expressed as a fitness function than as an instruction (Section 14.3)?
-4. Which different questions do property tests and mutation tests answer (Section 14.4)?
-5. Which checks must block when nobody edits the code by hand (Section 14.5)?
-6. Which three checks could have revealed the special case (Section 14.6)?
+3. Which different questions do property tests and mutation tests answer (Section 14.4)?
+4. Which checks must block when nobody edits the code by hand (Section 14.5)?
+5. Which three checks could have revealed the special case (Section 14.6)?
 
 ## 14.8 Further Reading
 
