@@ -360,10 +360,20 @@
       "title": "20.2 Versioning Models, Prompts and Data",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch20-deployment-and-release-architecture.html#sec-versioning"
     },
+    "AIS:20.4": {
+      "number": "20.4",
+      "title": "20.4 Shadow, Canary and Staged Release",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch20-deployment-and-release-architecture.html#sec-staged-release"
+    },
     "AIS:21.1": {
       "number": "21.1",
       "title": "21.1 Traces for AI Systems",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch21-observability-and-production-evaluation.html#sec-ai-traces"
+    },
+    "AIS:21.5": {
+      "number": "21.5",
+      "title": "21.5 Incidents and Learning",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch21-observability-and-production-evaluation.html#sec-incidents-learning"
     },
     "AIS:22.1": {
       "number": "22.1",
@@ -444,6 +454,11 @@
       "number": "A",
       "title": "Appendix A \u2014 Worked AI System Cases on the Reference Scenario",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/appendices/appendix-a-worked-ai-system-cases.html#sec_app_a"
+    },
+    "DIR:13.4": {
+      "number": "13.4",
+      "title": "13.4 Agentic Automation",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch13-automation-orchestration.html#sec-agentic-automation"
     },
     "DIR:18": {
       "number": "18",
@@ -530,6 +545,11 @@
       "title": "10.4 Provenance of Generated Code",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-ai-provenance"
     },
+    "SSD:10.6": {
+      "number": "10.6",
+      "title": "10.6 Worked Example \u2014 Letting a Coding Agent Open Pull Requests Safely",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch10-securing-ai-assisted-development.html#sec-ai-dev-worked-example"
+    },
     "SSD:11.1": {
       "number": "11.1",
       "title": "11.1 A Taxonomy of Supply Chain Attacks",
@@ -584,6 +604,11 @@
       "number": "17.1",
       "title": "17.1 Policy Engines and Languages",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch17-policy-as-code-and-guardrails.html#sec-policy-engines"
+    },
+    "SSD:19": {
+      "number": "19",
+      "title": "19. Secure Release, Deployment and Runtime Feedback",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch19-secure-release-deployment-and-runtime-feedback.html#sec-release-runtime-feedback"
     },
     "SSD:5": {
       "number": "5",

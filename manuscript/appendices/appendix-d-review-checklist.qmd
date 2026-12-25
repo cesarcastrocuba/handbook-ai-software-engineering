@@ -106,9 +106,12 @@ Delivery Handbook*. A team should answer each question once.
 | :--- | :--- | :--- |
 | The complete check runs in a fresh environment | Run without help | 19.1.2 |
 | Instructions have fewer than 100 lines and an owner | File, history | 13.1, 13.5 |
+| Plugins come from an examined catalogue with fixed versions | Central settings, one refused installation | 13.4.6 |
 | Named files and commands exist | Check in the pipeline | 13.5.3 |
 | Temporary lines carry a date | Search in the file | 13.6 |
 | Important terms are the same in text and code | Glossary, sample | 13.2.4 |
+| Agents of all providers use the same tasks, workspaces and checks | One task moved to a second agent | 20.2.6 |
+| Goals for agents name evidence, protected parts and a limit | Last three goals and their pipeline runs | 20.4.7 |
 | Tests come from rules and not from code | Reference in the test | 14.1 |
 | Expectations of the business are protected | Rights to the folder | 14.1.4 |
 | Some cases are hidden from the author | Separate storage | 14.6 |
@@ -135,6 +138,9 @@ Delivery Handbook*. A team should answer each question once.
 | Deleted and changed tests are shown first | View of a pull request | 15.2.2 |
 | New packages turn a change red | Rule and last case | 15.4.2 |
 | Agent reviewers say what they did not examine | Text of a finding | 15.6 |
+| Text and code change in the same pull request | Warning of the check, last five cases | 16.3.6 |
+| Agents in the pipeline have no secrets and no open way out | Rights of the step | 20.3.6 |
+| A person or a fixed rule releases | Last release | 20.3.7 |
 | Somebody besides the author can explain the change | Question to a colleague | 15.5.4 |
 
 : Checklist for delegation, specification and review

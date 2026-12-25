@@ -336,8 +336,8 @@ limit.
 complexity counts its paths. The CRAP score by Savoia and Evans combines this number with the
 coverage by tests. A function with ten paths scores 110 without tests, 10.8 with 80% coverage and 10
 with full coverage. The second group looks at modules. Robert C. Martin described how unstable a
-module is, how abstract it is, and how far it lies from a good balance of the two. {SW:17.5}
-explains the formulas, the usual limits and the misuse.
+module is, how abstract it is, and how far it lies from a good balance of the two. The *Software
+Architecture Handbook* explains the formulas, the usual limits and the misuse in {SW:17.5}.
 
 Agents change the limits and not the measures. The usual limit for CRAP is 30, a starting point from
 a time when people did all the work. Martin suggested in April 2026 that agents be held below about
@@ -481,7 +481,8 @@ Suitable targets read data from outside: parsers, file imports, interfaces, the 
 run in the pull request takes minutes, and a longer one takes place at night. Agents can write the
 small programs that start the target. Google reported in November 2024 that targets created or
 improved by AI had found 26 new vulnerabilities in open-source projects. One of them, in OpenSSL,
-had probably existed for two decades. {SSD:8.4} places the technique among the security tests.
+had probably existed for two decades. The *Secure Software Delivery Handbook* places the technique
+among the security tests in {SSD:8.4}.
 
 **Why it is needed.** Properties test what is permitted. Attackers begin with what is not. Generated
 code usually handles the normal case well and unusual broken inputs badly or not at all.

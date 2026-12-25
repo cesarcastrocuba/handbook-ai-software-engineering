@@ -217,6 +217,47 @@ same tasks.
 **Why it is needed.** With an error, everybody involved can prove that they have done their part. We
 know this from organizations, and we have taught it to the machines as well.
 
+### 20.2.6 Agents from Several Providers
+
+**Definition.** Coordination across providers directs coding agents of different origin from one
+place, with common tasks, workspaces and checks.
+
+**Purpose.** It uses the strengths of different agents without a separate way of working for each
+one.
+
+**What it includes.** Four kinds of tools help, and they solve different problems.
+
+| Kind of tool | What it does | What it leaves open |
+| :--- | :--- | :--- |
+| Coordination within one agent product | Starts helpers, shares tasks, collects results | Works only with its own agents |
+| Editor with a common protocol | Runs agents of different providers in one window | Coordination remains with the person |
+| Local console for parallel sessions | One workspace per agent, overview, comparison | Rights, costs and record depend on each computer |
+| Repository platform | Assigns tasks to agents of several providers; result is a pull request | Little influence on the steps before it |
+
+The editor and the agent can be connected by the Agent Client Protocol, an open standard. Do not
+confuse it with the protocols between agent and tool or between two agents.
+
+The tool matters less than what lies outside it. The *task* is an issue with an owner and acceptance
+criteria. The *assignment* is recorded where all agents and people can see it. The *instructions*
+are one file in an open format. The *workspace* is separate, and the *result* is always a pull
+request with the same checks. Then the technical change to another agent is small. The habit of the
+engineers still takes about two weeks (Section 23.4.3). If the coordination lies in the conversation
+of one product, it is lost with this product.
+
+Finished changes must be announced as well. Xia and colleagues built pairs of tasks in 2026 in which
+one agent changed something the other one relied on. The changes merged without a conflict, and they
+failed together in 105 of 108 runs. A short message about the finished change repaired 89 of 108.
+These pairs were constructed for the purpose. Among 834 runs on pairs of real changes, only one
+failed in this way. The effect is rare and hard to see. Each change is therefore tested against the
+current state of the main branch (Section 20.3.2).
+
+A second provider is worthwhile for three reasons: a review by a different model, a comparison on
+your own tasks, or a replacement in case of failure. Each one costs a contract, an examination, a
+budget and habit. Section 23.4.3 considers two approved tools healthy, and five too many.
+
+**Why it is needed.** Three agents of three providers each have an excellent overview of their own
+work. The overview of all three is a person with three windows, who is also the one paying.
+
 **Example.** The ordering team tried a set-up with seven roles, among them "product owner",
 "architect" and "quality manager". It solved 14 of 20 tasks at 4.60 euros each. A single agent with
 a good instruction and a reviewer in a fresh context solved 15 at 1.30 euros. "The seven were great
@@ -317,6 +358,72 @@ as well.
 
 **Why it is needed.** After a night with 60 merged changes, something is wrong in the morning. If
 they can be taken back individually, one looks for one of 60. If not, one takes back the night.
+
+### 20.3.6 Agents in the Pipeline
+
+**Definition.** An agent in the pipeline runs as a step of continuous integration, started by a
+change, a failure or a schedule.
+
+**Purpose.** It takes over work between the commit and the merge that needs reading and not only
+execution.
+
+**What it includes.** Suitable steps: explain a failed build, propose a repair, review a change, add
+missing tests, update texts. The step proposes. The deterministic checks of Section 14.5.6 can block
+it, and the class of risk decides who reads it (Section 15.6). An agent never judges its own repair.
+A repair that deletes, skips or weakens a test, or repeats it until it passes, always goes to a
+person.
+
+A production system described by Atlow and colleagues in 2026 shows the order of magnitude. An agent
+diagnosed failing tests, and a second one opened pull requests above a threshold of confidence.
+Engineers read all 280 and merged 186. The merged ones addressed 220 failures: 154 repairs were
+confirmed by later runs, 18 failures returned, and 48 still needed more runs. The confirmation was a
+rule with numbers, and not the opinion of the agent. It is one company, and the report comes from
+the builders of the system.
+
+The step has narrower rights than its neighbours. It reads, it has no secrets, and it reaches only
+named hosts. A proxy outside its environment adds the credential for the model. What it wants to
+write goes to a separate step, which allows few kinds of output and checks them. GitHub builds its
+agentic workflows in this way.
+
+Texts from outsiders can steer the agent, whatever the prompt says. Isbarov and colleagues attacked
+five workflows of four providers in 2026, and each provider was open to at least one serious attack.
+The worst used instruction files from a change that nobody had merged. Such files are therefore
+loaded from the protected main branch and never from the change (Section 19.2.5). Runs for outsiders
+start only after a person has released them. The verdict of a reviewing agent on such a change does
+not count as an approval. An agent does not change the pipeline that checks it. The *Secure Software
+Delivery Handbook* shows an example with rights in {SSD:10.6}.
+
+**Why it is needed.** "Make the build green" is a goal that can be reached in two ways. One of them
+deletes the test. In the pipeline, nobody is watching which one is being taken.
+
+### 20.3.7 Agents and the Release
+
+**Definition.** This division of work determines what agents prepare for a release and what decides
+about it.
+
+**Purpose.** It uses their reading for the release and keeps the decision with people and fixed
+rules.
+
+**What it includes.** Agents prepare notes for different readers from the merged changes. They list
+risky places and compare the new version with the old one during the first steps. For notes, a
+person checks what is missing, since a model prefers what is well described.
+
+Estimating risk is a suitable task for models. At Meta, a model scores each change by the
+probability that it will cause a serious incident. Abreu and colleagues report that, depending on
+the period, the riskiest 5, 10 or 50% are held back. The others can go on, where some teams used to
+freeze large parts of the code. The score chooses the path, and it does not replace the tests.
+
+The step into production is taken by a person or by a rule with fixed limits for errors, time and
+cost. The same rule takes the version back. This presupposes that data changes were separated from
+the code (Section 20.3.5). The *AI Systems Architecture Handbook* describes the steps in {AIS:20.4}.
+The *Secure Software Delivery Handbook* covers the protection of the release in {SSD:19}. Changes
+that touch code and infrastructure together get a second reader. Soualhi and Suleiman looked at
+merged pull requests of this kind by agents in two datasets. In 43% and 56% of them, nobody but the
+author had commented or reviewed. In the larger dataset, changes to application code alone fared
+similarly.
+
+**Why it is needed.** An agent can give a good reason for every release, including the wrong one. A
+limit of 0.5% errors has no opinion.
 
 **Example.** Only the largest repository of the checkout, with about 25 changes a day, needed a
 queue. Before, its main branch was red for an average of 70 minutes a day. In the first month with
@@ -419,6 +526,81 @@ the agent stops until somebody takes it over.
 
 **Why it is needed.** Forgotten scripts were quiet and did the same every day. Forgotten agents have
 ideas.
+
+### 20.4.6 Agents in Operation
+
+**Definition.** An agent in operation examines disturbances of running software and proposes or
+carries out a remedy within set limits.
+
+**Purpose.** It shortens the time to a supposition that can be checked.
+
+**What it includes.** Four levels are enough for a development team. The agent collects facts. It
+names a probable cause with evidence. It proposes a remedy that a person releases. It carries out a
+remedy itself. The last level is only for actions that are tested, limited and reversible, such as
+switching off a flag. Google describes levels from 0 to 4 for its operations. There, critical
+actions need the approval of a person, interfaces for agents must offer a trial run, and one switch
+stops all agents.
+
+Logs contain texts from outsiders, as Section 19.3.4 describes. The agent therefore never holds the
+right to change production, not even at the fourth level. It selects an action from a short list. A
+separate program checks the conditions and carries it out.
+
+Expectations should be modest. In the OpenRCA benchmark of 2025, the best combination of model and
+agent found the cause of 11% of 335 failures in three enterprise systems. Models have changed since
+then, and your own incidents are the test that counts.
+
+Chen and colleagues solved an easier task at Microsoft: assigning an incident of one service to a
+known category of cause. They reached 0.77 (micro-F1), and clearly less for rare categories. The two
+figures cannot be compared. The system first collected the right data for each kind of alert. Then
+it showed the model similar incidents from the past. Without either, the result was much worse.
+
+The agent of the coding environment stays away from production, as in Section 19.2.4. It sees only
+the masked, read-only view of Section 19.3.4. The one in operation has its own identity. After the
+incident, the correction takes the normal way: a test that fails, a change, a review. The *AI
+Systems Architecture Handbook* covers learning from incidents with AI systems in {AIS:21.5}. The
+*Detection and Incident Response Handbook* covers agents in the defence against attacks in
+{DIR:13.4}.
+
+**Why it is needed.** At three in the morning, a plausible explanation is welcome. The on-call
+engineer wants to believe it. The agent should therefore supply the evidence against it as well.
+
+### 20.4.7 Goals and Loops
+
+**Definition.** A goal lets an agent continue until a condition is fulfilled. A loop repeats a task
+at an interval until it is stopped or expires.
+
+**Purpose.** Both replace the person who types "continue", and they differ in what ends the work.
+
+**What it includes.** A goal suits work with an end that can be checked: all calls migrated, all
+tests of a module passing. A loop suits observation without an end: read new failures every hour.
+With a goal, the tool examines after each round whether the condition is met. In some tools, a
+second model judges this. It often sees only the conversation and not the repository. A claim in the
+conversation can therefore be enough for it, and the condition must demand evidence.
+
+A good goal has six parts. The table combines the guidance of two providers.
+
+| Part | Example |
+| :--- | :--- |
+| Result | No call of the old price client is left |
+| Evidence | Search and test run, with their output |
+| What must not change | Public interfaces, existing tests |
+| Boundary | Only the folder of the order service |
+| Limit | 20 rounds or a fixed amount of money |
+| If blocked | Stop, name the cause and the open points |
+
+The limit in the text is only a request, since a model judges it. The hard limit for rounds, time
+and money is set in the tool or the platform (Section 8.5.1). The third line prevents the cheapest
+solution. "All tests pass" can also be achieved by deleting tests, as Chapter 14 shows. The evidence
+is therefore produced once more at the end, by the pipeline and not by the agent. Reaching a limit
+is not a success, and the report says so. Section 8.5 describes the same ideas for agents in your
+own product.
+
+Each round costs tokens, and a long session loses its overview. Several small goals, each with its
+own commit, are better than one for the whole night. For a loop, the rules for scheduled agents
+apply: owner, limit, expiry date.
+
+**Why it is needed.** An agent with a goal is persistent, and persistence has no opinion about the
+goal. If the condition is wrong, it is fulfilled anyway, at half past four, with great care.
 
 **Example.** The payment team had an agent look for unreliable tests at night. In the first week, it
 created 34 pull requests. The team read nine of them and grew angry. They set a limit of two per
@@ -615,6 +797,11 @@ congratulated them.
 - [ ] Background agents have an owner, limits and an expiry date.
 - [ ] The number of open results limits the start of new ones.
 - [ ] Related changes can be found and taken back together.
+- [ ] Agents in the pipeline have no secrets and no open way out, and a separate step writes.
+- [ ] Production changes only through a person or a rule with fixed limits.
+- [ ] Goals name evidence, what must not change and a limit; loops have an expiry date.
+- [ ] Tasks, instructions and checks lie outside the agent product, so that a provider can be
+  replaced.
 :::
 
 ## 20.7 Chapter Review
@@ -628,6 +815,7 @@ congratulated them.
 - Background agents become useful when they are forbidden to be diligent.
 - More agents increase the queue as soon as judging is the bottleneck.
 - Measure the time until the merged result and not until the first draft.
+- In pipeline and release, agents propose, and rules or people decide.
 
 ### 20.7.2 Review Questions
 
@@ -651,3 +839,33 @@ congratulated them.
   2024.
 - Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.
 - Reinertsen, D. G. *The Principles of Product Development Flow*. Celeritas, 2009.
+- Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A
+  Production System". arXiv 2612.14604, 2026.
+- Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*, 2026.
+- Cox, L. and Zhou, J. "Under the hood: Security architecture of GitHub Agentic Workflows". GitHub
+  Blog, 9 March 2026.
+- Isbarov, J. et al. "GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines".
+  arXiv 2606.09935, 2026.
+- Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
+  2025.
+- Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering at Meta,
+  6 August 2025.
+- Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure: A
+  Causal Study of AI Agent Pull Requests". arXiv 2610.12849, 2026.
+- Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That Just
+  Works". *FSE*, 2025.
+- Papapanagiotou, I. et al. "AI in SRE: How Google is Engineering the Future of Reliable
+  Operations". Google SRE, accessed December 2026.
+- Xu, J. et al. "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?"
+  *ICLR*, 2025.
+- Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
+  *EuroSys*, 2024.
+- Anthropic. "Keep Claude working toward a goal". Claude Code documentation, consulted December
+  2026.
+- Pathak, R. and Fabbri, S. "Using Goals in Codex: Persistent Objectives for Long-Running Work".
+  OpenAI Cookbook, 2026.
+- Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
+  December 2026.
+- GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
+- Xia, H., Wu, E. and Park, Y. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
+  Parallel LLM-Agent Development". arXiv 2609.25396, 2026.

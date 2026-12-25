@@ -440,6 +440,44 @@ line in the instructions is deleted. Chapter 14 and Chapter 17 develop this furt
 **Why it is needed.** An instruction is followed in nine of ten cases. With 300 changes a month,
 this makes 30 violations. A check makes none and does not need to be read at each session.
 
+### 13.4.6 Commands, Hooks and Plugins
+
+**Definition.** Commands, hooks and plugins extend a coding agent: a command is started by a person,
+a hook by an event, and a plugin packs several extensions into one installation.
+
+**Purpose.** They put each kind of help in the place where it works reliably.
+
+**What it includes.** The names differ between tools, and the parts are similar. What matters is who
+starts them and who decides.
+
+| Extension | Started by | Suited for |
+| :--- | :--- | :--- |
+| Instruction file | Every session | A few rules that always apply |
+| Skill | The model, by its description, or a person | Procedures that need judgement |
+| Command | A person, by name | Recurring requests with a clear beginning |
+| Hook | An event, such as a file change or the call of a tool | Formatting, blocking, recording |
+| MCP server | The model, as a tool | Access to other systems |
+| Plugin | An installation | Distributing the others together, with a version |
+
+A hook is usually a program and not a request to the model. It starts at each matching event, and it
+can refuse a step before it happens. This suits formatting, recording and early warnings. For "never
+write to this folder", the rights of the environment come first (Section 19.2). In some tools, a
+hook that crashes or takes too long lets the step pass. It is therefore set to block on failure, and
+this is tested. A hook on the engineer's computer can also be switched off, unless it is managed
+centrally. The binding check stays in the pipeline (Section 14.5.6).
+
+A plugin deserves the most attention, since one installation can bring instructions, programs and
+connections at once. It is examined as a whole, as in Section 13.4.4: every hook, every script and
+every server. The organization offers one catalogue of its own with fixed versions, and other
+sources are blocked by central settings. A new version is a change like any other.
+
+The risk has been measured for skills. In 2026, Liu and colleagues had 31,132 public skills examined
+by an automatic scanner. It found at least one weakness in 26% of them. With scripts included, the
+odds were about twice as high.
+
+**Why it is needed.** "Please always run the formatter" is obeyed on most days. A hook needs four
+lines and does not have days.
+
 **Example.** The platform team had written a skill for database migrations, because agents
 repeatedly created locks on large tables. It contained two pages of instructions and a script that
 recognized dangerous statements. After a month, somebody had the idea of placing the script in the
@@ -656,6 +694,7 @@ have 74.
 - [ ] Terms of the domain are the same in tasks, documents and code.
 - [ ] Skills from outside are read, versioned and reviewed like dependencies.
 - [ ] The effect of larger changes was measured on known tasks.
+- [ ] Plugins come from the organization's own catalogue, with a fixed version and examined hooks.
 :::
 
 ## 13.7 Chapter Review
@@ -669,6 +708,7 @@ have 74.
 - Agents imitate what surrounds them, good and bad.
 - A rule that becomes a check can leave the context.
 - A true sentence without an end becomes a false one that is obeyed.
+- What must always happen belongs in rights or a pipeline check; a hook gives the early warning.
 
 ### 13.7.2 Review Questions
 
@@ -692,3 +732,7 @@ have 74.
 - Gentle, A. *Docs Like Code*. Just Write Click, 2017.
 - Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
 - Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.
+- Anthropic. "Hooks reference". Claude Code documentation, consulted December 2026.
+- Anthropic. "Plugin manifest reference". Claude Code documentation, consulted December 2026.
+- Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at
+  Scale". arXiv 2601.10338, 2026.
