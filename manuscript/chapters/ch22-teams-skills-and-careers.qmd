@@ -34,6 +34,9 @@ nobody becomes experienced without having been one.
 If building becomes cheaper, the reasons for the size of teams change. This section examines which
 remain.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the home of each AI capability
+and its skills in {AIG:3.5}.
+
 ![Figure 22.1 — Agents raise what a team can build, not what it can carry](../../assets/diagrams/rendered/ch22-teams.png){#fig-22-1 width="100%"}
 
 ### 22.1.1 Cognitive Load as the Limit
@@ -141,6 +144,9 @@ Decide on the area of a team whose output has increased.
 
 If writing loses importance, something else gains it. This section names what counts.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers roles and competencies for AI
+across the enterprise in {AIG:8.1}.
+
 ![Figure 22.2 — The skills around the code gain weight, and the foundation remains](../../assets/diagrams/rendered/ch22-skills.png){#fig-22-2 width="100%"}
 
 ### 22.2.1 Judging
@@ -244,6 +250,9 @@ Decide what is trained first.
 ## 22.3 Junior Engineers and Learning {#sec-junior-engineers}
 
 Beginners were taught through simple tasks. Agents now do these. This section finds a new way.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers AI literacy programmes by role
+in {AIG:8.2}.
 
 ![Figure 22.3 — Learning needs effort first, then help, then an explanation](../../assets/diagrams/rendered/ch22-juniors.png){#fig-22-3 width="100%"}
 
@@ -352,6 +361,9 @@ Decide on the use of agents while learning.
 ## 22.4 Skill Loss and Overreliance {#sec-skill-loss}
 
 Those who can do something can also forget it. This section keeps skills alive.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers task and job redesign and the
+protection of skills in {AIG:8.3}.
 
 ![Figure 22.4 — What is only needed rarely must be practised on purpose](../../assets/diagrams/rendered/ch22-skill-loss.png){#fig-22-4 width="100%"}
 

@@ -136,6 +136,9 @@ Choose the method for a statement about impact.
 Two groups of figures belong together: how fast something arrives, and whether it lasts. This
 section selects them.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers value and adoption indicators
+for the portfolio in {AIG:22.2}.
+
 ![Figure 21.2 — Speed and stability are read as a pair](../../assets/diagrams/rendered/ch21-delivery-quality.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Delivery Performance
@@ -340,6 +343,9 @@ Decide on the way of asking the team.
 
 At the end of the day, what counts is what a change costs that remains in place. This section
 calculates it.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers the total cost of an AI use case
+in {AIG:4.2}.
 
 ![Figure 21.4 — The model is the smallest item on the bill](../../assets/diagrams/rendered/ch21-cost.png){#fig-21-4 width="100%"}
 

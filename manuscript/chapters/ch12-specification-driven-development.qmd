@@ -251,6 +251,9 @@ Decide on the number of stages for a feature.
 A good specification for agents is a good specification. The errors of a bad one merely appear
 faster. This section describes the craft.
 
+At system level, the *AI Systems Architecture Handbook* covers requirements for behaviour, quality
+scenarios and limits that must hold in {AIS:2.3}.
+
 ![Figure 12.3 — Rules need examples, and gaps need a name](../../assets/diagrams/rendered/ch12-writing-spec.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 Rules in a Clear Form

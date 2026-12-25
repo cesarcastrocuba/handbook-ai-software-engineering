@@ -33,6 +33,9 @@ clear boundaries, executable checks, small steps and a person who answers for th
 
 The word "AI" hides two kinds of work. This section separates them and shows where they meet.
 
+At system level, the *AI Systems Architecture Handbook* covers the system around the model and its
+five kinds of parts in {AIS:1.1}.
+
 ![Figure 1.1 — Models in the product and agents in the process meet in one repository](../../assets/diagrams/rendered/ch01-two-subjects.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 Software with Models
@@ -46,8 +49,8 @@ learned model at runtime.
 demand, prices or fraud. Everything around them: assembly of the context, validation of the output,
 tools, fallbacks and records. Typical proportions are surprising. In the retailer's order assistant,
 the call to the model takes 11 lines, and the shell around it takes 1,740. The system view is the
-subject of the *AI Systems Architecture Handbook*. This book stays inside the component and its
-repository.
+subject of the *AI Systems Architecture Handbook*, from {AIS:1.1} onwards. This book stays inside
+the component and its repository.
 
 **Why it is needed.** A developer who meets such a component for the first time looks for the bug in
 the code. There is none. The same function with the same input returned a different sentence. Unless
@@ -117,9 +120,10 @@ correction, customers become the evaluation.
 **Purpose.** It lets readers find the right depth quickly.
 
 **What it includes.** Strategy, policy, risk tiers and platforms of the enterprise belong to the
-*Enterprise AI Governance Handbook*. Goals, patterns, retrieval, topologies, release and operation
-of a whole system belong to the *AI Systems Architecture Handbook*. The security of generated code
-in the delivery chain is described in {SSD:10}, and a compact introduction to the subject in
+*Enterprise AI Governance Handbook* ({AIG:1.4}). Goals, patterns, retrieval, topologies, release and
+operation of a whole system belong to the *AI Systems Architecture Handbook* ({AIS:1.1}). The
+security of generated code in the delivery chain is described in {SSD:10}, and a compact
+introduction to the subject in
 {SW:25}. This book deals with the component, the repository and the team. It assumes that somebody
 has already decided to build.
 
@@ -446,9 +450,9 @@ version of the model.
 
 **What it includes.** One manifest that names all versions: code, prompt, model, index, tool
 contracts. A step-by-step release, with a comparison to the previous version. A way back for all
-parts together. The system view is described in the *AI Systems Architecture Handbook*. In the
-repository, the consequence is simple: a change of the prompt is a commit, and a change of the model
-is one as well.
+parts together. The system view is described in {AIS:20.2} of the *AI Systems Architecture
+Handbook*. In the repository, the consequence is simple: a change of the prompt is a commit, and a
+change of the model is one as well.
 
 **Why it is needed.** "We have changed nothing" is a frequent sentence during incidents. The code is
 indeed the same. The provider has switched the default version of the model, and the prompt was

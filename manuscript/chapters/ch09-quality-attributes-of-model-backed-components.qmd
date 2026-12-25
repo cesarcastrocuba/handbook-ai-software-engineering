@@ -33,6 +33,9 @@ exactly one place in the code.
 The time a user waits consists of parts, and the model is only one of them. This section takes the
 time apart.
 
+At system level, the *AI Systems Architecture Handbook* covers streaming, caching and batching in
+the system in {AIS:17.2}.
+
 ![Figure 9.1 — The waiting time is a sum, and each part has its own tactic](../../assets/diagrams/rendered/ch09-latency.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 Where the Time Goes
@@ -140,6 +143,9 @@ Choose the first tactic against long waiting times.
 
 Each call has a price, and it is decided in the code. This section shows where.
 
+At system level, the *AI Systems Architecture Handbook* covers the order of the levers for cost in
+{AIS:18.3}.
+
 ![Figure 9.2 — Cost arises in the design, and the bill only reports it](../../assets/diagrams/rendered/ch09-cost.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Cost as a Property of the Code
@@ -199,7 +205,7 @@ in the plan helps.
 question about another order is a different one. Similar questions are delicate, since "Can I return
 it?" and "Can I return it opened?" are very similar. Permitted for general information, never for
 personal answers. Expiry follows the source. The *AI Systems Architecture Handbook* tells of a cache
-on Christmas Eve. {SW:10.6} describes caching in general.
+on Christmas Eve in {AIS:17.6}. {SW:10.6} describes caching in general.
 
 **Why it is needed.** A hit rate of 30% sounds like 30% less cost. The hits are the short and cheap
 questions. The saving in money was 6%, and in return, there was a new class of errors. Calculate
@@ -245,6 +251,10 @@ Choose the first measure against rising costs.
 ## 9.3 Availability and Fallback Tactics {#sec-availability-fallback}
 
 The supplier will fail. It is only unknown when. This section describes what the user notices of it.
+
+At system level, the *AI Systems Architecture Handbook* covers the safe state, levels of operation
+and the stop switch in {AIS:15.4}. It also covers provider failure and the second model in
+{AIS:19.2}.
 
 ![Figure 9.3 — One place decides on retries, and every way out ends in something useful](../../assets/diagrams/rendered/ch09-availability.png){#fig-9-3 width="100%"}
 
@@ -354,6 +364,10 @@ Choose the alternative for a function.
 
 Models change faster than any other dependency. This section makes change a routine.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the multi-provider strategy of
+the platform in {AIG:16.4}. At system level, the *AI Systems Architecture Handbook* covers replacing
+the model of a running system in {AIS:23.1}.
+
 ![Figure 9.4 — A change of model is a release with its own evidence](../../assets/diagrams/rendered/ch09-model-change.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 Localizing What Depends on the Model
@@ -398,7 +412,7 @@ nothing has changed.
 average. Adjust the prompt, often by deleting. Compare length, duration and cost. Run in shadow
 operation, then with a small share, then for one function at a time. Keep the old bundle ready for
 some weeks. Write down what was learned. The *AI Systems Architecture Handbook* describes the effect
-on segments of users.
+on segments of users in {AIS:23.6}.
 
 **Why it is needed.** The first change is a project with a steering committee. The fifth is a
 checklist and three days. In between lies nothing but practice and the willingness to write the
@@ -462,6 +476,9 @@ Decide when a new model is adopted.
 
 What the code does not record cannot be asked later. This section defines what belongs in every
 call.
+
+At system level, the *AI Systems Architecture Handbook* covers traces, their fields and traces of
+agents in {AIS:21.1}.
 
 ![Figure 9.5 — One trace connects the user's question with every call and its version](../../assets/diagrams/rendered/ch09-observability.png){#fig-9-5 width="100%"}
 

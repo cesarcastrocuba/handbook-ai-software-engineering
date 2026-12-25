@@ -33,6 +33,9 @@ every shared fragment like a library with several callers.
 
 A prompt whose version is unknown cannot be debugged. This section gives prompts a home.
 
+At system level, the *AI Systems Architecture Handbook* covers everything that changes the answer
+and the release bundle in {AIS:20.2}.
+
 ![Figure 6.1 — From an edit to a version that every answer can name](../../assets/diagrams/rendered/ch06-prompt-version.png){#fig-6-1 width="100%"}
 
 ### 6.1.1 A Place in the Repository
@@ -145,6 +148,9 @@ Choose where the prompts of a component live.
 Long prompts have the same diseases as long functions. This section describes the means against
 them.
 
+At system level, the *AI Systems Architecture Handbook* covers good instructions, examples and
+templates in {AIS:7.2}.
+
 ![Figure 6.2 — Stable parts first, variable parts last, each with one task](../../assets/diagrams/rendered/ch06-prompt-structure.png){#fig-6-2 width="100%"}
 
 ### 6.2.1 Parts and Order
@@ -255,6 +261,9 @@ Decide how two prompts with similar content are handled.
 
 The prompt is the smaller part of what a model receives. The larger part is assembled by code for
 each call.
+
+At system level, the *AI Systems Architecture Handbook* covers selecting and ordering context for a
+step in {AIS:7.3}.
 
 ![Figure 6.3 — The context is the result of a program with a budget](../../assets/diagrams/rendered/ch06-assemble.png){#fig-6-3 width="100%"}
 
@@ -374,6 +383,9 @@ Choose how the model receives additional facts.
 
 Can a machine write better prompts? Partly. This section describes when tools help.
 
+At system level, the *AI Systems Architecture Handbook* covers the choice between better
+instructions, retrieval, tuning and agents in {AIS:3.3}.
+
 ![Figure 6.4 — Optimization needs a measure first, and an untouched set at the end](../../assets/diagrams/rendered/ch06-optimization.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Working by Hand First
@@ -452,7 +464,7 @@ worthwhile.
 missing facts or from ambiguity in the task. Different experts disagree about the right answer. Then
 other means help: better context, a different division of the task, a larger model, a clearer rule
 from the business. Fine-tuning a model is a further possibility with its own costs, and it needs the
-same cases. The *AI Systems Architecture Handbook* compares these ways.
+same cases. The *AI Systems Architecture Handbook* compares these ways in {AIS:3.3} and {AIS:4.5}.
 
 **Why it is needed.** The last three percentage points are the most expensive, and they often do not
 lie in the text. In one component, a week of work on the wording brought one point. One conversation

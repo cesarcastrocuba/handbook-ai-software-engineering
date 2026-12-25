@@ -33,6 +33,9 @@ that shows it its errors. Judge both by your own tasks and not by the score on a
 Three terms explain most of what surprises engineers. This section introduces them without
 mathematics.
 
+At system level, the *AI Systems Architecture Handbook* covers how a language model works and the
+families of models in {AIS:4.1}.
+
 ![Figure 2.1 — Everything the model knows about the task stands in the context](../../assets/diagrams/rendered/ch02-context.png){#fig-2-1 width="100%"}
 
 ### 2.1.1 Tokens
@@ -63,8 +66,8 @@ request, including its own answer.
 share the space. The model keeps nothing between requests. Applications create the impression of
 memory by sending the history again. Large windows hold hundreds of thousands of tokens. A full
 window is not a good one: attention spreads, and statements in the middle are overlooked more often.
-The *AI Systems Architecture Handbook* describes the budget for a context. For code, Chapter 13
-deals with it.
+The *AI Systems Architecture Handbook* describes the budget for a context in {AIS:7.1}. For code,
+Chapter 13 deals with it.
 
 **Why it is needed.** "But I told it that an hour ago." Perhaps the conversation has since been
 shortened by the tool, and the sentence was cut. Perhaps it stands between two long files. The
@@ -148,6 +151,9 @@ Decide what to do when an answer is unsatisfactory.
 
 Engineers are used to the same input giving the same output. This section shows how to work when
 that is not the case.
+
+At system level, the *AI Systems Architecture Handbook* covers results as a distribution and
+contracts at the edge of the model in {AIS:1.2}.
 
 ![Figure 2.2 — One run is an anecdote, and several runs show a rate](../../assets/diagrams/rendered/ch02-variation.png){#fig-2-2 width="100%"}
 

@@ -32,8 +32,8 @@ operation of stores and warehouses.
 : Teams of the checkout and its platform
 
 **The setting for AI.** The *Enterprise AI Governance Handbook* describes the permitted providers,
-classes of data and the shared access to models. The *AI Systems Architecture Handbook* describes
-the assistants as systems. This book looks into the repositories.
+classes of data and the shared access to models ({AIG:A}). The *AI Systems Architecture Handbook*
+describes the assistants as systems ({AIS:A}). This book looks into the repositories.
 
 ## A.2 From Rumours to a Stance
 

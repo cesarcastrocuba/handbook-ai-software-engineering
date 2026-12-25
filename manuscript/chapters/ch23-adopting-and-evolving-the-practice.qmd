@@ -32,6 +32,9 @@ changing it. Expect the tools to change, and build on what does not.
 
 An introduction has recognizable stages. This section describes them and the transitions.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers adoption and change management
+across the enterprise in {AIG:8.5}.
+
 ![Figure 23.1 — Each stage needs a foundation that the previous one supplies](../../assets/diagrams/rendered/ch23-stages.png){#fig-23-1 width="100%"}
 
 ### 23.1.1 Four Stages
@@ -438,6 +441,9 @@ Decide on a new model version.
 
 Predictions in this field age badly. This section names directions and separates them from
 certainties.
+
+At system level, the *AI Systems Architecture Handbook* covers emerging directions for AI systems in
+{AIS:23.5}.
 
 ![Figure 23.5 — Tools change quickly, principles slowly, and responsibility not at all](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
 

@@ -148,6 +148,9 @@ Decide how the component reacts when no usable answer arrives.
 The most important boundary separates your own language from that of the supplier. {SW:5.2}
 introduces ports and adapters. Here, they meet models.
 
+At enterprise level, the *Enterprise AI Governance Handbook* covers the shared model gateway as a
+platform service in {AIG:16.2}.
+
 ![Figure 5.2 — The domain speaks its own language, and the adapter translates](../../assets/diagrams/rendered/ch05-ports.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 A Port in the Language of the Domain
@@ -234,9 +237,10 @@ provides once, from the ports that each component defines.
 suits nobody.
 
 **What it includes.** The shared access, often a gateway, takes care of credentials, limits, records
-and routing. The *Enterprise AI Governance Handbook* describes it as a platform. The port belongs to
-the component and is part of its design. Between them lies a small library with common tasks:
-timeouts, recording, validation. It offers building blocks and does not enforce a structure.
+and routing. The *Enterprise AI Governance Handbook* describes it as a platform in {AIG:16.2}. The
+port belongs to the component and is part of its design. Between them lies a small library with
+common tasks: timeouts, recording, validation. It offers building blocks and does not enforce a
+structure.
 
 **Why it is needed.** Platform teams like to offer an "AI framework" that includes prompts, memory
 and tools. The first component fits perfectly. The third one fights against it. An access that does
@@ -487,6 +491,9 @@ Choose what happens with a rejected answer.
 Certain solutions appear again and again. Washizaki and colleagues, Lu and colleagues and others
 have collected them. This section selects those that serve in daily work.
 
+At system level, the *AI Systems Architecture Handbook* covers approval points and the load of the
+approvers in {AIS:13.3}.
+
 ![Figure 5.5 — Patterns that can be combined, from the call to the effect](../../assets/diagrams/rendered/ch05-patterns.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Router
@@ -533,7 +540,7 @@ releases it.
 is stored. The approval refers to exactly this object, so that nothing changes between viewing and
 execution. Execution is ordinary code. Rejections are recorded with their reason and become
 evaluation cases. The pattern suits texts to customers, changes of master data and corrections. The
-*AI Systems Architecture Handbook* discusses the workload of the approvers.
+*AI Systems Architecture Handbook* discusses the workload of the approvers in {AIS:13.3.3}.
 
 **Why it is needed.** If the model executes after the approval and formulates once more while doing
 so, the person has approved something else. The difference is small and occurs rarely. It is found

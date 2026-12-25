@@ -243,6 +243,9 @@ Choose the strictness at the introduction of a rule.
 
 What a rule does not prevent accumulates. This section treats the three most common deposits.
 
+At system level, the *AI Systems Architecture Handbook* covers technical debt in AI systems in
+{AIS:23.2}.
+
 ![Figure 17.3 — Copies that must change together are the dangerous ones](../../assets/diagrams/rendered/ch17-duplication.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 Duplicated Knowledge
@@ -344,6 +347,9 @@ Decide on a duplicate that was found.
 ## 17.4 Architecture Checks in the Pipeline {#sec-architecture-checks-pipeline}
 
 Checks need a place in the daily routine. This section distributes them.
+
+At enterprise level, the *Enterprise AI Governance Handbook* covers golden paths and guardrails as
+code in {AIG:20.3}.
 
 ![Figure 17.4 — Quick checks block, slow ones observe, and people look at the trend](../../assets/diagrams/rendered/ch17-checks.png){#fig-17-4 width="100%"}
 
