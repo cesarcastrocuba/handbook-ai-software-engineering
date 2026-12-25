@@ -169,8 +169,14 @@ in the version that was current in December
 ## Delegation, Specification, Context, Verification and Review
 
 - Adzic, G. *Specification by Example*. Manning, 2011.
+- Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
+  December 2026.
 - Agent Skills. *Specification*. agentskills.io.
 - Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
+- Anthropic. "Hooks reference". Claude Code documentation, consulted December 2026.
+- Anthropic. "Keep Claude working toward a goal". Claude Code documentation, consulted December
+  2026.
+- Anthropic. "Plugin manifest reference". Claude Code documentation, consulted December 2026.
 - Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review". *ICSE*,
   2013.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
@@ -196,6 +202,7 @@ in the version that was current in December
 - Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
   O'Reilly Media, 2022.
 - Gentle, A. *Docs Like Code*. Just Write Click, 2017.
+- GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
 - GitHub. "Spec-driven development with AI: Get started with a new open source toolkit". 2025.
 - Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding
   Agents?" arXiv, 2026.
@@ -206,6 +213,8 @@ in the version that was current in December
 - Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
 - Liang, J. T., Yang, C. and Myers, B. A. "A Large-Scale Survey on the Usability of AI Programming
   Assistants: Successes and Challenges". *ICSE*, 2024.
+- Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at
+  Scale". arXiv 2601.10338, 2026.
 - MacIver, D. R. et al. "Hypothesis: A New Approach to Property-Based Testing". *Journal of Open
   Source Software*, 2019.
 - Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript in the
@@ -226,6 +235,8 @@ in the version that was current in December
 - OWASP. *Application Security Verification Standard*, version 5.0. 2025.
 - Parnas, D. L. and Clements, P. C. "A Rational Design Process: How and Why to Fake It". *IEEE
   Transactions on Software Engineering*, 1986.
+- Pathak, R. and Fabbri, S. "Using Goals in Codex: Persistent Objectives for Long-Running Work".
+  OpenAI Cookbook, 2026.
 - Petrović, G. and Ivanković, M. "State of Mutation Testing at Google". *ICSE-SEIP*, 2018.
 - Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
   Assistants". arXiv 2602.00180, 2026.
@@ -238,6 +249,8 @@ in the version that was current in December
 - Von Arx, S., Chan, L. and Barnes, B. "Recent Frontier Models Are Reward Hacking". METR, 2025.
 - Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
+- Xia, H., Park, Y. and Wu, E. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
+  Parallel LLM-Agent Development". arXiv 2609.25396, 2026.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
 
 ## Architecture, Legacy Systems and Platform

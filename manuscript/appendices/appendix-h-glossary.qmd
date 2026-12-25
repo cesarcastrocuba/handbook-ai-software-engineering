@@ -15,6 +15,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Term | Meaning | See |
 | :--- | :--- | :--- |
 | Adapter | The component that translates between a port and one supplier or technology. | 5.2.2 |
+| Agent Client Protocol | An open standard that connects coding agents of different providers with editors. | 20.2.6 |
 | Agent identity | A technical identity of an agent, separate from the person who commissioned the run. | 19.2.1 |
 | Agent in operation | An agent that examines disturbances of running software and proposes or carries out a remedy within limits. | 20.4.6 |
 | Agent in the pipeline | An agent that runs as a step of continuous integration and proposes, while checks can block and the merge follows the class of risk. | 20.3.6 |
@@ -62,14 +63,17 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Flaky test | A test with changing results for the same code. | 10.5.1 |
 | Formal verification | A mathematical proof, checked by a machine, that code fulfils a formal specification for all inputs. | 14.4.7 |
 | Fuzzing | Feeding a program with many unexpected and broken inputs to find crashes and violated limits. | 14.4.6 |
+| Goal (for an agent) | A condition with evidence and limits, towards which an agent continues to work without a prompt for each round. | 20.4.7 |
 | Goodhart's law | A measure that becomes a target ceases to be a good measure. | 21.5.1 |
 | Grounding | The comparison of statements in an output with the data on which they should rest. | 7.2.4 |
 | Harness | Everything around a model that turns it into a working agent, such as loop, tools, context and checks. | 2.5.3 |
 | Hidden cases | Expectations that are applied to the result and not shown to the author. | 14.6 |
+| Hook | A program that runs at a fixed event in the work of an agent and can refuse the step. | 13.4.6 |
 | Idempotency key | An identifier by which a receiver recognizes the repetition of the same action. | 8.4.2 |
 | Indirect prompt injection | Instructions for a model that are hidden in content it reads. | 15.4.5, 19.4.3 |
 | Judge | A model that evaluates outputs by stated criteria. | 10.3.3 |
 | Lead time | The time from the commissioning of a change until it is in use. DORA measures a shorter part, from commit to production. | 21.2 |
+| Loop (scheduled) | The repetition of a task at an interval until somebody ends it. | 20.4.7 |
 | Merge queue | A mechanism that tests changes in the order and combination in which they will be merged. | 20.3.2 |
 | Metamodel | The elements of a practice and the relations between them. | C.1 |
 | Metric gate | A check that stops a change when a measured property of the code crosses an agreed limit. | 14.3.6 |
@@ -80,6 +84,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Package hallucination | A dependency that a model invents and that an attacker may register. | 2.3.5, 15.4.2 |
 | Parallel comparison | Shadow operation during a replacement: old and new run side by side, and their results are compared. | 5.5.4, 18.2.5 |
 | Pinned version | An exact version of a model or tool that changes only by a deliberate decision. | 9.4.2, 23.4.1 |
+| Plugin | A package that installs several extensions of a coding agent together, with a version. | 13.4.6 |
 | Port | An interface in the language of the domain, behind which a supplier or technology can be exchanged. | 5.2.1 |
 | Prompt | The instructions and materials that are given to a model in text. | 6 |
 | Property-based testing | Testing general statements with many generated inputs. | 14.4.1 |

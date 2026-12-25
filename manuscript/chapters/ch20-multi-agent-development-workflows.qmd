@@ -217,6 +217,46 @@ same tasks.
 **Why it is needed.** With an error, everybody involved can prove that they have done their part. We
 know this from organizations, and we have taught it to the machines as well.
 
+### 20.2.6 Agents from Several Providers
+
+**Definition.** Coordination across providers directs coding agents of different origin from one
+place, with common tasks, workspaces and checks.
+
+**Purpose.** It uses the strengths of different agents without a separate way of working for each
+one.
+
+**What it includes.** Four kinds of tools help, and they solve different problems.
+
+| Kind of tool | What it does | What it leaves open |
+| :--- | :--- | :--- |
+| Coordination within one agent product | Starts helpers, shares tasks, collects results | Works only with its own agents |
+| Editor with a common protocol | Runs agents of different providers in one window | Coordination remains with the person |
+| Local console for parallel sessions | One workspace per agent, overview, comparison | Rights, costs and record depend on each computer |
+| Repository platform | Assigns tasks to agents of several providers; result is a pull request | Little influence on the steps before it |
+
+The editor and the agent can be connected by the Agent Client Protocol, an open standard. Do not
+confuse it with the protocols between agent and tool or between two agents.
+
+The tool matters less than what lies outside it. The *task* is an issue with an owner and acceptance
+criteria. The *assignment* is recorded where all agents and people can see it. The *instructions*
+are one file in an open format. The *workspace* is separate, and the *result* is always a pull
+request with the same checks. Then an agent can be replaced within a day. If the coordination lies
+in the conversation of one product, it is lost with this product.
+
+Finished changes must be announced as well. Xia and colleagues built pairs of tasks in 2026 in which
+one agent changed something the other one relied on. The changes merged without a conflict, and they
+failed together in 105 of 108 runs. A short message about the finished change repaired 89 of 108.
+These pairs were constructed for the purpose, so the figures show the mechanism and not how often it
+occurs. Each change is therefore tested against the current state of the main branch (Section
+20.3.2).
+
+A second provider is worthwhile for three reasons: a review by a different model, a comparison on
+your own tasks, or a replacement in case of failure. Each one costs a contract, an examination, a
+budget and habit. Section 23.4.3 recommends two at most.
+
+**Why it is needed.** Three agents of three providers each have an excellent overview of their own
+work. The overview of all three is a person with three windows, who is also the one paying.
+
 **Example.** The ordering team tried a set-up with seven roles, among them "product owner",
 "architect" and "quality manager". It solved 14 of 20 tasks at 4.60 euros each. A single agent with
 a good instruction and a reviewer in a fresh context solved 15 at 1.30 euros. "The seven were great
@@ -523,6 +563,42 @@ Systems Architecture Handbook* covers learning from incidents with AI systems in
 **Why it is needed.** At three in the morning, a plausible explanation is welcome. The on-call
 engineer wants to believe it. The agent should therefore supply the evidence against it as well.
 
+### 20.4.7 Goals and Loops
+
+**Definition.** A goal lets an agent continue until a condition is fulfilled, and a loop repeats a
+task at an interval until somebody ends it.
+
+**Purpose.** Both replace the person who types "continue", and they differ in what ends the work.
+
+**What it includes.** A goal suits work with an end that can be checked: all calls migrated, all
+tests of a module passing. A loop suits observation without an end: read new failures every hour.
+After each round, the tool examines whether the goal has been reached. In some tools, a second model
+judges this. It often sees only the conversation and not the repository. A claim in the conversation
+can therefore be enough for it, and the condition must demand evidence.
+
+A good goal has six parts, which the guidance of providers describes similarly.
+
+| Part | Example |
+| :--- | :--- |
+| Result | No call of the old price client is left |
+| Evidence | Search and test run, with their output |
+| What must not change | Public interfaces, existing tests |
+| Boundary | Only the folder of the order service |
+| Limit | 20 rounds or a fixed amount of money |
+| If blocked | Stop, name the cause and the open points |
+
+The third line prevents the cheapest solution. "All tests pass" can also be achieved by deleting
+tests, as Chapter 14 shows. The evidence is therefore produced once more at the end, by the pipeline
+and not by the agent. Reaching a limit is not a success, and the report says so. Section 8.5
+describes the same ideas for agents in your own product.
+
+Each round costs tokens, and a long session loses its overview. Several small goals, each with its
+own commit, are better than one for the whole night. For a loop, the rules for scheduled agents
+apply: owner, limit, expiry date.
+
+**Why it is needed.** An agent with a goal is persistent, and persistence has no opinion about the
+goal. If the condition is wrong, it is fulfilled anyway, at half past four, with great care.
+
 **Example.** The payment team had an agent look for unreliable tests at night. In the first week, it
 created 34 pull requests. The team read nine of them and grew angry. They set a limit of two per
 night, the most frequent first, with proof from 50 runs. In the second month, 41 of 48 proposals
@@ -720,6 +796,9 @@ congratulated them.
 - [ ] Related changes can be found and taken back together.
 - [ ] Agents in the pipeline have no secrets and no open way out, and a separate step writes.
 - [ ] Production changes only through a person or a rule with fixed limits.
+- [ ] Goals name evidence, what must not change and a limit; loops have an expiry date.
+- [ ] Tasks, instructions and checks lie outside the agent product, so that a provider can be
+  replaced.
 :::
 
 ## 20.7 Chapter Review
@@ -778,3 +857,12 @@ congratulated them.
   *ICLR*, 2025.
 - Chen, Y. et al. "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents".
   *EuroSys*, 2024.
+- Anthropic. "Keep Claude working toward a goal". Claude Code documentation, consulted December
+  2026.
+- Pathak, R. and Fabbri, S. "Using Goals in Codex: Persistent Objectives for Long-Running Work".
+  OpenAI Cookbook, 2026.
+- Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
+  December 2026.
+- GitHub. "About third-party coding agents". GitHub Docs, consulted December 2026.
+- Xia, H., Park, Y. and Wu, E. "Passes Alone, Fails Together: Benchmarking Semantic Coordination in
+  Parallel LLM-Agent Development". arXiv 2609.25396, 2026.
