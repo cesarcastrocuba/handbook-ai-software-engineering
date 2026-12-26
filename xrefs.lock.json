@@ -625,6 +625,11 @@
       "title": "5. Secure Coding Practices",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch05-secure-coding-practices.html#sec-secure-coding-practices"
     },
+    "SSD:6.3": {
+      "number": "6.3",
+      "title": "6.3 Reviewing Generated Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch06-secure-code-review.html#sec-reviewing-generated-code"
+    },
     "SSD:7": {
       "number": "7",
       "title": "7. Static and Composition Analysis",

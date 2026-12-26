@@ -484,6 +484,55 @@ recognized dangerous statements. After a month, somebody had the idea of placing
 pipeline. The two pages shrank to one sentence: "Run `make check-migration`; the message explains
 what to do." From then on, it also protected the people who had never read a skill.
 
+### 13.4.7 Layers over the Harness
+
+**Definition.** A layer over the harness is a package of skills, agents, commands and hooks that is
+installed into a coding agent and changes how it works by default, without replacing the agent.
+
+**Purpose.** It lets a team adopt a whole working method at once, and it requires the team to
+examine that method as one large extension.
+
+**What it includes.** The harness is the program around the model: its tools, rights and loop
+(Section 2.5.3). A layer sits on top of it and decides which procedures the agent follows, which
+roles it plays and which events trigger hooks. Choosing one means asking which parts the team
+needs, which harnesses it supports, how updates arrive and who reviews them.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it adds |
+| :--- | :--- | :--- |
+| Toolkits of skills, agents, commands and hooks | ECC, SuperClaude | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections |
+| Method and role packs | gstack, Superpowers | Superpowers: a sequence of design, plan, isolated branch, test first and review; gstack: specialist roles such as product, engineering, design, quality, security and release |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The four are open source under the MIT licence and install into Claude Code and, fully or in part,
+into other agents such as Codex, Cursor and OpenCode. They differ in scope. A toolkit brings many
+parts for every stage of work. A method pack prescribes one sequence and makes the agent follow it.
+A role pack splits the work among specialists that review each other. What they add is a tested
+habit, not a better model: the maker of one pack reports its own benchmark in which the pack did not
+raise the share of bugs that agents fixed, and presents the gain as workflow, reviews and shipping.
+
+The risk lies in installing everything at once. A layer brings dozens of skills and hooks that run
+with the developer's rights, and hooks start at every matching event. The descriptions fill the
+context, two layers can give conflicting instructions, and an update changes the agent's behaviour
+without any change in the repository. The rules of Section 13.4.4 apply to the whole package: read
+it, pin a version, take the parts the team needs into its own catalogue and review each update. The
+*Secure Software Delivery Handbook* treats extensions of agents in {SSD:10.3}. A configuration
+scanner such as AgentShield checks the agent's setup, not the application; its own page calls it a
+review aid and not a guarantee. Finding flaws in the application is the task of the security agents
+described in {SSD:6.3} of the same handbook.
+
+**Why it is needed.** Layers spread from developer to developer because a single command installs
+them. A team where every engineer runs a different layer gets different plans, different reviews and
+different hooks for the same repository, and nobody can say which rules the agents followed.
+
+**Example.** Three engineers of the checkout team had installed three different layers. The platform
+team compared them on one feature. It kept the planning and test-first skills of one method pack,
+copied them into the internal catalogue at a fixed version, and added one hook that runs the
+migration check. The full packages were removed. Reviews of agent changes became shorter because
+every plan now had the same structure.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Collecting skills. The team installs 60 of them, since they "cost nothing until they are needed".
 The list of descriptions alone now takes 4,000 tokens, and five of them match every task a little.
