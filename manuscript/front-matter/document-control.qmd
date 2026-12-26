@@ -6,7 +6,7 @@
 | Subtitle | Building with Models and Coding Agents |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.8.0 |
+| Version | 1.9.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.9.0 | December 2026 | Chapter 20 adds independent desktop applications that run coding agents of several makers in parallel, each in its own worktree, to the terminals for many agents, with what a worktree does not separate. |
 | 1.8.0 | December 2026 | Tools and factories: Chapter 20 adds terminals for many agents (agent runtimes, terminals with built-in agents, multiplexers) and software factories that run agents on a team's queue of work, including coordinators of agent teams. Chapter 8 compares libraries for applications with models, Chapter 12 compares specification tools, Chapter 13 adds tools that give a repository as context, and Chapter 13 compares layers installed over a coding agent and tools that synchronize configuration across agents, Chapter 16 adds diagram tools for agents, generated wikis and documentation platforms, and Chapter 20 describes operating systems prepared for agents. Chapter 11 adds dated tables of editors with agents, command-line agents and cloud agents; Chapter 19 adds the levels of isolation, including micro virtual machines; Chapter 2 compares how interfaces expose reasoning effort; Chapter 10 compares evaluation tools. Each table comes with an explanation, and products are named only in these tables, as examples and not recommendations. Appendix D, the glossary and the references follow. |
 | 1.7.0 | December 2026 | On the web, the Reference Cards page opens with an index of the cards and has a full-screen button under each card (toolkit 0.51.0) |
 | 1.6.0 | December 2026 | Infrastructure written by agents: Chapter 20 adds the division between files, plan and application, with checks at five levels. Chapter 8 adds programs that call tools. The checklist and the references follow. |

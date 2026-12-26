@@ -131,16 +131,18 @@ sessions when the laptop closes.
 review of changes. Agent runtimes, which keep terminals running on a server, restore them after a
 restart and show whether each agent is working, blocked or idle. Classic terminal multiplexers,
 which split the screen and keep sessions alive. Desktop applications of agent makers that manage
-several agents in one window.
+several agents in one window. Independent desktop applications that start agents of several makers,
+each in its own worktree and branch (Section 20.1.2), and show their changes side by side.
 
 **Market examples (as of December 2026).**
 
 | Kind | Examples |
 | :--- | :--- |
 | Terminals with built-in agents | Warp, open source since April 2026 |
-| Runtimes for agent sessions | Herdr (Apache 2.0), which works with more than 20 agent command-line tools |
+| Runtimes for agent sessions | Herdr (Apache 2.0), which works with more than 20 agent command-line tools, opens a worktree per task on request and runs agents on other machines over SSH |
 | Terminal multiplexers | tmux, Zellij |
 | Desktop applications of agent makers | Google Antigravity's desktop application, with several agents side by side |
+| Independent applications for agents of several makers | Conductor, Emdash, Orca, Paradev (formerly Superset), each with a worktree per task, diffs to review and the team's own agent subscriptions |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -148,8 +150,15 @@ The kinds solve different problems. A multiplexer keeps sessions alive and split
 knows nothing about agents. An agent runtime adds what parallel work needs: a status per agent, a
 signal when one is blocked, sessions that survive a closed laptop, and an interface through which
 agents can start or wait for each other. A terminal with a built-in agent shortens the path from
-command to change to review. Desktop applications keep everything inside one maker's tools. None of
-them raises the limit of Section 20.1.5: they make it visible which agent waits, and the person still
+command to change to review. Desktop applications keep everything inside one maker's tools; the
+independent applications do the same work for agents of several makers, which suits a team that
+uses more than one agent. The last two kinds overlap: both handle agents of several makers and both
+can give each task its own worktree. An agent runtime starts from the terminal: it keeps sessions
+alive on a server and reports each agent's state. An independent application starts from the
+review: it puts the changes of each worktree side by side for the person to judge. Orca, Paradev
+and Emdash publish their source; Conductor is a commercial application. A worktree separates files, not processes: two agents can still start servers on the
+same port or change the same database, and branches that merged cleanly on their own can conflict
+together (Section 20.1.2). None of them raises the limit of Section 20.1.5: they make it visible which agent waits, and the person still
 judges one result at a time.
 
 **Why it is needed.** Parallel agents fail quietly. One waits for an answer for an hour, another has
