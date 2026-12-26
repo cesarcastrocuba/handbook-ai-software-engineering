@@ -119,22 +119,6 @@ another four hours, it fitted together. The next time, one agent built a thin ve
 layers in 50 minutes. Then three extended it. In total, it took under two hours. "We had cut by
 profession," one of them said, "and not by dependency."
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Parallel out of impatience. As there is still budget, more agents are started on a task that is not
-progressing. Now there are five half solutions, and each contradicts the others. If one agent is
-stuck, clarify the task instead of multiplying it.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Decide how a task is divided.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| One agent, one after another | Close coupling, unclear design | Consistent; slower |
-| Common part, then parallel | Contract can be fixed beforehand | Quick after the first hour; contract must hold |
-| Fully parallel | Equal changes in separate places | Scales until the review is the limit |
-:::
-
 ### 20.1.6 Terminals for Many Agents
 
 **Definition.** Terminals for many agents are tools that start, show and keep alive several agent
@@ -176,6 +160,22 @@ every session turns waiting time into work.
 spent a third of their time blocked on a question that nobody saw. The team moved to an agent
 runtime on a shared development server with a status per session. Blocked time fell to under a
 tenth, and the limit of three open results per engineer stayed.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Parallel out of impatience. As there is still budget, more agents are started on a task that is not
+progressing. Now there are five half solutions, and each contradicts the others. If one agent is
+stuck, clarify the task instead of multiplying it.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how a task is divided.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| One agent, one after another | Close coupling, unclear design | Consistent; slower |
+| Common part, then parallel | Contract can be fixed beforehand | Quick after the first hour; contract must hold |
+| Fully parallel | Equal changes in separate places | Scales until the review is the limit |
+:::
 
 ## 20.2 Specialized Agent Roles {#sec-specialized-roles}
 
@@ -688,22 +688,6 @@ night, the most frequent first, with proof from 50 runs. In the second month, 41
 were accepted. The share of unreliable tests fell from 6 to 1%. "It became useful," the engineer
 said, "when we forbade it to be diligent."
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-The productive night. In the morning, 60 pull requests are waiting, and the dashboard shows a
-record. The team needs three days for reviewing, and during that time, the next 120 arrive. The
-number of open results is the brake that must be installed first.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Decide how independently a background agent acts.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Reports only | New task, quality unknown | Learning without risk; people act |
-| Proposes, limited number | Quality known, review possible | Normal case; needs an owner |
-| Merges by itself with checks | Narrow class, reversible, months of evidence | Most relief; needs sampling and a stop |
-:::
-
 ### 20.4.8 Software Factories
 
 **Definition.** A software factory is a system that runs coding agents on a team's queue of work:
@@ -748,6 +732,22 @@ deprecation warnings and flaky tests. Over eight weeks, it took 214 items. A per
 plans; 151 pull requests were merged, 23 were rejected in review and 16 ran into the budget limit. The
 team kept the factory for these three kinds of items. Feature work stayed with engineers who
 delegate single tasks, because the plans for it needed more discussion than the factory saved.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The productive night. In the morning, 60 pull requests are waiting, and the dashboard shows a
+record. The team needs three days for reviewing, and during that time, the next 120 arrive. The
+number of open results is the brake that must be installed first.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how independently a background agent acts.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Reports only | New task, quality unknown | Learning without risk; people act |
+| Proposes, limited number | Quality known, review possible | Normal case; needs an owner |
+| Merges by itself with checks | Narrow class, reversible, months of evidence | Most relief; needs sampling and a stop |
+:::
 
 ## 20.5 Practical Limits {#sec-practical-limits}
 
