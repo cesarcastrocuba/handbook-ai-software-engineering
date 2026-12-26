@@ -181,6 +181,8 @@ Delivery Handbook*. A team should answer each question once.
 | All runs can be stopped | Date and duration of the last test | 19.5.4 |
 | Changes to the image need two people | Protection of the repository | 19.6 |
 | Agents change infrastructure only through files; a person reads the plan | Test with a deletion | 20.3.8 |
+| Foreign code runs behind its own kernel, in a micro virtual machine or a remote sandbox | Configuration of the sandbox | 19.1.1 |
+| A software factory has a budget per item, a plan approved by a person and a record from item to merge | Last month's report | 20.4.8 |
 
 : Checklist for platform and security
 

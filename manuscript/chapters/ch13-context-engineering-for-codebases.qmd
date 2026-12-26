@@ -484,6 +484,103 @@ recognized dangerous statements. After a month, somebody had the idea of placing
 pipeline. The two pages shrank to one sentence: "Run `make check-migration`; the message explains
 what to do." From then on, it also protected the people who had never read a skill.
 
+### 13.4.7 Layers over the Harness
+
+**Definition.** A layer over the harness is a package of skills, agents, commands, hooks and
+settings that is installed into a coding agent and changes how it works by default, without
+replacing the agent. Some layers present themselves as configurators of the agents a team already
+uses.
+
+**Purpose.** It lets a team adopt a whole working method at once, and it requires the team to
+examine that method as one large extension.
+
+**What it includes.** The harness is the program around the model: its tools, rights and loop
+(Section 2.5.3). A layer sits on top of it and decides which procedures the agent follows, which
+roles it plays and which events trigger hooks. Choosing one means asking which parts the team
+needs, which harnesses it supports, how updates arrive and who reviews them.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it adds |
+| :--- | :--- | :--- |
+| Workflow layers and configurators | ECC, Gentle AI, SuperClaude | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections; Gentle AI adds memory across sessions, a flow sized by the risk of the change, review at the end and a list of denied commands |
+| Method and role packs | Agent OS, gstack, Superpowers | Agent OS: the codebase's standards written down and injected into specifications; gstack: specialist roles such as product, engineering, design, quality, security and release; Superpowers: a sequence of design, plan, isolated branch, test first and review |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The six are open source under the MIT licence and install into Claude Code and, fully or in part,
+into other agents such as Codex, Cursor and OpenCode; Gentle AI lists seventeen agents. They differ in scope. A toolkit brings many
+parts for every stage of work. A method pack prescribes one sequence and makes the agent follow it.
+A role pack splits the work among specialists that review each other. What they add is a tested
+habit, not a better model: the maker of one pack reports its own benchmark in which the pack did not
+raise the share of bugs that agents fixed, and presents the gain as workflow, reviews and shipping.
+
+The risk lies in installing everything at once. A layer brings dozens of skills and hooks that run
+with the developer's rights, and hooks start at every matching event. The descriptions fill the
+context, two layers can give conflicting instructions, and an update changes the agent's behaviour
+without any change in the repository. The rules of Section 13.4.4 apply to the whole package: read
+it, pin a version, take the parts the team needs into its own catalogue and review each update. The
+*Secure Software Delivery Handbook* treats extensions of agents in {SSD:10.3}. A configuration
+scanner such as AgentShield checks the agent's setup, not the application; its own page calls it a
+review aid and not a guarantee. Finding flaws in the application is the task of the security agents
+described in {SSD:6.3} of the same handbook.
+
+**Why it is needed.** Layers spread from developer to developer because a single command installs
+them. A team where every engineer runs a different layer gets different plans, different reviews and
+different hooks for the same repository, and nobody can say which rules the agents followed.
+
+**Example.** Three engineers of the checkout team had installed three different layers. The platform
+team compared them on one feature. It kept the planning and test-first skills of one method pack,
+copied them into the internal catalogue at a fixed version, and added one hook that runs the
+migration check. The full packages were removed. Reviews of agent changes became shorter because
+every plan now had the same structure.
+
+### 13.4.8 Synchronizing Configuration across Agents
+
+**Definition.** A configuration synchronizer is a tool that keeps rules, skills, tool connections
+and other agent settings in one source folder and writes them into the files that each coding agent
+reads.
+
+**Purpose.** It lets a team that uses several agents give all of them the same instructions without
+maintaining a copy per agent.
+
+**What it includes.** Each agent reads its own files: a root instruction file, a folder of skills,
+a list of tool servers, permissions and hooks. A synchronizer reads the source folder and generates
+those files, either on demand or in the pipeline. Unlike a layer over the harness (Section 13.4.7),
+it brings no method of its own: it carries the team's content. Choosing one means asking which
+agents and which kinds of setting it covers, whether the generated files are committed and how the
+pipeline detects a file edited by hand.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it carries |
+| :--- | :--- | :--- |
+| Configuration synchronizers | Ruler, Rulesync | Ruler: rules, tool server settings and, as experiments, skills and subagents for about thirty agents; Rulesync: rules, commands, subagents, skills, tool servers, ignore files, permissions and hooks for a longer list of tools |
+| Skill installers | skills (Vercel Labs) | Skills from a repository or a public directory, installed, updated and removed in the folders of many agents |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+All three are open source under the MIT licence and are installed as command-line tools. A
+synchronizer answers a different question from a layer. A layer asks how the agent should work; a
+synchronizer asks how to say the same thing to every agent. A skill installer covers one part of the
+problem: it handles skills like packages but leaves rules and tool connections to the team. The open
+formats reduce the need for all three. When the agents read `AGENTS.md` (Section 13.1.1) and skills in the
+open format of Section 13.4.1, a team with two agents may need only a link or a copy step in its build.
+
+A synchronizer moves the risk without removing it. One change in the source folder reaches every
+agent of every developer at the next run, including a tool server or a permission that nobody
+reviewed. The source folder therefore needs the same review as code, and a skill installed from a
+public directory is foreign code under Section 13.4.4.
+
+**Why it is needed.** Teams rarely use one agent. When each agent has its own instruction file, the
+files drift apart: one agent learns about the new migration rule and another does not, and its
+changes fail in review for a reason the developer cannot see.
+
+**Example.** The payments team used three agents and kept three instruction files, which disagreed
+on eleven rules. The team moved the rules and its four tool servers into one source folder, added a
+synchronizer to the build and made the pipeline fail when a generated file differed from the source.
+The next change to the logging rule reached all three agents in one reviewed commit.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Collecting skills. The team installs 60 of them, since they "cost nothing until they are needed".
 The list of descriptions alone now takes 4,000 tokens, and five of them match every task a little.

@@ -168,6 +168,8 @@ in the version that was current in December
 
 ## Delegation, Specification, Context, Verification and Review
 
+- The Next Web. "Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI,
+  and SDK". 19 May 2026.
 - Adzic, G. *Specification by Example*. Manning, 2011.
 - Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted
   December 2026.
@@ -255,6 +257,8 @@ in the version that was current in December
 
 ## Architecture, Legacy Systems and Platform
 
+- Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
+  blog, 16 April 2026.
 - Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
   2025.
 - Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A
@@ -329,6 +333,10 @@ in the version that was current in December
 
 ## Teams, Measurement and Evolution
 
+- Composio. "Best AI Software Factories in 2026". 20 November 2026.
+- Herdr. *Herdr Documentation*. herdr.dev.
+- Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.
+- Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
 - Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
 - Basili, V. R., Caldiera, G. and Rombach, H. D. "The Goal Question Metric Approach". *Encyclopedia
   of Software Engineering*. Wiley, 1994.
@@ -388,3 +396,29 @@ These works are listed in Appendix G and complete the sources of the chapters.
   Intelligence Act), as amended by Regulation (EU) 2026/1744.
 - SPDX. *System Package Data Exchange Specification*, version 3.0. Linux Foundation, 2024.
 - W3C. *Trace Context*. Recommendation, 2021.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products as examples, not as
+recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI API.
+- Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude Code
+  (terminal and web), Cline, Codex CLI and Codex cloud (OpenAI), Continue, Cursor (editor, CLI,
+  background agents), Devin (Cognition), Factory, Gemini CLI, Google Antigravity and Antigravity CLI,
+  Google Jules, GitHub Copilot (editor extensions, CLI, cloud agent), Goose, Harness Cosmos, JetBrains
+  AI Assistant and Junie, Kiro and Kiro CLI, Mastra Factory, OpenCode, OpenHands, Paperclip, Roo
+  Code, Warp and Warp Factories, Windsurf, Zed.
+- Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix, Braintrust,
+  DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security Institute),
+  LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights
+  & Biases Weave.
+- Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
+  AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework,
+  Superpowers.
+- Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel Labs).
+- Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec
+  (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.
+- Isolation and terminals, from their documentation: Daytona, Development Containers specification,
+  Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
+  Modal Sandboxes, Podman, tmux, Zellij.
