@@ -416,6 +416,10 @@ recommendations. Their documentation is updated continuously and is cited withou
 - Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
   AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework,
   Superpowers.
+- Operating systems prepared for agents, from their documentation: Apple, "Get started with the
+  next generation of Apple Intelligence" (14 December 2026); Bluefin, "Bluefin Spring 2026"
+  (12 May 2026); deepin 25 release notes; Microsoft, "Experimental agentic features" in Windows 11;
+  Omarchy (omarchy.org); Shadowfetch Linux (shadowfetch.com).
 - Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel Labs).
 - Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec
   (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.

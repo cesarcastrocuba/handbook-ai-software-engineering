@@ -161,6 +161,58 @@ spent a third of their time blocked on a question that nobody saw. The team move
 runtime on a shared development server with a status per session. Blocked time fell to under a
 tenth, and the limit of three open results per engineer stayed.
 
+### 20.1.7 Operating Systems Prepared for Agents
+
+**Definition.** An operating system prepared for agents is a desktop system whose installation,
+settings or built-in tools are designed for working with AI agents, either coding agents or an
+assistant of the system itself.
+
+**Purpose.** It shortens the way from a new machine to a working agent and decides, at the level of
+the system, what the agent may see and change.
+
+**What it includes.** Two kinds matter for the workplace. Desktops built for coding agents install
+and sign in the agents during setup, add skills or tool servers that let an agent read the state of
+the system, and sometimes add a sandbox and restore points for agent sessions. General desktops with
+an integrated assistant place a model in the taskbar, the search and the applications, local or in
+the cloud, and give agents of the system their own accounts and permissions. Base images for servers
+and containers are a third kind; they belong to infrastructure and are not treated here. Choosing a
+system means asking which agents it supports, what an agent can reach by default, how a session is
+isolated and undone, and whether the organization can manage the machine.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it adds |
+| :--- | :--- | :--- |
+| Desktops built for coding agents | Bluefin, Omarchy, Shadowfetch Linux | Bluefin: an AI menu with about fifteen agent command-line tools and a read-only tool server on the state of the system; Omarchy: a default agent chosen and signed in at first start, skills for the desktop and local models; Shadowfetch Linux: a sandbox for agent sessions limited to one project folder, restore points and an audit entry per session |
+| General desktops with an integrated assistant | deepin, macOS, Windows 11 | deepin: the UOS AI assistant with cloud models and an agent store; macOS: Apple Intelligence with local models and server models; Windows 11: Copilot and experimental agentic features, off by default, with an account and a separate workspace per agent |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The two kinds serve different people. A desktop built for coding agents is a workstation for a
+developer who already uses a command-line agent: it saves the setup and makes the agent part of the
+system, so that the agent can, for example, diagnose a crashed application. A general desktop with
+an assistant helps with writing, search and settings; for programming it matters mainly through the
+permissions it gives to agents. The category is young. Some projects are a few months old, and
+"operating system with AI" is sometimes only a label for a preinstalled chat window. What counts is
+the boundary: an agent that runs with the developer's account reaches every file, key and session
+of that account.
+
+The system does not replace the environment of Section 19.1. A workstation sandbox limits one
+session on one machine; a disposable environment limits every run and leaves only the pull request.
+The same holds for configuration: a desktop that installs agents and skills is another layer over
+the harness (Section 13.4.7), and what it installs is foreign code under Section 13.4.4. Teams with
+several agents keep their rules in one place as in Section 13.4.8, whatever the desktop.
+
+**Why it is needed.** Developers install agents on their own machines faster than the organization
+can describe a standard workstation. Without a decision, every laptop has different agents with
+different rights, and an incident shows only afterwards what an agent could reach.
+
+**Example.** Two developers of the search team moved to a desktop built for coding agents and asked
+for it to become the team standard. The platform team tested it for a month. It kept the sandbox
+for agent sessions and the restore points, turned off the default sign-in to an agent and pointed
+the agents to the team's approved configuration. Changes to production still ran only in the
+disposable environment of the pipeline.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Parallel out of impatience. As there is still budget, more agents are started on a task that is not
 progressing. Now there are five half solutions, and each contradicts the others. If one agent is
