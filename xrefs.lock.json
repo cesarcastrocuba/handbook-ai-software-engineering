@@ -495,6 +495,11 @@
       "title": "4.7 Architecture Fitness Functions",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch04-architecture-governance.html#sec_4_7"
     },
+    "SA:5.3": {
+      "number": "5.3",
+      "title": "5.3 Documentation Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch05-architecture-documentation.html#sec_5_3"
+    },
     "SA:6": {
       "number": "6",
       "title": "6. Architecture Evaluation",

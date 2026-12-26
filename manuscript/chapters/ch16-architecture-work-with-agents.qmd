@@ -259,6 +259,23 @@ text lies beside the code. A change to the architecture and one to the diagram s
 pull request. An agent can read, extend and check the text. Images that were drawn by hand remain
 possible for conversations and are photographed or thrown away.
 
+Agents now draw as well as write. Skills and tool servers let a coding agent produce a diagram from
+a description or from the code, check its layout and hand over an editable file.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it adds |
+| :--- | :--- | :--- |
+| Diagram languages that agents write | D2, Mermaid, PlantUML, Structurizr | Text in the repository, reviewed like code, one model with several views |
+| Diagram skills and tool servers for agents | Archify, draw.io (official tool server and plugins) | Archify: a skill that turns a description or a codebase into a checked diagram as one HTML file, with exports; draw.io: diagrams opened or written as editable files from Mermaid, PlantUML or its own format |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+A skill produces a picture quickly, and the picture looks finished. Its layout can be checked by the
+tool; its content cannot. Archify states this on its own page: it validates structure and layout,
+not the truth of each claim. A diagram drawn by an agent is therefore a draft, compared with the
+code as in Section 16.3.2 before anybody relies on it.
+
 **Why it is needed.** An image in a presentation is a dead end. Nobody can correct it, and an agent
 reads from it whatever it sees. A text of 30 lines can be corrected by anybody who can write.
 
@@ -354,6 +371,49 @@ Two were missing in the architect's picture, both of them nightly exports. One e
 picture: the direct connection from the cart to the warehouse, which had been switched off two years
 previously. "I have explained this arrow to at least ten people," the architect said. "Quite
 convincingly."
+
+### 16.3.7 Generated Wikis and Documentation Platforms
+
+**Definition.** Generated wikis are documentation that a model writes from a repository and renews
+after changes; documentation platforms are services on which a team publishes the texts it writes,
+also for agents.
+
+**Purpose.** The first give a quick entry into code nobody has explained; the second make the
+team's own texts easy to find for people and agents.
+
+**What it includes.** A wiki generator reads the code, writes pages per module, draws diagrams and
+answers questions in a chat that cites files. A documentation platform hosts the written texts with
+versions and search, and adds what agents need: a Markdown version of each page, an index file
+`llms.txt` and a tool server through which an agent asks the documentation. Static site generators
+that a team runs itself do the same without a service; the *Solutions Architecture Handbook*
+compares them in {SA:5.3}.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Wikis generated from a repository | Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open | Pages, diagrams and a chat written by a model; public repositories free, private ones through the provider's paid product or, for DeepWiki-Open, run in house |
+| Documentation platforms ready for agents | Fern, GitBook, Mintlify, ReadMe | Texts written by the team, published with Markdown pages, an `llms.txt` index and a tool server for agents |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The two kinds answer different questions. A generated wiki explains what the code does; it cannot
+know why, and it states guesses in the same confident tone as facts. It is renewed when the code
+changes, but it is only as right as the model's reading. DeepWiki comes from the maker of the Devin
+agent; Code Wiki announced a way to run on private repositories locally. For private code, the
+question is where the code is read and kept: a hosted generator receives the whole repository. A
+documentation platform publishes what people wrote and reviewed, and its features for agents make
+that text the context agents read first. A sound combination uses a generated wiki for orientation
+in unknown code and keeps decisions, contracts and procedures in written, reviewed texts.
+
+**Why it is needed.** Agents read whatever documentation they find. A generated page that is wrong
+spreads its error to every agent that reads it, with a citation that makes it look checked.
+
+**Example.** A new team took over the old loyalty service. A generated wiki gave them the structure
+in an afternoon. It described the points calculation correctly and the expiry of points wrongly: it
+inferred a rule from a function that a feature flag had switched off for two years. The team kept
+the wiki for orientation, wrote the expiry rule in the service's own documentation and marked the
+wiki as generated in the repository's index.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The atlas nobody asked for. Overnight, 120 pages of documentation are created, with a diagram for

@@ -340,6 +340,45 @@ accepted at the first attempt rose from 9 of 20 to 15. The cost per task fell by
 less had to be read. "We should have done this for ourselves ten years ago," said the oldest member
 of the team. "But we did not send ourselves a bill."
 
+### 13.3.6 Giving a Repository as Context
+
+**Definition.** This practice decides how much of a repository an agent or a chat model receives,
+and in which form.
+
+**Purpose.** It gives the model enough of the code to answer, without filling the context with what
+does not matter.
+
+**What it includes.** Three forms are common. A coding agent searches the repository itself, file
+by file, with the commands of its harness. A packer turns the whole repository, or a part, into one
+text file with a tree, the contents and a count of tokens, for a chat model without access to the
+files. A map lists files, classes and signatures and ranks them by how often they are used, so that
+the model sees the outline before it reads details. What goes in is chosen by the task: a question
+about one module needs that module and its contracts, not the whole repository.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it produces |
+| :--- | :--- | :--- |
+| Repository packers | Gitingest, Repomix | One text file with the tree, the selected files and their token count, with patterns to leave files out and checks for secrets |
+| Repository maps inside agents | Aider's repository map | A short outline of the most used classes and functions within a fixed budget of tokens, renewed as the work proceeds |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Both packers are open source under the MIT licence. A packed repository is a copy: it leaves the
+repository's access control, it may hold secrets that a scanner did not recognise, and it is stale
+after the next commit. Pasting it into a chat service sends the code to that service. Coding agents
+that search the files themselves avoid the copy, and the structure of Section 13.3 makes their
+search cheaper. A packer remains useful for a question to a model without access, for a review of
+one folder or for comparing two versions.
+
+**Why it is needed.** A model that sees the whole repository at once does not read it better. Long
+contexts lose details in the middle, cost more per question and repeat code that is not needed.
+
+**Example.** The search team wanted a second opinion on its indexing module from a chat model. The
+first packed file held the whole repository, 410,000 tokens, and the answer described the wrong
+module. The team packed only the indexing folder and its two contracts, 38,000 tokens. The answer
+named the race condition that the team had suspected, with the right line.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Rebuilding the code for the current tool. Files are cut to 200 lines and enriched with summaries for
 machines, because a blog recommended it. In a year, the tool will be different. Improve what helps
