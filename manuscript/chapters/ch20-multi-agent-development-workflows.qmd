@@ -135,6 +135,48 @@ Decide how a task is divided.
 | Fully parallel | Equal changes in separate places | Scales until the review is the limit |
 :::
 
+### 20.1.6 Terminals for Many Agents
+
+**Definition.** Terminals for many agents are tools that start, show and keep alive several agent
+sessions at once, and tell the person which one needs attention.
+
+**Purpose.** They make parallel work manageable without a window for every agent and without losing
+sessions when the laptop closes.
+
+**What it includes.** Terminals with built-in agents, which combine the shell, the agent and the
+review of changes. Agent runtimes, which keep terminals running on a server, restore them after a
+restart and show whether each agent is working, blocked or idle. Classic terminal multiplexers,
+which split the screen and keep sessions alive. Desktop applications of agent makers that manage
+several agents in one window.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples |
+| :--- | :--- |
+| Terminals with built-in agents | Warp, open source since April 2026 |
+| Runtimes for agent sessions | Herdr (Apache 2.0), which works with more than 20 agent command-line tools |
+| Terminal multiplexers | tmux, Zellij |
+| Desktop applications of agent makers | Google Antigravity's desktop application, with several agents side by side |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The kinds solve different problems. A multiplexer keeps sessions alive and splits the screen, but
+knows nothing about agents. An agent runtime adds what parallel work needs: a status per agent, a
+signal when one is blocked, sessions that survive a closed laptop, and an interface through which
+agents can start or wait for each other. A terminal with a built-in agent shortens the path from
+command to change to review. Desktop applications keep everything inside one maker's tools. None of
+them raises the limit of Section 20.1.5: they make it visible which agent waits, and the person still
+judges one result at a time.
+
+**Why it is needed.** Parallel agents fail quietly. One waits for an answer for an hour, another has
+finished and nobody looks, a third is lost when the laptop sleeps. A tool that shows the state of
+every session turns waiting time into work.
+
+**Example.** The cart team used one terminal window per agent. In a week of measurements, agents
+spent a third of their time blocked on a question that nobody saw. The team moved to an agent
+runtime on a shared development server with a status per session. Blocked time fell to under a
+tenth, and the limit of three open results per engineer stayed.
+
 ## 20.2 Specialized Agent Roles {#sec-specialized-roles}
 
 Agents can be given roles, as in a team. This section examines when that helps.
@@ -662,6 +704,51 @@ Decide how independently a background agent acts.
 | Merges by itself with checks | Narrow class, reversible, months of evidence | Most relief; needs sampling and a stop |
 :::
 
+### 20.4.8 Software Factories
+
+**Definition.** A software factory is a system that runs coding agents on a team's queue of work:
+it takes items from the tracker, has agents investigate, plan and implement them, and delivers
+pull requests for human approval.
+
+**Purpose.** It turns the delegation of single tasks into a flow that the team can steer, limit and
+audit.
+
+**What it includes.** Intake from issues, tickets or chat. A plan per item that a person approves
+before code is written. Agents that work in isolated environments (Chapter 19). Pull requests that
+go through the normal review and pipeline. A budget per item and per team. A record from item to
+merged change. Some tools go further and organize agents like a company, with roles, an
+organization chart, budgets and approvals for each agent.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples |
+| :--- | :--- |
+| Hosted factories | Devin, Factory, Harness Cosmos, Warp Factories (early access) |
+| Built into code hosting | GitHub Copilot cloud agent |
+| Open source, self-hosted | Mastra Factory (Apache 2.0 core), OpenHands (MIT) |
+| Coordinators of agent teams | Paperclip (MIT), with an organization chart, budgets and approvals |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The kinds differ in where the work runs and how much they decide. Hosted factories bring the agents,
+the environments and the screens; on-premises or private-cloud operation is usually an enterprise
+option. Factories in code hosting stay close to the repository and its permissions. Open-source
+factories run in the team's own environment, with its models and data rules. Coordinators of agent
+teams manage many agents with roles and budgets; they decide less about code and more about who
+works on what. Whatever the kind, the controls of this chapter carry over: an owner per agent, limits
+for unattended work (Section 20.4.2), a plan approved by a person and a merge decided by a person.
+
+**Why it is needed.** A factory multiplies the output of agents and also every weakness of the
+process around them. Without approval of the plan, agents build the wrong thing quickly. Without a
+budget, cost grows with the queue. Without a record, nobody can say later why a change was made. The
+capacity for judging (Section 20.5.1) remains the real limit.
+
+**Example.** The platform team tried a factory for small maintenance items: dependency updates,
+deprecation warnings and flaky tests. Over eight weeks, it took 214 items. A person approved 190
+plans; 151 pull requests were merged, 23 were rejected in review and 16 ran into the budget limit. The
+team kept the factory for these three kinds of items. Feature work stayed with engineers who
+delegate single tasks, because the plans for it needed more discussion than the factory saved.
+
 ## 20.5 Practical Limits {#sec-practical-limits}
 
 More agents do not mean more results to the same extent. This section names the limits.
@@ -913,3 +1000,8 @@ congratulated them.
   Agents". AWS Security Blog, 30 July 2026.
 - Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
   Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.
+- Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
+- Herdr. *Herdr Documentation*. herdr.dev, consulted December 2026.
+- Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip, consulted December 2026.
+- Composio. "Best AI Software Factories in 2026". 20 November 2026 (vendor article; each product
+  checked in its own documentation).

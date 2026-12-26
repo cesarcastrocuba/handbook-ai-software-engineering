@@ -6,7 +6,7 @@
 | Subtitle | Building with Models and Coding Agents |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.7.0 |
+| Version | 1.8.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.8.0 | December 2026 | Tools and factories: Chapter 20 adds terminals for many agents (agent runtimes, terminals with built-in agents, multiplexers) and software factories that run agents on a team's queue of work, including coordinators of agent teams. Chapter 11 adds dated tables of editors with agents, command-line agents and cloud agents; Chapter 19 adds the levels of isolation, including micro virtual machines; Chapter 2 compares how interfaces expose reasoning effort; Chapter 10 compares evaluation tools. Each table comes with an explanation, and products are named only in these tables, as examples and not recommendations. Appendix D, the glossary and the references follow. |
 | 1.7.0 | December 2026 | On the web, the Reference Cards page opens with an index of the cards and has a full-screen button under each card (toolkit 0.51.0) |
 | 1.6.0 | December 2026 | Infrastructure written by agents: Chapter 20 adds the division between files, plan and application, with checks at five levels. Chapter 8 adds programs that call tools. The checklist and the references follow. |
 | 1.5.0 | December 2026 | The whole life cycle with agents: Chapter 1 adds a table with the work of agents, the blocking checks and the decisions of people for each stage; Chapter 16 adds documentation in the same pull request; Chapter 20 adds agents in the pipeline, at the release and in operation. The checklist, the glossary and the references follow. Chapter 13 adds commands, hooks and plugins, and Chapter 20 adds agents from several providers, goals and loops. |
