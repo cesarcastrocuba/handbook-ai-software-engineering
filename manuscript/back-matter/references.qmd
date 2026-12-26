@@ -335,6 +335,8 @@ in the version that was current in December
 
 - Composio. "Best AI Software Factories in 2026". 20 November 2026.
 - Herdr. *Herdr Documentation*. herdr.dev.
+- Applications for agents of several makers, from their documentation: Conductor (conductor.build),
+  Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.
 - Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.
 - Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
 - Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
