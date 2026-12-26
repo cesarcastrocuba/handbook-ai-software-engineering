@@ -69,7 +69,7 @@ container shares the host's kernel, which is enough for the team's own code and 
 code. A micro virtual machine gives each run its own kernel, so a runaway command cannot reach the
 host or other runs; Docker Sandboxes also keep credentials outside the boundary and set file and
 network rules before the agent starts. Remote platforms move the run off the laptop entirely, which
-also protects what is stored on it. {SA:12.1} compares virtual machines, containers and micro
+also protects what is stored on it. The *Solutions Architecture Handbook* ({SA:12.1}) compares virtual machines, containers and micro
 virtual machines in general. For this chapter, the rule is simple: the less the code is trusted, the
 stronger the boundary.
 
