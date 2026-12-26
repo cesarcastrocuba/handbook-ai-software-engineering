@@ -413,6 +413,8 @@ recommendations. Their documentation is updated continuously and is cited withou
   DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security Institute),
   LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights
   & Biases Weave.
+- Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec
+  (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.
 - Isolation and terminals, from their documentation: Daytona, Development Containers specification,
   Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers,
   Modal Sandboxes, Podman, tmux, Zellij.
