@@ -413,8 +413,10 @@ recommendations. Their documentation is updated continuously and is cited withou
   DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security Institute),
   LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights
   & Biases Weave.
-- Layers over coding agents, from their documentation: ECC and AgentShield (ecc.tools), gstack,
-  SuperClaude Framework, Superpowers.
+- Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and
+  AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework,
+  Superpowers.
+- Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel Labs).
 - Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec
   (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.
 - Isolation and terminals, from their documentation: Daytona, Development Containers specification,
