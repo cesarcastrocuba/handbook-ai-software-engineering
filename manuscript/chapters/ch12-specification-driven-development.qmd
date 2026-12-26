@@ -247,6 +247,50 @@ exists" removed three steps. "Who decides on the text for delays?" led to a ques
 that had been overlooked by everybody. In the previous month, a similar feature without a plan had
 taken five days, two of them for removing a second calendar.
 
+### 12.2.6 Tools That Carry the Sequence
+
+**Definition.** Specification tools are toolkits and development environments that guide an agent
+through specification, plan and tasks, and store each stage as a file.
+
+**Purpose.** They make the sequence of this section the default path rather than a matter of
+discipline.
+
+**What it includes.** Where each stage is stored and for how long; which agents and editors the tool
+works with; whether it suits existing code or only new projects; how much text it produces for a
+small change; and which level of Section 12.1.5 it supports.
+
+**Market examples (as of December 2026).**
+
+| Tool | Kind | How the stages are kept |
+| :--- | :--- | :--- |
+| BMad Method | Open-source method with agent roles, installed as skills in coding tools | Briefs, specifications, architecture and tickets; a fast lane for small changes |
+| Kiro (AWS) | Agent editor and command-line agent | Requirements in a structured "shall" form, design and tasks per feature; tests derived from the requirements |
+| OpenSpec | Open-source toolkit for many coding agents | One folder per change with proposal, specifications, design and tasks; archived changes update the specifications |
+| Spec Kit (GitHub) | Open-source toolkit with a command-line installer | A constitution of principles, then specify, plan, tasks and implement; a branch per specification in its default flow |
+| Tessl | Framework and registry of specifications for libraries | Specifications kept as the main artifact; generated code marked as derived from them |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The tools differ in how long the text lives. Spec Kit and Kiro mostly produce a specification for a
+change: it guides the work and loses value afterwards, the first level of Section 12.1.5. OpenSpec
+keeps the specifications of the system and merges each finished change into them, which is closer
+to a specification kept alongside the code. Tessl aims furthest and treats the specification as the
+source, with generated code that nobody edits. BMad Method sits above them and assigns the stages to
+agent roles such as analyst, architect and developer. Böckeler, who compared three of these tools,
+found that the term covers quite different practices. The choice follows the level the team has
+chosen, the agents it already uses and how much text it is willing to read at each gate (Section
+12.2.4). A tool that produces more text than the team reads moves the problem rather than solving it.
+
+**Why it is needed.** Teams often pick the tool first and inherit its level by accident. A team that
+wanted specifications kept with the code ends up with one folder per change and no current
+description of the system.
+
+**Example.** The checkout teams tried two tools on the same feature, the display of pickup windows.
+The first produced 23 pages of specification, plan and tasks; the second produced a proposal of one
+page, three specification changes and nine tasks, and after the merge it updated the specification of
+the pickup service. The teams kept the second for rules about money and pickup, and wrote plain
+tickets for everything else.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Paper as progress. A tool creates a specification, a plan, a data model, research notes and a task
 list, together 60 pages for a filter in a list. Böckeler reports a small bug fix that a tool turned

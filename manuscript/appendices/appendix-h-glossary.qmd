@@ -19,6 +19,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Agent identity | A technical identity of an agent, separate from the person who commissioned the run. | 19.2.1 |
 | Agent in operation | An agent that examines disturbances of running software and proposes or carries out a remedy within limits. | 20.4.6 |
 | Agent in the pipeline | An agent that runs as a step of continuous integration and proposes, while checks can block and the merge follows the class of risk. | 20.3.6 |
+| Agent runtime | A tool that keeps agent sessions running on a server, restores them and shows whether each agent is working, blocked or idle. | 20.1.6 |
 | AGENTS.md | An open format for a file with instructions for coding agents in a repository. | 13.1 |
 | Amplifier | The finding that AI strengthens existing strengths and weaknesses of an organization. | 3.4.2 |
 | Answerability | The duty of a person to explain a change and to bear its consequences. | 4.1.1 |
@@ -77,6 +78,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Merge queue | A mechanism that tests changes in the order and combination in which they will be merged. | 20.3.2 |
 | Metamodel | The elements of a practice and the relations between them. | C.1 |
 | Metric gate | A check that stops a change when a measured property of the code crosses an agreed limit. | 14.3.6 |
+| Micro virtual machine | A small virtual machine with its own kernel that starts in a fraction of a second; used to isolate single agent runs. | 19.1.1 |
 | Mode of work | The way in which a person and an agent share a task. | 11.1 |
 | Model-backed component | A component whose behaviour depends partly on a model. | 1.1.1, 5 |
 | Mutation testing | Introducing small errors into code to see whether the tests notice them. | 14.4.3 |
@@ -100,6 +102,7 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | Shadow | A new version that receives real inputs without its output taking effect. | 5.5.4 |
 | Skill | A described procedure that an agent loads when a task requires it. | 13.4 |
 | Slice | One use of an old system that is completely replaced and switched over. | 18.4.2 |
+| Software factory | A system that runs coding agents on a team's queue of work, from item to pull request, with human approval of plan and merge. | 20.4.8 |
 | Spec-anchored | A level at which the specification stays in the repository and is changed together with the code. | 12.1.3 |
 | Spec-as-source | A level at which people edit only the specification and the code is generated from it. | 12.1.4 |
 | Spec-first | A level at which a specification is written before a task and serves only this task. | 12.1.2 |

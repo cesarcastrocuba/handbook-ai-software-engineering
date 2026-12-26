@@ -111,6 +111,29 @@ context be seen? Can steps be checked before their effect? Where is the state, a
 How large is the detour if the framework does not fit? Engines for durable workflows exist
 independently of AI and solve the hard part, which is resumption. {SW:15.2} describes orchestration.
 
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What it gives |
+| :--- | :--- | :--- |
+| Software development kits of model providers | SDKs of Anthropic, Google, OpenAI and other providers | Direct calls, tool definitions and streaming for one provider, with the least in between |
+| Libraries for applications with models | Haystack, LangChain and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents, Spring AI, Vercel AI SDK | One interface to many providers, typed outputs, tools, retrieval and, in most of them, a simple agent loop |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The libraries differ in language and emphasis. LangChain, LlamaIndex and Haystack started in Python
+around chains, retrieval and pipelines; Pydantic AI puts typed inputs and outputs first; Spring AI
+and LangChain4j bring the same ideas to Java; smolagents keeps the agent loop small and lets the
+model write its actions as code; the Vercel AI SDK serves TypeScript and web interfaces. All are
+open source. LangChain and LangGraph come from the same maker and belong together: LangChain offers
+the interface to models and tools and a ready agent, and since version 1.0 that agent runs on
+LangGraph, the lower layer that adds durable state, resumption and human approval. A team starts
+with LangChain and drops down to LangGraph when it needs its own flow. LangGraph also appears with
+the other agent frameworks in the *AI Systems Architecture Handbook* ({AIS:11.2}). The rule of thumb
+follows the questions above. With one provider and a short loop, the provider's kit is enough and
+shows everything. A library pays off when several providers, retrieval or typed outputs are needed.
+A framework or a durable workflow engine is justified only when state and resumption are the hard
+part.
+
 **Why it is needed.** The loop is the simple part, and it is the part most frameworks advertise.
 Choose according to the difficult parts: state, effects, versions. They still concern you when the
 first enthusiasm has passed.

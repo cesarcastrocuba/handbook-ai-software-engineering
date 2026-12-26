@@ -305,6 +305,23 @@ cases, separately for correct and wrong answers. Shankar and colleagues show tha
 while people are judging, so the comparison is repeated. The judge does not see which version it
 judges. A change of the judge breaks the comparison with earlier values, and this is noted.
 
+**Market examples (as of December 2026).** Tools for running cases, checks and judges:
+
+| Kind | Open source | Hosted or commercial |
+| :--- | :--- | :--- |
+| Evaluation frameworks in code | DeepEval, Inspect (UK AI Security Institute), OpenAI Evals, promptfoo, Ragas | Hosted editions of some of them |
+| Evaluation and tracing platforms | Arize Phoenix, Langfuse, MLflow | Braintrust, LangSmith, Weights & Biases Weave |
+| Evaluation services of cloud platforms | — | Amazon Bedrock Evaluations, the evaluation service of Gemini Enterprise Agent Platform, Microsoft Foundry evaluations |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Frameworks in code keep cases, checks and judges in the repository and run in the pipeline like
+unit tests, which matches this chapter's approach. Platforms add a store of runs, comparison between
+versions, traces from production and screens for human review; they are useful once several teams
+evaluate and people label results. Cloud services suit teams that already run their models on that
+platform. Whatever the tool, the cases and the judge prompts stay the team's own data in an open
+format, so that a change of tool does not lose the history of the comparison.
+
 **Why it is needed.** A judge is a component backed by a model, with all of the diseases from the
 previous five chapters. Whoever does not test it has moved the problem by one step and added a cost.
 

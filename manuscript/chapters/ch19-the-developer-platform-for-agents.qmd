@@ -51,6 +51,28 @@ or additional shielding for foreign code. Several levels exist: on the computer 
 in a local container, on a remote platform. {SSD:15.2} describes ephemeral builders, and the same
 reasons apply here.
 
+**Market examples (as of December 2026).** Ways to isolate agent runs:
+
+| Level | Examples |
+| :--- | :--- |
+| Sandbox built into the agent | Operating-system sandboxes and permission modes of command-line agents |
+| Local container or development container | Docker, Podman; the Development Containers specification |
+| Local micro virtual machine | Docker Sandboxes, one micro virtual machine with its own kernel per agent session, since April 2026 |
+| Remote sandbox platforms | Daytona, E2B, GitHub Codespaces, Modal Sandboxes |
+| Isolation technology underneath | Firecracker, gVisor, Kata Containers |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The levels differ in what separates the agent from the host. A built-in sandbox restricts files and
+network through the operating system; it is quick to use and depends on the agent's own code. A
+container shares the host's kernel, which is enough for the team's own code and weaker for foreign
+code. A micro virtual machine gives each run its own kernel, so a runaway command cannot reach the
+host or other runs; Docker Sandboxes also keep credentials outside the boundary and set file and
+network rules before the agent starts. Remote platforms move the run off the laptop entirely, which
+also protects what is stored on it. The *Solutions Architecture Handbook* ({SA:12.1}) compares virtual machines, containers and micro
+virtual machines in general. For this chapter, the rule is simple: the less the code is trusted, the
+stronger the boundary.
+
 **Why it is needed.** On the computer of an engineer lies everything they have collected in five
 years: keys, customer data for a test, access to production. An agent that looks for a configuration
 file reads what it finds. It means no harm. The text it has read before may mean harm.
@@ -677,3 +699,5 @@ minutes. "Let us take an hour."
   Symposium on Security and Privacy*, 2023.
 - Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.
 - Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
+- Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
+  blog, 16 April 2026.

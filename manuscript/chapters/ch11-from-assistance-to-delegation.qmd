@@ -65,6 +65,25 @@ result is often knowledge and not code. The answers are checked by looking at th
 trying things out. Good questions ask for objections and for evidence. A long conversation is begun
 anew when it goes round in circles, with a summary of what has been learned.
 
+**Market examples (as of December 2026).** Editors and development environments with built-in agents:
+
+| Kind | Examples |
+| :--- | :--- |
+| Editors built around agents | Cursor, Google Antigravity, Kiro, Windsurf, Zed |
+| Agents added to existing environments | GitHub Copilot in Visual Studio Code, Visual Studio and JetBrains IDEs; JetBrains AI Assistant and Junie |
+| Open-source extensions | Cline, Continue, Roo Code |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The kinds differ in how far the editor is built around the agent. Editors built around agents
+start from the conversation and the agent's plan, and often run several agents side by side.
+Extensions bring the same modes into an environment the team already uses, with its debugger,
+refactorings and plug-ins. Open-source extensions let the team choose the model and see what is sent.
+For the modes of this chapter, the differences matter less than the questions of Chapter 19: which
+model and data leave the machine, which commands the agent may run without asking, and whether the
+rules of the repository are read. A trial on the team's own repository answers them better than a
+feature list.
+
 **Why it is needed.** The conversation is the mode in which engineers learn the most, or the least.
 The difference lies in whether they ask "Why does this work?" or "Now make it work". Chapter 22
 returns to this.
@@ -82,6 +101,24 @@ request. The mode demands the most preparation: a clear goal, working tests, a p
 Interventions are possible and are a sign that something was missing in the task. Hassan and
 colleagues describe this as a change of the engineer's role towards directing and judging.
 
+**Market examples (as of December 2026).** Agents that run in the terminal:
+
+| Kind | Examples |
+| :--- | :--- |
+| Open source | Aider, Codex CLI, Gemini CLI, Goose, OpenCode |
+| Commercial, from model or tool makers | Amp, Antigravity CLI, Claude Code, Cursor CLI, GitHub Copilot CLI, Kiro CLI |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Command-line agents suit delegation because they run anywhere a shell runs: on a laptop, in a
+container, on a build server, in a script. They read the repository's instruction file, run the
+project's own commands and can be started without a screen. Open-source agents can be inspected
+and usually work with models of several providers. Commercial agents are tied more closely to their
+maker's models and accounts, and often offer the same agent in an editor and in the cloud. Offers
+change fast: Google moved consumer users from Gemini CLI to its Antigravity tools in June 2026, while
+enterprise customers kept Gemini CLI. Permission modes, sandboxing and logs are what to compare
+(Chapter 19).
+
 **Why it is needed.** Delegation shifts the work from the middle to the two ends. If nothing is
 planned for the ends, it seems as though work has disappeared. It then reappears in the review, in
 somebody else's calendar.
@@ -97,6 +134,23 @@ them.
 broken build. Each such agent has an owner, a narrow task, a limit for the number of open proposals
 and an end date. The results go through the same review. It is measured how many of them are
 accepted. Below half, the agent is improved or switched off. Chapter 20 describes the organization.
+
+**Market examples (as of December 2026).** Agents that work in the cloud and deliver pull requests:
+
+| Kind | Examples |
+| :--- | :--- |
+| Offered by model and tool makers | Claude Code on the web, Codex cloud, Cursor background agents, Google Jules |
+| Built into code hosting | GitHub Copilot cloud agent, which runs in GitHub Actions |
+| Independent and open-source platforms | Devin, OpenHands |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Cloud agents take a task from an issue, a chat or a schedule, work in a remote environment and
+open a pull request. They need no open laptop and can run several tasks at once. The price is
+distance: the environment must be prepared for them, with dependencies, test data and network rules
+(Chapter 19). Agents built into code hosting inherit its permissions and review flow. Independent
+platforms connect to several hosts and trackers. Teams that let such agents work on a whole queue
+of tasks are building a software factory, described in Section 20.4.8.
 
 **Why it is needed.** In this mode, nobody notices what is being produced, because nobody asked for
 it. The night job of the payment team in Chapter 1 had run for months. It was a delegation whose
@@ -676,3 +730,5 @@ permitted in titles.
 - Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
 - Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
+- The Next Web. "Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI,
+  and SDK". 19 May 2026.

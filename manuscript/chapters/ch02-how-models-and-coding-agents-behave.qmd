@@ -121,6 +121,25 @@ visible reasoning is a useful clue and not a reliable record of how the answer c
 thinking does not replace missing information. A model that lacks the business rule will reason
 carefully towards a wrong assumption.
 
+**Market examples (as of December 2026).** How some interfaces expose the effort:
+
+| Interface | Control | Typical values |
+| :--- | :--- | :--- |
+| Anthropic Claude API | Effort setting; extended thinking with a budget | Named levels; a budget in tokens |
+| Google Gemini API | Thinking level; a thinking budget on older models | Named levels; a budget in tokens |
+| OpenAI API | Reasoning effort | Named levels from minimal to high |
+| Coding agents and editors | A choice of mode or model in the tool | Often a switch per session or per command |
+| Open-weight models run locally | A switch in the chat template or the instructions, depending on the model | On or off, sometimes levels |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The names differ, and the idea is the same. A level tells the model how much to think before it
+answers; a budget caps the tokens it may spend on thinking. Some models decide the amount
+themselves within the limit. The setting changes latency and cost more than anything else in the
+call, so it belongs in configuration next to the model version and is chosen per kind of task. A
+reasonable start is a low level for routine edits and a higher one for planning and debugging,
+measured against the team's own tasks (Section 2.5.4).
+
 **Why it is needed.** A team set the highest effort for everything, since "quality comes first". The
 cost tripled, and the rate of accepted changes rose from 71% to 72%. For seven difficult tasks, the
 effort made the difference. For the other hundred, it had only been warm.
