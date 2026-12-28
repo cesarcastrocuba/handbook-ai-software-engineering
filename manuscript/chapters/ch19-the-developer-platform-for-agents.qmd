@@ -701,3 +701,4 @@ minutes. "Let us take an hour."
 - Willison, S. "The Lethal Trifecta for AI Agents". June 2025.
 - Sekaran, S. and Gumbley, C. "Why MicroVMs: The Architecture Behind Docker Sandboxes". Docker
   blog, 16 April 2026.
+- Section 19.3 in the data trilogy: *Data Architecture Handbook*, [Section 21.3, Permission-Aware Retrieval]({DA:21.3}).

@@ -721,3 +721,4 @@ rule: "What would have to be renamed for this check to become blind?"
 - ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
   1999.
 - NIST. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.
+- Section 4.4 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data for Training and Grounding]({DG:19.1}) and [Section 6.4, Handling Rules per Class]({DG:6.4}).
