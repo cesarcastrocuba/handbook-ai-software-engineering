@@ -573,8 +573,8 @@ Decide on the next open position.
 **Context and constraints.** After 18 months with agents, the 38 engineers of the checkout delivered
 more than ever. The survey showed a decline in understanding. Of the five beginners who had been
 hired in the past two years, two were considering leaving. The on-call service was borne by nine
-people, although 38 were on the list. The head of engineering gave the five team leads a quarter and
-5% of the working time.
+people, although 38 were on the list. The head of engineering gave the five team leads two quarters
+and 5% of the working time.
 
 **Alternatives considered.** Three directions lay on the table.
 

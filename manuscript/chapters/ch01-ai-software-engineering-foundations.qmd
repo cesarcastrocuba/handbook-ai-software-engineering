@@ -515,9 +515,9 @@ nothing blocks, the gap has been found.
 
 **Example.** The ordering team measured where the time went for 30 changes. Before agents, a median
 change took 3.1 days: 1.6 for writing, 0.7 for review, 0.8 for the rest. With agents, writing took
-0.4 days and review 1.5. The total was 2.6 days, a gain of 16% and not the 75% that writing alone
-suggested. The team then reduced the size of changes and moved four checks into the pipeline. Review
-fell to 0.8 days and the total to 1.9.
+0.4 days and review 1.5, while the rest stayed at 0.8. The total was 2.7 days, a gain of 13% and not
+the 75% that writing alone suggested. The team then reduced the size of changes and moved four checks
+into the pipeline. Review fell to 0.8 days and the rest to 0.7, and the total to 1.9.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Faster into the queue. A team celebrates that agents deliver twelve pull requests a day. Two people
