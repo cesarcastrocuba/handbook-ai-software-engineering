@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 80
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Software Engineering Handbook: chapter 14, 14. Verification-First Development

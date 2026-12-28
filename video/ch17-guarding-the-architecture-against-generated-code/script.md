@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Software Engineering Handbook: chapter 17, 17. Guarding the Architecture Against Generated Code

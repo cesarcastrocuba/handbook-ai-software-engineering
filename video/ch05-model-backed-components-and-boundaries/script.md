@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 90
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Software Engineering Handbook: chapter 5, 5. Model-Backed Components and Boundaries

@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 90
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Software Engineering Handbook: chapter 6, 6. Prompts and Context as Software Artifacts

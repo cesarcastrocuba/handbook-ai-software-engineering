@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 85
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # AI Software Engineering Handbook: chapter 10, 10. Testing and Evaluation in Code
