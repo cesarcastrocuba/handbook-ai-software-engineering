@@ -724,3 +724,4 @@ exists. It has been renamed "Measure more".
   2009.
 - Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
 - Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
+- Section 10.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without Personal Data]({DE:16.5}).
