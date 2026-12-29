@@ -190,8 +190,10 @@ grown. A person can compensate for a bad boundary by asking a colleague. An agen
 context, and this is limited (Chapter 2). A module whose rules fit on a few pages can be changed
 safely by both. {SW:6} describes how modules are formed.
 
-**Why it is needed.** Studies and experience point in the same direction. Agents succeed in clean
-repositories and stumble in tangled ones, for the same reasons as new colleagues. Investing in
+**Why it is needed.** Studies and experience point in the same direction. The DORA AI Capabilities
+Model of 2025 counts small batches and a good internal platform among the conditions under which AI
+helps (Chapter 3). Agents succeed in clean repositories and stumble in tangled ones, for the same
+reasons as new colleagues. Investing in
 structure used to pay off over years. Now it pays off in the next task.
 
 ### 1.2.3 Feedback in Small Steps
@@ -285,9 +287,9 @@ longer omitted because they are tedious. On the other side: more code to review,
 change. Each line is a small obligation for years. The question "can we build it?" is replaced by
 "do we want to own it?"
 
-**Why it is needed.** Large studies show the pattern. In 401 open-source repositories that adopted
-agents first, lines added rose by about 77% after adoption. Warnings from static analysis rose as
-well, by about 18%. More code is not the same as more software.
+**Why it is needed.** A large study shows the pattern. In 401 open-source repositories that adopted
+agents first, lines added rose by about 77% after adoption. Warnings from static analysis rose by
+about 18%, and code complexity by about 39% (Chapter 3). More code is not the same as more software.
 
 ### 1.3.2 Correct Becomes Good Enough, Measured
 
@@ -329,7 +331,7 @@ months to change a way of working.
 **Purpose.** The difference explains why rules should describe goals and not products.
 
 **What it includes.** What failed in spring may work in autumn, and the reverse happens too. Results
-of studies age: a measurement from early 2025 concerns tools that nobody uses any more.
+of studies age: a measurement from early 2025 concerns tool versions that have since been replaced.
 Consequences: repeat small experiments, keep connections to models replaceable, write the date
 beside every statement on abilities. Rules refer to evidence, for example "a change of this kind
 needs a test from the specification". They do not refer to a version.
@@ -515,8 +517,8 @@ nothing blocks, the gap has been found.
 
 **Example.** The ordering team measured where the time went for 30 changes. Before agents, a median
 change took 3.1 days: 1.6 for writing, 0.7 for review, 0.8 for the rest. With agents, writing took
-0.4 days and review 1.5, while the rest stayed at 0.8. The total was 2.7 days, a gain of 13% and not
-the 75% that writing alone suggested. The team then reduced the size of changes and moved four checks
+0.4 days and review 1.5, while the rest stayed at 0.8. The total was 2.7 days, a gain of 13%, not
+the 39% that faster writing alone would have given. The team then reduced the size of changes and moved four checks
 into the pipeline. Review fell to 0.8 days and the rest to 0.7, and the total to 1.9.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

@@ -1,3 +1,5 @@
 digraph G { rankdir=LR;
- a [label="Writing is cheap"]; b [label="Behaviour varies"]; c [label="Text controls\nsoftware"]; d [label="Tools change\nevery quarter"]; e [label="Contributors\nwithout memory"]; f [class="focal", label="Practices: limits on size,\nevaluation, versions,\nreplaceability, written context"]; a -> f; b -> f; c -> f; d -> f; e -> f;
+ a [label="Writing is cheap"]; b [label="Behaviour varies"]; c [label="Text controls\nsoftware"]; d [label="Tools change\nevery quarter"]; e [label="Contributors\nwithout memory"];
+ pa [class="focal", label="Limit on size"]; pb [class="focal", label="Evaluation\nwith threshold"]; pc [class="focal", label="Versions and review"]; pd [class="focal", label="Replaceable connections,\ndated claims"]; pe [class="focal", label="Written context\nand checks"];
+ e -> pe; d -> pd; c -> pc; b -> pb; a -> pa;
 }
