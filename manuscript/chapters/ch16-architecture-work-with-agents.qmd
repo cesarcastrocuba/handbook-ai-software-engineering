@@ -266,8 +266,8 @@ a description or from the code, check its layout and hand over an editable file.
 
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
-| Diagram languages that agents write | D2, Mermaid, PlantUML, Structurizr | Text in the repository, reviewed like code, one model with several views |
-| Diagram skills and tool servers for agents | Archify, draw.io (official tool server and plugins) | Archify: a skill that turns a description or a codebase into a checked diagram as one HTML file, with exports; draw.io: diagrams opened or written as editable files from Mermaid, PlantUML or its own format |
+| Diagram languages that agents write | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Text in the repository, reviewed like code, one model with several views |
+| Diagram skills and tool servers for agents | [Archify]{product=archify}, draw.io (official tool server and plugins) | Archify: a skill that turns a description or a codebase into a checked diagram as one HTML file, with exports; draw.io: diagrams opened or written as editable files from Mermaid, PlantUML or its own format |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -392,8 +392,8 @@ compares them in {SA:5.3}.
 
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
-| Wikis generated from a repository | Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open | Pages, diagrams and a chat written by a model; public repositories free, private ones through the provider's paid product or, for DeepWiki-Open, run in house |
-| Documentation platforms ready for agents | Fern, GitBook, Mintlify, ReadMe | Texts written by the team, published with Markdown pages, an `llms.txt` index and a tool server for agents |
+| Wikis generated from a repository | [Code Wiki]{product=google-code-wiki} (Google), [DeepWiki]{product=deepwiki} (Cognition), [DeepWiki-Open]{product=deepwiki-open} | Pages, diagrams and a chat written by a model; public repositories free, private ones through the provider's paid product or, for DeepWiki-Open, run in house |
+| Documentation platforms ready for agents | [Fern]{product=fern}, [GitBook]{product=gitbook}, [Mintlify]{product=mintlify}, [ReadMe]{product=readme-com} | Texts written by the team, published with Markdown pages, an `llms.txt` index and a tool server for agents |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -737,8 +737,9 @@ meeting was what it would cost to measure it. For three of the four, the answer 
 
 ## 16.8 Further Reading
 
-- Nygard, M. "Documenting Architecture Decisions". 2011.
-- MADR. *Markdown Architectural Decision Records*, version 4.0.0. adr.github.io.
+<!-- library:further-reading ch16 -->
+- Nygard, M. "Documenting Architecture Decisions". Cognitect blog, 2011.
+- MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.
 - Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media, 2025.
 - Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
   2021.
@@ -756,3 +757,5 @@ meeting was what it would cost to measure it. For three of the four, the answer 
   2610.27381, 2026.
 - Yamasaki, K. et al. "Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests".
   *MSR*, 2026.
+
+<!-- /library -->

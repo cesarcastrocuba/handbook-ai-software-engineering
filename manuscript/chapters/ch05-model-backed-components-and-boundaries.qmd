@@ -701,6 +701,7 @@ outside.
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
   Essentials*. Addison-Wesley, 2025.
@@ -711,7 +712,7 @@ outside.
 - Washizaki, H. et al. "Software-Engineering Design Patterns for Machine Learning Applications".
   *IEEE Computer*, 2022.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems*, 2015.
+  Information Processing Systems* 28, 2015.
 - Amershi, S. et al. "Software Engineering for Machine Learning: A Case Study". *ICSE-SEIP*, 2019.
 - Parnin, C. et al. "Building Your Own Product Copilot: Challenges, Opportunities, and Needs".
   *SANER*, 2025.
@@ -719,3 +720,5 @@ outside.
 - Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.
 - Nahar, N. et al. "Collaboration Challenges in Building ML-Enabled Systems: Communication,
   Documentation, Engineering, and Process". *ICSE*, 2022.
+
+<!-- /library -->

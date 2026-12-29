@@ -251,7 +251,7 @@ Architecture Handbook* and the *Software Architecture Handbook*.
 | 10 | An evaluation gate | 11 changes stopped | Repeated until green |
 | 11 | Modes for a sprint | 20 tasks instead of 16 | "Just rename the field" |
 | 12 | Specifying click and collect | 7.5 weeks, 97% on time | Regional holidays |
-| 13 | An AGENTS.md that works | 1,100 to 74 lines | One outdated line |
+| 13 | An [AGENTS.md]{source=agentic-ai-foundation-agents-md} that works | 1,100 to 74 lines | One outdated line |
 | 14 | A generated discount engine | 9,000 to 1,800 lines | Special case for one test |
 | 15 | A review policy | Failure rate 6.1 to 3.4% | Package approved in 4 minutes |
 | 16 | The pricing cache | 41 to 12 milliseconds | A number nobody had measured |

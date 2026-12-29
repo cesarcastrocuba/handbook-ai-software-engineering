@@ -263,11 +263,11 @@ small change; and which level of Section 12.1.5 it supports.
 
 | Tool | Kind | How the stages are kept |
 | :--- | :--- | :--- |
-| BMad Method | Open-source method with agent roles, installed as skills in coding tools | Briefs, specifications, architecture and tickets; a fast lane for small changes |
-| Kiro (AWS) | Agent editor and command-line agent | Requirements in a structured "shall" form, design and tasks per feature; tests derived from the requirements |
-| OpenSpec | Open-source toolkit for many coding agents | One folder per change with proposal, specifications, design and tasks; archived changes update the specifications |
-| Spec Kit (GitHub) | Open-source toolkit with a command-line installer | A constitution of principles, then specify, plan, tasks and implement; a branch per specification in its default flow |
-| Tessl | Framework and registry of specifications for libraries | Specifications kept as the main artifact; generated code marked as derived from them |
+| [BMad Method]{product=bmad-method} | Open-source method with agent roles, installed as skills in coding tools | Briefs, specifications, architecture and tickets; a fast lane for small changes |
+| [Kiro]{product=kiro} (AWS) | Agent editor and command-line agent | Requirements in a structured "shall" form, design and tasks per feature; tests derived from the requirements |
+| [OpenSpec]{product=openspec} | Open-source toolkit for many coding agents | One folder per change with proposal, specifications, design and tasks; archived changes update the specifications |
+| [Spec Kit]{product=spec-kit} (GitHub) | Open-source toolkit with a command-line installer | A constitution of principles, then specify, plan, tasks and implement; a branch per specification in its default flow |
+| [Tessl]{product=tessl} | Framework and registry of specifications for libraries | Specifications kept as the main artifact; generated code marked as derived from them |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -742,12 +742,13 @@ they were closed. Somebody would only have had to ask.
 
 ## 12.8 Further Reading
 
+<!-- library:further-reading ch12 -->
 - Piskala, D. B. "Spec-Driven Development: From Code to Contract in the Age of AI Coding
   Assistants". arXiv 2602.00180, 2026.
 - Böckeler, B. "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl". martinfowler.com,
   2025.
 - GitHub. "Spec-driven development with AI: Get started with a new open source toolkit". 2025.
-- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
+- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Adzic, G. *Specification by Example*. Manning, 2011.
 - Brooks, F. P. "No Silver Bullet: Essence and Accidents of Software Engineering". 1986. Reprinted
   in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
@@ -756,3 +757,5 @@ they were closed. Somebody would only have had to ask.
 - Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.
 - Parnas, D. L. and Clements, P. C. "A Rational Design Process: How and Why to Fake It". *IEEE
   Transactions on Software Engineering*, 1986.
+
+<!-- /library -->

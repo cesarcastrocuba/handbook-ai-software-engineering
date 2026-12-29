@@ -309,9 +309,9 @@ judges. A change of the judge breaks the comparison with earlier values, and thi
 
 | Kind | Open source | Hosted or commercial |
 | :--- | :--- | :--- |
-| Evaluation frameworks in code | DeepEval, Inspect (UK AI Security Institute), OpenAI Evals, promptfoo, Ragas | Hosted editions of some of them |
-| Evaluation and tracing platforms | Arize Phoenix, Langfuse, MLflow | Braintrust, LangSmith, Weights & Biases Weave |
-| Evaluation services of cloud platforms | — | Amazon Bedrock Evaluations, the evaluation service of Gemini Enterprise Agent Platform, Microsoft Foundry evaluations |
+| Evaluation frameworks in code | [DeepEval]{product=deepeval}, [Inspect]{product=inspect-ai} (UK AI Security Institute), [OpenAI Evals]{product=openai-evals}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} | Hosted editions of some of them |
+| Evaluation and tracing platforms | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow} | [Braintrust]{product=braintrust}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} |
+| Evaluation services of cloud platforms | — | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations}, the evaluation service of Gemini Enterprise Agent Platform, [Microsoft Foundry evaluations]{product=microsoft-foundry-evaluations} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -709,12 +709,13 @@ exists. It has been renamed "Measure more".
 
 ## 10.8 Further Reading
 
+<!-- library:further-reading ch10 -->
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - Ribeiro, M. T. et al. "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList". *ACL*,
   2020.
 - Breck, E. et al. "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt
-  Reduction". *IEEE Big Data*, 2017.
+  Reduction". *IEEE International Conference on Big Data*, 2017.
 - Shankar, S. et al. "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs
   with Human Preferences". *UIST*, 2024.
 - Zheng, L. et al. "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena". *NeurIPS*, 2023.
@@ -724,4 +725,8 @@ exists. It has been renamed "Measure more".
   2009.
 - Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.
 - Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.
-- Section 10.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without Personal Data]({DE:16.5}).
+
+<!-- /library -->
+
+- Section 10.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without
+  Personal Data]({DE:16.5}).

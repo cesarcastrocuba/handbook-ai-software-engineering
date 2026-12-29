@@ -484,7 +484,7 @@ blocks and what a person decides.
 **Purpose.** It shows at which stage a team uses agents without a matching check.
 
 **What it includes.** The stages follow the usual processes of software engineering, for which
-ISO/IEC/IEEE 12207:2026 supplies the common vocabulary. The standard does not prescribe an order or
+[ISO/IEC/IEEE 12207:2026]{source=iso-iec-ieee-12207-2026-2026-systems-software-engineering} supplies the common vocabulary. The standard does not prescribe an order or
 a method. Agents change neither the stages nor the need for them. They change who does the work in
 each stage, and how much of it arrives at the next one.
 
@@ -742,12 +742,12 @@ most productive colleague was me".
 
 ## 1.8 Further Reading
 
-- Brooks, F. P. *The Mythical Man-Month*, anniversary ed. (with "No Silver Bullet"). Addison-Wesley,
-  1995.
+<!-- library:further-reading ch01 -->
+- Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
 - Parnas, D. L. "On the Criteria To Be Used in Decomposing Systems into Modules". *Communications of
   the ACM*, 1972.
 - Hassan, A. E. et al. "Agentic Software Engineering: Foundational Pillars and a Research Roadmap".
-  2025.
+  arXiv 2509.06216, 2025.
 - Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.
 - Amershi, S. et al. "Software Engineering for Machine Learning: A Case Study". *ICSE-SEIP*, 2019.
 - Ozkaya, I. "What Is Really Different in Engineering AI-Enabled Systems?". *IEEE Software*, 2020.
@@ -763,3 +763,5 @@ most productive colleague was me".
   July 2025.
 - Liu, J. et al. "Large Language Model-Based Agents for Software Engineering: A Survey". arXiv
   2409.02977, 2024, revised 2025.
+
+<!-- /library -->

@@ -380,7 +380,7 @@ Choose the scope of a tool.
 ## 7.4 Building MCP Servers {#sec-building-mcp-servers}
 
 If several applications need the same tools, a common protocol is worthwhile. This section deals
-with building a server for the Model Context Protocol.
+with building a server for the [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol}.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
 for agents in {AIG:19.4}. At system level, the *AI Systems Architecture Handbook* covers what the
@@ -390,7 +390,7 @@ Model Context Protocol provides and when it is not needed in {AIS:8.2}.
 
 ### 7.4.1 What the Protocol Provides
 
-**Definition.** The Model Context Protocol, MCP, is an open standard for the way in which
+**Definition.** The [Model Context Protocol]{source=agentic-ai-foundation-2026-model-context-protocol}, MCP, is an open standard for the way in which
 applications offer tools and data to models.
 
 **Purpose.** It replaces individual connections by one contract that many clients understand.
@@ -704,16 +704,19 @@ arrive at the other end as "unknown". The engineers have grown fond of it.
 
 ## 7.8 Further Reading
 
+<!-- library:further-reading ch07 -->
 - JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.
 - Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.
 - Anthropic. "Writing Effective Tools for Agents — with Agents". 2025.
 - Yang, J. et al. "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering".
   *NeurIPS*, 2024.
-- OWASP GenAI Security Project. *Top 10 for LLM Applications*, 2026 edition.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
 - Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.
-- Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *NeurIPS*,
-  2023.
+- Schick, T. et al. "Toolformer: Language Models Can Teach Themselves to Use Tools". *Advances in
+  Neural Information Processing Systems 36*, 2023.
 - Geewax, J. J. *API Design Patterns*. Manning, 2021.
 - Meyer, B. "Applying Design by Contract". *IEEE Computer*, 1992.
 - Tam, Z. R. et al. "Let Me Speak Freely? A Study on the Impact of Format Restrictions on
   Performance of Large Language Models". *EMNLP Industry Track*, 2024.
+
+<!-- /library -->

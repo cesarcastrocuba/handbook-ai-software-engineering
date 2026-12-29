@@ -646,18 +646,21 @@ This is perhaps the shortest summary of this book.
 
 ## 23.8 Further Reading
 
-- DORA. *State of AI-assisted Software Development 2025*. Google Cloud, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Software Tasks". arXiv 2503.14499, 2025.
+<!-- library:further-reading ch23 -->
+- DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
   Agents: A Study of Microsoft's Early 2026 Rollout". arXiv 2607.01418, 2026.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
-  Measure". November 2026.
+  Measure". 20 November 2026.
 - McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.
-- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
+- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Stack Overflow. *Developer Survey*, 2025 and 2026.
-- Linux Foundation, Agentic AI Foundation. *AGENTS.md*. agents.md.
-- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
-  O'Reilly Media, 2022.
+- Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
+- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
+  Media, 2nd edition, 2022.
 - Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.
 - Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard
   Business School Press, 2002.
+
+<!-- /library -->

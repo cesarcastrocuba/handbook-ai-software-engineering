@@ -69,9 +69,9 @@ anew when it goes round in circles, with a summary of what has been learned.
 
 | Kind | Examples |
 | :--- | :--- |
-| Editors built around agents | Cursor, Google Antigravity, Kiro, Windsurf, Zed |
-| Agents added to existing environments | GitHub Copilot in Visual Studio Code, Visual Studio and JetBrains IDEs; JetBrains AI Assistant and Junie |
-| Open-source extensions | Cline, Continue, Roo Code |
+| Editors built around agents | [Cursor]{product=cursor}, [Google Antigravity]{product=google-antigravity}, [Kiro]{product=kiro}, [Windsurf]{product=windsurf}, [Zed]{product=zed} |
+| Agents added to existing environments | GitHub Copilot in Visual Studio Code, Visual Studio and JetBrains IDEs; JetBrains AI Assistant and [Junie]{product=junie} |
+| Open-source extensions | [Cline]{product=cline}, [Continue]{product=continue-dev}, [Roo Code]{product=roo-code} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -105,8 +105,8 @@ colleagues describe this as a change of the engineer's role towards directing an
 
 | Kind | Examples |
 | :--- | :--- |
-| Open source | Aider, Codex CLI, Gemini CLI, Goose, OpenCode |
-| Commercial, from model or tool makers | Amp, Antigravity CLI, Claude Code, Cursor CLI, GitHub Copilot CLI, Kiro CLI |
+| Open source | [Aider]{product=aider}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli}, [Goose]{product=goose}, [OpenCode]{product=opencode} |
+| Commercial, from model or tool makers | [Amp]{product=amp}, [Antigravity CLI]{product=google-antigravity}, [Claude Code]{product=claude-code}, [Cursor CLI]{product=cursor}, [GitHub Copilot CLI]{product=github-copilot}, [Kiro CLI]{product=kiro} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -139,9 +139,9 @@ accepted. Below half, the agent is improved or switched off. Chapter 20 describe
 
 | Kind | Examples |
 | :--- | :--- |
-| Offered by model and tool makers | Claude Code on the web, Codex cloud, Cursor background agents, Google Jules |
-| Built into code hosting | GitHub Copilot cloud agent, which runs in GitHub Actions |
-| Independent and open-source platforms | Devin, OpenHands |
+| Offered by model and tool makers | [Claude Code on the web]{product=claude-code}, [Codex cloud]{product=openai-codex}, [Cursor background agents]{product=cursor}, [Google Jules]{product=google-jules} |
+| Built into code hosting | [GitHub Copilot cloud agent]{product=github-copilot}, which runs in GitHub Actions |
+| Independent and open-source platforms | [Devin]{product=devin}, [OpenHands]{product=openhands} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -718,6 +718,7 @@ permitted in titles.
 
 ## 11.8 Further Reading
 
+<!-- library:further-reading ch11 -->
 - Hassan, A. E. et al. "Agentic Software Engineering: Foundational Pillars and a Research Roadmap".
   arXiv 2509.06216, 2025.
 - Barke, S., James, M. B. and Polikarpova, N. "Grounded Copilot: How Programmers Interact with
@@ -726,9 +727,11 @@ permitted in titles.
   Assistants: Successes and Challenges". *ICSE*, 2024.
 - Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
-- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
+- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Böckeler, B. "Harness Engineering for Coding Agent Users". martinfowler.com, April 2026.
 - Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.
 - Ziegler, A. et al. "Productivity Assessment of Neural Code Completion". *MAPS*, 2022.
 - The Next Web. "Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI,
   and SDK". 19 May 2026.
+
+<!-- /library -->

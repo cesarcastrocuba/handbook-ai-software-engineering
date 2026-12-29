@@ -359,7 +359,7 @@ about one module needs that module and its contracts, not the whole repository.
 
 | Kind | Examples | What it produces |
 | :--- | :--- | :--- |
-| Repository packers | Gitingest, Repomix | One text file with the tree, the selected files and their token count, with patterns to leave files out and checks for secrets |
+| Repository packers | [Gitingest]{product=gitingest}, [Repomix]{product=repomix} | One text file with the tree, the selected files and their token count, with patterns to leave files out and checks for secrets |
 | Repository maps inside agents | Aider's repository map | A short outline of the most used classes and functions within a fixed budget of tokens, renewed as the work proceeds |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -542,8 +542,8 @@ needs, which harnesses it supports, how updates arrive and who reviews them.
 
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
-| Workflow layers and configurators | ECC, Gentle AI, SuperClaude | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections; Gentle AI adds memory across sessions, a flow sized by the risk of the change, review at the end and a list of denied commands |
-| Method and role packs | Agent OS, gstack, Superpowers | Agent OS: the codebase's standards written down and injected into specifications; gstack: specialist roles such as product, engineering, design, quality, security and release; Superpowers: a sequence of design, plan, isolated branch, test first and review |
+| Workflow layers and configurators | [ECC]{product=everything-claude-code}, [Gentle AI]{product=gentle-ai}, [SuperClaude]{product=superclaude} | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections; Gentle AI adds memory across sessions, a flow sized by the risk of the change, review at the end and a list of denied commands |
+| Method and role packs | [Agent OS]{product=agent-os}, [gstack]{product=gstack}, [Superpowers]{product=superpowers} | Agent OS: the codebase's standards written down and injected into specifications; gstack: specialist roles such as product, engineering, design, quality, security and release; Superpowers: a sequence of design, plan, isolated branch, test first and review |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -594,7 +594,7 @@ pipeline detects a file edited by hand.
 
 | Kind | Examples | What it carries |
 | :--- | :--- | :--- |
-| Configuration synchronizers | Ruler, Rulesync | Ruler: rules, tool server settings and, as experiments, skills and subagents for about thirty agents; Rulesync: rules, commands, subagents, skills, tool servers, ignore files, permissions and hooks for a longer list of tools |
+| Configuration synchronizers | [Ruler]{product=ruler}, [Rulesync]{product=rulesync} | Ruler: rules, tool server settings and, as experiments, skills and subagents for about thirty agents; Rulesync: rules, commands, subagents, skills, tool servers, ignore files, permissions and hooks for a longer list of tools |
 | Skill installers | skills (Vercel Labs) | Skills from a repository or a public directory, installed, updated and removed in the folders of many agents |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -856,14 +856,16 @@ have 74.
 
 ## 13.8 Further Reading
 
+<!-- library:further-reading ch13 -->
 - Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
   Coding". 2025.
 - Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding
   Agents?" arXiv, 2026.
 - Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
-- Agent Skills. *Specification*. agentskills.io.
+- Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.
-- OpenAI. "Harness Engineering: Leveraging Codex in an Agent-First World". 2026.
+- Lopopolo, R. "Harness Engineering: Leveraging Codex in an Agent-First World". OpenAI, 11 February
+  2026.
 - OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
 - Gentle, A. *Docs Like Code*. Just Write Click, 2017.
 - Martraire, C. *Living Documentation*. Addison-Wesley, 2019.
@@ -872,3 +874,5 @@ have 74.
 - Anthropic. "Plugin manifest reference". Claude Code documentation, consulted December 2026.
 - Liu, Y. et al. "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at
   Scale". arXiv 2601.10338, 2026.
+
+<!-- /library -->
