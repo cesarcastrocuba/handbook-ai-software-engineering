@@ -322,9 +322,9 @@ end date is an enlargement of the system.
 **Why it is needed.** Many repositories contain three logging libraries, each of which was going to
 replace the previous one. Agents find all three and use them alternately.
 
-**Example.** The platform team converted 640 tests to a new framework. Ten were done by hand. A
-script written by an agent handled 71%. Agents did 26%, with an average of two attempts. The
-remaining 19 tests took two days for one engineer. In six of them, she discovered that they had
+**Example.** The platform team converted 640 tests to a new framework. Ten were done by hand. Of the
+other 630, a script written by an agent handled 71% and agents 26%, with an average of two attempts.
+The remaining 19 tests took two days for one engineer. In six of them, she discovered that they had
 never tested anything: they compared a value with itself. "The best result of the migration," she
 wrote, "is six tests fewer."
 
