@@ -1,5 +1,5 @@
 {
-  "commit": "ebd068635ff8d5f0b6d17b4b529e238ec2c7666e",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
@@ -501,7 +501,8 @@
     "openai-codex": {
       "aliases": [
         "Codex CLI",
-        "Codex cloud"
+        "Codex cloud",
+        "Codex"
       ],
       "category": "coding-agents",
       "licence": "Commercial; CLI Apache-2.0",
@@ -646,6 +647,9 @@
       "url": "https://github.com/spring-projects/spring-ai"
     },
     "structurizr": {
+      "aliases": [
+        "Structurizr DSL"
+      ],
       "category": "diagrams-as-code",
       "licence": "Apache-2.0 tooling; hosted service is commercial",
       "name": "Structurizr",
@@ -1222,6 +1226,9 @@
       "year": 2026
     },
     "eu-regulation-2024-2847": {
+      "aliases": [
+        "Cyber Resilience Act"
+      ],
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
@@ -1477,7 +1484,7 @@
       "label": "ISO/IEC/IEEE 42010",
       "title": "Software, Systems and Enterprise — Architecture Description",
       "url": "https://www.iso.org/standard/74393.html",
-      "year": 2010
+      "year": 2022
     },
     "iso-iec-ts-42119-2": {
       "aliases": [
@@ -2365,6 +2372,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "A component that translates between an external technology or interface and a port of the application."
+      },
       "definition": "The component that translates between a port and one supplier or technology.",
       "example": {
         "source": "book:AIE:5.2.2",
@@ -2382,6 +2392,10 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "Architecture decision record: a short record of one significant decision with its context, alternatives, consequences and review trigger.",
+        "SW": "Architecture decision record: a short record of one significant decision with its context, alternatives, consequences and revisit trigger."
+      },
       "definition": "Architecture decision record",
       "full_name": "Architecture decision record",
       "term": "ADR"
@@ -2516,6 +2530,10 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "Application programming interface: the contract through which one component calls another.",
+        "SW": "Application programming interface: the contract through which a component offers operations to other software."
+      },
       "definition": "Application programming interface",
       "full_name": "Application programming interface",
       "term": "API"
@@ -2557,6 +2575,11 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "OWASP Application Security Verification Standard: a catalog of verifiable security requirements for web applications and APIs.",
+        "SSD": "OWASP Application Security Verification Standard: verification requirements for web applications and APIs.",
+        "SW": "Application Security Verification Standard: OWASP's catalogue of verifiable application security requirements, organized by level."
+      },
       "definition": "Application Security Verification Standard",
       "full_name": "Application Security Verification Standard",
       "term": "ASVS"
@@ -2680,6 +2703,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "DE": "A consistent snapshot of a stream job's state and positions, used to recover."
+      },
       "definition": "The stored state of a process from which it can continue after an interruption.",
       "example": {
         "source": "book:AIE:8.2.2",
@@ -2697,6 +2723,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "Continuous integration: merging every change into a shared mainline and verifying it with automated builds and tests."
+      },
       "definition": "Continuous integration",
       "full_name": "Continuous integration",
       "term": "CI"
@@ -2705,6 +2734,11 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "DE": "A check that stops publication when data fails a critical rule.",
+        "SA": "A runtime control that stops calls to a failing dependency for a period, so callers fail fast instead of exhausting their own capacity.",
+        "SW": "A mechanism that stops calls to a failing dependency for a period and fails fast instead."
+      },
       "definition": "A switch that stops calls to a failing dependency for a while.",
       "example": {
         "source": "book:AIE:9.3.3",
@@ -2756,6 +2790,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "An AI system that plans and makes changes to code with some autonomy, such as opening pull requests."
+      },
       "broader": [
         "agent"
       ],
@@ -2934,6 +2971,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "Change Risk Anti-Patterns: a method-level score combining cyclomatic complexity and test coverage."
+      },
       "broader": [
         "metric-gate"
       ],
@@ -2967,6 +3007,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "The shared criteria a backlog item must meet before it counts as complete, including security criteria."
+      },
       "definition": "The conditions under which a change counts as complete, for people and agents alike.",
       "example": {
         "source": "book:AIE:14.5.1",
@@ -3049,7 +3092,10 @@
         "governance-compliance"
       ],
       "book_definitions": {
-        "AIE": "A research programme on software delivery at Google Cloud"
+        "AIE": "A research programme on software delivery at Google Cloud",
+        "DG": "Digital Operational Resilience Act",
+        "DIR": "EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable to the reference retailer.",
+        "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
       "source": "book:AIG:3.1.5",
@@ -3096,6 +3142,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "Complexity inherent in the problem being solved."
+      },
       "definition": "The difficulty that lies in the problem itself and that no tool removes.",
       "example": {
         "source": "book:AIE:1.2.1",
@@ -3148,6 +3197,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "A pattern that provides a simple interface to a subsystem."
+      },
       "definition": "A layer in front of an old system behind which parts can be replaced.",
       "example": {
         "source": "book:AIE:18.4.1",
@@ -3173,6 +3225,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "A test that passes and fails on the same code and configuration."
+      },
       "definition": "A test with changing results for the same code.",
       "example": {
         "source": "book:AIE:10.5.1",
@@ -3203,6 +3258,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "Testing by feeding large numbers of generated, often malformed inputs to find crashes and unexpected behaviour."
+      },
       "definition": "Feeding a program with many unexpected and broken inputs to find crashes and violated limits.",
       "example": {
         "source": "book:AIE:14.4.6",
@@ -3266,7 +3324,8 @@
         "ai"
       ],
       "book_definitions": {
-        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks."
+        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks.",
+        "SEC": "The software around a model that builds the context, calls tools, keeps memory and enforces permissions."
       },
       "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
       "example": {
@@ -3297,6 +3356,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "A command that runs automatically at a fixed point of an agent's work."
+      },
       "definition": "A program that runs at a fixed event in the work of an agent and can refuse the step.",
       "example": {
         "source": "book:AIE:13.4.6",
@@ -3314,6 +3376,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "A client-supplied identifier that lets a server recognize and safely ignore a repeated request."
+      },
       "broader": [
         "idempotency"
       ],
@@ -3331,6 +3396,9 @@
         "ai",
         "security"
       ],
+      "book_definitions": {
+        "DIR": "Instructions planted in content that an AI system retrieves, which the model then follows."
+      },
       "broader": [
         "prompt-injection"
       ],
@@ -3347,6 +3415,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "JavaScript Object Notation: a text format for structured data used by APIs and schemas."
+      },
       "definition": "JavaScript Object Notation",
       "full_name": "JavaScript Object Notation",
       "term": "JSON"
@@ -3420,6 +3491,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "EA": "A model of the types of elements and relationships that architecture models may contain, with their attributes."
+      },
       "definition": "The elements of a practice and the relations between them.",
       "note": "Used in the appendix to relate the practices of the book to each other.",
       "source": "book:AIE:C.1",
@@ -3455,6 +3529,9 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "SA": "A lightweight virtual machine with its own minimal kernel that starts in under a second, used to isolate functions, sandboxes and untrusted code."
+      },
       "broader": [
         "sandbox"
       ],
@@ -3471,6 +3548,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "Machine learning: systems that learn patterns from data rather than following explicit rules."
+      },
       "definition": "Machine learning",
       "full_name": "Machine learning",
       "term": "ML"
@@ -3488,6 +3568,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "A component whose behaviour depends on a learned model, usually reached through a remote inference service."
+      },
       "definition": "A component whose behaviour depends partly on a model.",
       "example": {
         "source": "book:AIE:1.1.1",
@@ -3527,6 +3610,10 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SA": "A technique that injects small faults into code or configuration and checks whether the test suite fails, measuring whether assertions would notice a wrong result.",
+        "SW": "Measuring test-suite strength by injecting small faults into the code and checking that some test fails."
+      },
       "definition": "Introducing small errors into code to see whether the tests notice them.",
       "example": {
         "source": "book:AIE:14.6",
@@ -3541,6 +3628,10 @@
       "areas": [
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DG": "National Institute of Standards and Technology",
+        "SA": "National Institute of Standards and Technology: the US body whose frameworks and special publications the book cites."
+      },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
       "source": "book:AIG:13.2.1",
@@ -3566,6 +3657,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Open Worldwide Application Security Project: the community that publishes the Top 10, ASVS, WSTG and related guidance.",
+        "SW": "Open Worldwide Application Security Project: a community that publishes application security standards and guides."
+      },
       "definition": "Open Worldwide Application Security Project",
       "full_name": "Open Worldwide Application Security Project",
       "source": "book:AIG:19.4.5",
@@ -3634,6 +3729,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "An interface owned by the application through which it is driven or drives external technology."
+      },
       "definition": "An interface in the language of the domain, behind which a supplier or technology can be exchanged.",
       "example": {
         "source": "book:AIE:5.2.1",
@@ -3671,6 +3769,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "Testing that a stated property holds for many generated inputs, shrinking failures to minimal counterexamples."
+      },
       "definition": "Testing general statements with many generated inputs.",
       "example": {
         "source": "book:AIE:14.4.7",
@@ -3848,7 +3949,9 @@
         "ai"
       ],
       "book_definitions": {
-        "AIE": "A described procedure that an agent loads when a task requires it."
+        "AIE": "A described procedure that an agent loads when a task requires it.",
+        "SEC": "A package of instructions, often with scripts, that an agent loads for a task.",
+        "SSD": "A package of instructions, often with scripts, that an agent loads for a task."
       },
       "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
       "example": {
@@ -3881,6 +3984,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "Supply-chain Levels for Software Artifacts: an OpenSSF framework of levels for build and source integrity."
+      },
       "definition": "Supply-chain Levels for Software Artifacts",
       "full_name": "Supply-chain Levels for Software Artifacts",
       "term": "SLSA"
@@ -3992,6 +4098,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SSD": "Secure Software Development Framework: NIST SP 800-218, a set of outcome-based secure development practices."
+      },
       "definition": "Secure Software Development Framework",
       "full_name": "Secure Software Development Framework",
       "term": "SSDF"
@@ -4134,6 +4243,9 @@
       "areas": [
         "ai"
       ],
+      "book_definitions": {
+        "SW": "Iterating with an AI tool from conversational requests without a specification, suited to prototypes and throwaway code."
+      },
       "definition": "Creating software by description without reading the code.",
       "example": {
         "source": "book:AIE:11.5.2",
