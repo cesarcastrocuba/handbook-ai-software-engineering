@@ -644,9 +644,12 @@ count this."
 
 ## 21.8 Further Reading
 
-- Forsgren, N., Humble, J. and Kim, G. *Accelerate*. IT Revolution, 2018.
-- Forsgren, N. et al. "The SPACE of Developer Productivity". *ACM Queue*, 2021.
-- DORA. *State of AI-assisted Software Development 2025*. Google Cloud, 2025.
+<!-- library:further-reading ch21 -->
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
+- Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
+  Developer Productivity". *ACM Queue*, 19(1), 2021.
+- DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
 - Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
   Productivity". METR, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
@@ -658,7 +661,9 @@ count this."
   2302.06590, 2023.
 - Noda, A. et al. "DevEx: What Actually Drives Productivity". *ACM Queue*, 2023.
 - Strathern, M. "'Improving Ratings': Audit in the British University System". *European Review*,
-  1997.
+  5(3), 1997.
 - Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*. Apress,
   2019.
 - Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.
+
+<!-- /library -->

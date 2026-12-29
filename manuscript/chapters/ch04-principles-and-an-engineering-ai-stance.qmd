@@ -350,7 +350,7 @@ liability directive explicitly covers software and applies to products placed on
 December 2026. For products with digital elements, the Cyber Resilience Act demands care for
 security over the period of support. Its main duties apply from 11 December 2027, and duties to
 report since 11 September 2026. Contracts with customers may prohibit or limit AI tools. The use of
-a coding assistant is usually not high-risk under the AI Act, and evaluating developers with AI can
+a coding assistant is usually not high-risk under the [AI Act]{source=eu-regulation-2024-1689}, and evaluating developers with AI can
 be. The *Enterprise AI Governance Handbook* treats these rules in {AIG:11.4} and {AIG:14.5}.
 
 **Why it is needed.** "The model did it" is not a defence in any of these texts. For engineers, one
@@ -708,17 +708,25 @@ rule: "What would have to be renamed for this check to become blind?"
 
 ## 4.8 Further Reading
 
-- DORA. *AI Capabilities Model*. Google Cloud, 2025.
-- NIST. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An
-  SSDF Community Profile*, SP 800-218A. 2024.
-- Forsgren, N., Humble, J. and Kim, G. *Accelerate*. IT Revolution, 2018.
+<!-- library:further-reading ch04 -->
+- DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.
+- National Institute of Standards and Technology. *Secure Software Development Practices for
+  Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
 - Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
-- European Union. *Directive (EU) 2024/2853 on Liability for Defective Products*. 2024.
-- European Union. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. 2024.
+- Directive (EU) 2024/2853 on liability for defective products. 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
 - Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy
   AI Systems*. Addison-Wesley, 2023.
 - OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.
 - ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*.
   1999.
-- NIST. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.
-- Section 4.4 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data for Training and Grounding]({DG:19.1}) and [Section 6.4, Handling Rules per Class]({DG:6.4}).
+- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+  Version 1.1*, SP 800-218. 2022.
+
+<!-- /library -->
+
+- Section 4.4 in the data trilogy: *Data Governance Handbook*, [Section 19.1, Rights to Use Data for
+  Training and Grounding]({DG:19.1}) and [Section 6.4, Handling Rules per Class]({DG:6.4}).

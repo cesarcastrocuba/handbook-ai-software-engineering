@@ -138,11 +138,11 @@ each in its own worktree and branch (Section 20.1.2), and show their changes sid
 
 | Kind | Examples |
 | :--- | :--- |
-| Terminals with built-in agents | Warp, open source since April 2026 |
-| Runtimes for agent sessions | Herdr (Apache 2.0), which works with more than 20 agent command-line tools, opens a worktree per task on request and runs agents on other machines over SSH |
-| Terminal multiplexers | tmux, Zellij |
+| Terminals with built-in agents | [Warp]{product=warp}, open source since April 2026 |
+| Runtimes for agent sessions | [Herdr]{product=herdr} (Apache 2.0), which works with more than 20 agent command-line tools, opens a worktree per task on request and runs agents on other machines over SSH |
+| Terminal multiplexers | [tmux]{product=tmux}, [Zellij]{product=zellij} |
 | Desktop applications of agent makers | Google Antigravity's desktop application, with several agents side by side |
-| Independent applications for agents of several makers | Conductor, Emdash, Orca, Paradev (formerly Superset), each with a worktree per task, diffs to review and the team's own agent subscriptions |
+| Independent applications for agents of several makers | [Conductor]{product=conductor-build}, [Emdash]{product=emdash}, [Orca]{product=orca-stably}, [Paradev]{product=paradev} (formerly Superset), each with a worktree per task, diffs to review and the team's own agent subscriptions |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -192,8 +192,8 @@ isolated and undone, and whether the organization can manage the machine.
 
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
-| Desktops built for coding agents | Bluefin, Omarchy | Bluefin: an AI menu with about fifteen agent command-line tools and a read-only tool server on the state of the system; Omarchy: a default agent chosen and signed in at first start, skills for the desktop and local models |
-| General desktops with an integrated assistant | deepin, macOS, Windows 11 | deepin: the UOS AI assistant with cloud models and an agent store; macOS: Apple Intelligence with local models and server models; Windows 11: Copilot and experimental agentic features, off by default, with an account and a separate workspace per agent |
+| Desktops built for coding agents | [Bluefin]{product=bluefin}, [Omarchy]{product=omarchy} | Bluefin: an AI menu with about fifteen agent command-line tools and a read-only tool server on the state of the system; Omarchy: a default agent chosen and signed in at first start, skills for the desktop and local models |
+| General desktops with an integrated assistant | [deepin]{product=deepin}, [macOS]{product=macos}, [Windows 11]{product=windows-11} | deepin: the UOS AI assistant with cloud models and an agent store; macOS: Apple Intelligence with local models and server models; Windows 11: Copilot and experimental agentic features, off by default, with an account and a separate workspace per agent |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -337,7 +337,7 @@ one.
 | Local console for parallel sessions | One workspace per agent, overview, comparison | Rights, costs and record depend on each computer |
 | Repository platform | Assigns tasks to agents of several providers; result is a pull request | Little influence on the steps before it |
 
-The editor and the agent can be connected by the Agent Client Protocol, an open standard. Do not
+The editor and the agent can be connected by the [Agent Client Protocol]{source=agent-client-protocol-2026-introduction-specification}, an open standard. Do not
 confuse it with the protocols between agent and tool or between two agents.
 
 The tool matters less than what lies outside it. The *task* is an issue with an owner and acceptance
@@ -768,10 +768,10 @@ organization chart, budgets and approvals for each agent.
 
 | Kind | Examples |
 | :--- | :--- |
-| Hosted factories | Devin, Factory, Harness Cosmos, Warp Factories (early access) |
-| Built into code hosting | GitHub Copilot cloud agent |
-| Open source, self-hosted | Mastra Factory (Apache 2.0 core), OpenHands (MIT) |
-| Coordinators of agent teams | Paperclip (MIT), with an organization chart, budgets and approvals |
+| Hosted factories | [Devin]{product=devin}, [Factory]{product=factory-ai}, [Harness Cosmos]{product=harness-cosmos}, [Warp Factories]{product=warp} (early access) |
+| Built into code hosting | [GitHub Copilot cloud agent]{product=github-copilot} |
+| Open source, self-hosted | [Mastra Factory]{product=mastra} (Apache 2.0 core), [OpenHands]{product=openhands} (MIT) |
+| Coordinators of agent teams | [Paperclip]{product=paperclip} (MIT), with an organization chart, budgets and approvals |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -1015,18 +1015,22 @@ congratulated them.
 
 ## 20.8 Further Reading
 
+<!-- library:further-reading ch20 -->
 - Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.
-- Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". arXiv 2503.13657, 2025.
-- Hadfield, J. et al. "How We Built Our Multi-Agent Research System". Anthropic, 2025.
-- Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
+- Cemri, M. et al. "Why Do Multi-Agent LLM Systems Fail?". *Advances in Neural Information
+  Processing Systems 38*, 2025.
+- Anthropic. "How We Built Our Multi-Agent Research System". 2025.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
-- Thoughtworks. *Technology Radar*, volumes 34 and 35, April and November 2026.
+- Thoughtworks. *Technology Radar*, Volume 34. April 2026.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.
-- Conway, M. E. "How Do Committees Invent?" *Datamation*, 1968.
+- Conway, M. "How Do Committees Invent?". *Datamation*, 14(4), 1968.
 - Hong, S. et al. "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework". *ICLR*,
   2024.
 - Qian, C. et al. "ChatDev: Communicative Agents for Software Development". *ACL*, 2024.
-- Reinertsen, D. G. *The Principles of Product Development Flow*. Celeritas, 2009.
+- Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product
+  Development*. Celeritas Publishing, 2009.
 - Atlow, M. et al. "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A
   Production System". arXiv 2612.14604, 2026.
 - Ghaleb, T. A. "When AI Agents Touch CI/CD Configurations: Frequency and Success". *MSR*, 2026.
@@ -1036,8 +1040,8 @@ congratulated them.
   arXiv 2606.09935, 2026.
 - Abreu, R. et al. "Moving Faster and Reducing Risk: Using LLMs in Release Deployment". *ICSE-SEIP*,
   2025.
-- Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering at Meta,
-  6 August 2025.
+- Nagappan, N. "Diff Risk Score: AI-driven risk-aware software development". Engineering at Meta, 6
+  August 2025.
 - Soualhi, M. W. and Suleiman, B. "Co-Modifying Application Code and Deployment Infrastructure: A
   Causal Study of AI Agent Pull Requests". arXiv 2610.12849, 2026.
 - Daneshyan, F. et al. "SmartNote: An LLM-Powered, Personalised Release Note Generator That Just
@@ -1062,7 +1066,9 @@ congratulated them.
 - Laouali Abdou, I., Biswas, O. and Surani, M. "Guardrails for AI Agents: AWS Managed Proactive
   Controls in CloudFormation and CDK". AWS DevOps Blog, 9 December 2026.
 - Warp. "Warp Open-Sources Its Agentic Development Environment". Press release, 28 April 2026.
-- Herdr. *Herdr Documentation*. herdr.dev, consulted December 2026.
-- Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip, consulted December 2026.
-- Composio. "Best AI Software Factories in 2026". 20 November 2026 (vendor article; each product
+- Herdr. *Herdr Documentation*. herdr.dev. consulted December 2026.
+- Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip. consulted December 2026.
+- Composio. "Best AI Software Factories in 2026". 20 November 2026. (vendor article; each product
   checked in its own documentation).
+
+<!-- /library -->

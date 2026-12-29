@@ -667,7 +667,9 @@ line. Everybody else had the agent summarize it.
 
 ## 22.8 Further Reading
 
-- Skelton, M. and Pais, M. *Team Topologies*, 2nd ed. IT Revolution, 2025.
+<!-- library:further-reading ch22 -->
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 - Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
 - Shen, J. H. and Tamkin, A. "How AI Impacts Skill Formation". arXiv 2601.20245, 2026.
 - Prather, J. et al. "The Widening Gap: The Benefits and Harms of Generative AI for Novice
@@ -677,9 +679,12 @@ line. Everybody else had the agent summarize it.
 - Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
   working paper 24-013, 2023.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
-- Forsgren, N., Humble, J. and Kim, G. *Accelerate*. IT Revolution, 2018.
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
 - Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. "The Role of Deliberate Practice in the
   Acquisition of Expert Performance". *Psychological Review*, 1993.
 - Parasuraman, R. and Manzey, D. H. "Complacency and Bias in Human Use of Automation: An Attentional
   Integration". *Human Factors*, 2010.
 - Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.
+
+<!-- /library -->

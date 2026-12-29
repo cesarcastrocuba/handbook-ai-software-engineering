@@ -659,8 +659,9 @@ answering it.
 
 ## 17.8 Further Reading
 
-- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
-  O'Reilly Media, 2022.
+<!-- library:further-reading ch17 -->
+- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
+  Media, 2nd edition, 2022.
 - Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.
 - Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
 - Zhu, Y. C., Tsantalis, N. and Rigby, P. C. "AI-Generated Smells: An Analysis of Code and
@@ -673,8 +674,10 @@ answering it.
   Violations". arXiv 2611.29162, 2026.
 - GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.
 - Sculley, D. et al. "Hidden Technical Debt in Machine Learning Systems". *Advances in Neural
-  Information Processing Systems*, 2015.
-- Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA*, 1992.
+  Information Processing Systems* 28, 2015.
+- Cunningham, W. "The WyCash Portfolio Management System". *OOPSLA '92 Experience Report*, 1992.
 - Perry, D. E. and Wolf, A. L. "Foundations for the Study of Software Architecture". *ACM SIGSOFT
   Software Engineering Notes*, 1992.
 - Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.
+
+<!-- /library -->

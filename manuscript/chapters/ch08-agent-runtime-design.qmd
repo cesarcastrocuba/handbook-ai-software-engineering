@@ -116,7 +116,7 @@ independently of AI and solve the hard part, which is resumption. {SW:15.2} desc
 | Kind | Examples | What it gives |
 | :--- | :--- | :--- |
 | Software development kits of model providers | SDKs of Anthropic, Google, OpenAI and other providers | Direct calls, tool definitions and streaming for one provider, with the least in between |
-| Libraries for applications with models | Haystack, LangChain and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents, Spring AI, Vercel AI SDK | One interface to many providers, typed outputs, tools, retrieval and, in most of them, a simple agent loop |
+| Libraries for applications with models | [Haystack]{product=haystack}, [LangChain]{product=langchain} and [LangGraph]{product=langgraph}, [LangChain4j]{product=langchain4j}, [LlamaIndex]{product=llamaindex}, [Pydantic AI]{product=pydantic-ai}, [smolagents]{product=smolagents}, [Spring AI]{product=spring-ai}, [Vercel AI SDK]{product=vercel-ai-sdk} | One interface to many providers, typed outputs, tools, retrieval and, in most of them, a simple agent loop |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -731,16 +731,20 @@ that concern stored data, there is now a line: "What is lying in storage in the 
 
 ## 8.8 Further Reading
 
-- Anthropic. "Building Effective Agents". 2024.
+<!-- library:further-reading ch08 -->
+- Anthropic. "Building Effective Agents". Anthropic Engineering, December 2024.
 - Young, J. "Effective Harnesses for Long-Running Agents". Anthropic Engineering, 2025.
-- OWASP GenAI Security Project. *Top 10 for Agentic Applications for 2026*. 2025.
-- Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *ICLR*, 2023.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- Yao, S. et al. "ReAct: Synergizing Reasoning and Acting in Language Models". *International
+  Conference on Learning Representations*, 2023.
 - Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
 - Garcia-Molina, H. and Salem, K. "Sagas". *ACM SIGMOD*, 1987.
 - Richardson, C. *Microservices Patterns*. Manning, 2019.
-- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*, 2nd ed. Pragmatic
-  Bookshelf, 2018.
+- Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd
+  edition, 2018.
 - Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media,
   2026.
 - Saltzer, J. H. and Schroeder, M. D. "The Protection of Information in Computer Systems".
   *Proceedings of the IEEE*, 1975.
+
+<!-- /library -->

@@ -784,9 +784,10 @@ result."
 
 ## 14.8 Further Reading
 
+<!-- library:further-reading ch14 -->
 - Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.
-- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*, 2nd ed.
-  O'Reilly Media, 2022.
+- Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly
+  Media, 2nd edition, 2022.
 - Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
 - Claessen, K. and Hughes, J. "QuickCheck: A Lightweight Tool for Random Testing of Haskell
@@ -812,3 +813,5 @@ result."
   Google Security Blog, 20 November 2024.
 - Bursuc, S. et al. "A benchmark for vericoding: formally verified program synthesis". arXiv
   2509.22908, 2025.
+
+<!-- /library -->

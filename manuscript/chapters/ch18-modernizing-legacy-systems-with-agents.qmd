@@ -645,6 +645,7 @@ remaining 18 were checked in the same week. Sixteen were really dead. Two concer
 
 ## 18.8 Further Reading
 
+<!-- library:further-reading ch18 -->
 - Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.
 - Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.
 - Fowler, M. "Strangler Fig Application". martinfowler.com, 2004, revised 2024.
@@ -657,3 +658,5 @@ remaining 18 were checked in the same week. Sixteen were really dead. Two concer
 - Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.
 - Lehman, M. M. "Programs, Life Cycles, and Laws of Software Evolution". *Proceedings of the IEEE*,
   1980.
+
+<!-- /library -->

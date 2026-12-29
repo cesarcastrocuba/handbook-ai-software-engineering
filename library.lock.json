@@ -1,0 +1,3463 @@
+{
+  "commit": "34bc68eb5d75624a32989e6643c1e4240c2f4fe6",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {
+    "agent-os": {
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "Agent OS",
+      "status": "active",
+      "url": "https://github.com/buildermethods/agent-os"
+    },
+    "aider": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Aider",
+      "status": "active",
+      "url": "https://github.com/Aider-AI/aider"
+    },
+    "amazon-bedrock-evaluations": {
+      "category": "evaluation",
+      "licence": "commercial service",
+      "name": "Amazon Bedrock Evaluations",
+      "status": "active",
+      "url": "https://aws.amazon.com/bedrock/evaluations/"
+    },
+    "amp": {
+      "category": "coding-agents",
+      "licence": "commercial service",
+      "name": "Amp",
+      "status": "active",
+      "url": "https://ampcode.com/"
+    },
+    "anthropic-api": {
+      "aliases": [
+        "Anthropic Claude API",
+        "Claude API"
+      ],
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Anthropic API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://platform.claude.com/docs/en/api/overview"
+    },
+    "archify": {
+      "category": "diagrams-as-code",
+      "licence": "Apache-2.0",
+      "name": "Archify",
+      "status": "active",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    "arize-phoenix": {
+      "category": "llm-observability",
+      "licence": "Elastic License 2.0",
+      "name": "Arize Phoenix",
+      "status": "active",
+      "url": "https://phoenix.arize.com/"
+    },
+    "bluefin": {
+      "category": "desktop-operating-systems",
+      "licence": "Apache-2.0",
+      "name": "Bluefin",
+      "status": "active",
+      "url": "https://github.com/ublue-os/bluefin"
+    },
+    "bmad-method": {
+      "category": "spec-driven-tools",
+      "licence": "MIT",
+      "name": "BMad Method",
+      "status": "active",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD"
+    },
+    "braintrust": {
+      "category": "llm-observability",
+      "licence": "commercial service",
+      "name": "Braintrust",
+      "status": "active",
+      "url": "https://www.braintrust.dev/"
+    },
+    "claude-code": {
+      "aliases": [
+        "Claude Code on the web"
+      ],
+      "category": "coding-agents",
+      "licence": "Commercial",
+      "name": "Claude Code",
+      "status": "active",
+      "url": "https://www.anthropic.com/claude-code"
+    },
+    "cline": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Cline",
+      "status": "active",
+      "url": "https://github.com/cline/cline"
+    },
+    "conductor-build": {
+      "category": "agent-desktop-apps",
+      "licence": "proprietary",
+      "name": "Conductor",
+      "status": "active",
+      "url": "https://conductor.build/"
+    },
+    "continue-dev": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Continue",
+      "status": "active",
+      "url": "https://github.com/continuedev/continue"
+    },
+    "cursor": {
+      "aliases": [
+        "Cursor CLI",
+        "Cursor background agents"
+      ],
+      "category": "coding-agents",
+      "licence": "proprietary",
+      "name": "Cursor",
+      "status": "active",
+      "url": "https://cursor.com/"
+    },
+    "d2-lang": {
+      "category": "diagrams-as-code",
+      "licence": "MPL-2.0",
+      "name": "D2",
+      "status": "active",
+      "url": "https://d2lang.com/"
+    },
+    "daytona": {
+      "category": "agent-sandbox",
+      "licence": "AGPL-3.0; hosted service commercial",
+      "name": "Daytona",
+      "status": "active",
+      "url": "https://www.daytona.io/"
+    },
+    "deepeval": {
+      "category": "evaluation",
+      "licence": "Apache-2.0",
+      "name": "DeepEval",
+      "status": "active",
+      "url": "https://github.com/confident-ai/deepeval"
+    },
+    "deepin": {
+      "category": "desktop-operating-systems",
+      "licence": "GPL-3.0 (desktop environment)",
+      "name": "deepin",
+      "status": "active",
+      "url": "https://www.deepin.org/"
+    },
+    "deepwiki": {
+      "category": "repository-context",
+      "licence": "commercial service",
+      "name": "DeepWiki",
+      "status": "active",
+      "url": "https://deepwiki.com/"
+    },
+    "deepwiki-open": {
+      "category": "repository-context",
+      "licence": "MIT",
+      "name": "DeepWiki-Open",
+      "status": "active",
+      "url": "https://github.com/AsyncFuncAI/deepwiki-open"
+    },
+    "devin": {
+      "category": "coding-agents",
+      "licence": "commercial service",
+      "name": "Devin",
+      "status": "active",
+      "url": "https://devin.ai/"
+    },
+    "docker": {
+      "category": "container-runtime",
+      "licence": "Apache-2.0 (Moby engine); Docker Desktop under its own terms",
+      "name": "Docker",
+      "status": "active",
+      "url": "https://www.docker.com/"
+    },
+    "docker-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary",
+      "name": "Docker Sandboxes",
+      "status": "active",
+      "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "e2b": {
+      "category": "agent-sandbox",
+      "licence": "Apache-2.0; hosted service commercial",
+      "name": "E2B",
+      "status": "active",
+      "url": "https://e2b.dev/"
+    },
+    "emdash": {
+      "category": "agent-desktop-apps",
+      "licence": "Apache-2.0",
+      "name": "Emdash",
+      "status": "active",
+      "url": "https://github.com/generalaction/emdash"
+    },
+    "everything-claude-code": {
+      "aliases": [
+        "AgentShield"
+      ],
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "ECC",
+      "status": "active",
+      "url": "https://github.com/affaan-m/everything-claude-code"
+    },
+    "factory-ai": {
+      "category": "software-factory",
+      "licence": "commercial service",
+      "name": "Factory",
+      "status": "active",
+      "url": "https://factory.ai/"
+    },
+    "fern": {
+      "category": "documentation-platforms",
+      "licence": "commercial service",
+      "name": "Fern",
+      "status": "active",
+      "url": "https://buildwithfern.com/"
+    },
+    "firecracker": {
+      "category": "microvm",
+      "licence": "Apache-2.0",
+      "name": "Firecracker",
+      "status": "active",
+      "url": "https://firecracker-microvm.github.io/"
+    },
+    "gemini-cli": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Gemini CLI",
+      "status": "active",
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
+    "gentle-ai": {
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "Gentle AI",
+      "status": "active",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai"
+    },
+    "gitbook": {
+      "category": "documentation-platforms",
+      "licence": "commercial service",
+      "name": "GitBook",
+      "status": "active",
+      "url": "https://www.gitbook.com/"
+    },
+    "github-codespaces": {
+      "category": "development-environments",
+      "licence": "proprietary service",
+      "name": "GitHub Codespaces",
+      "status": "active",
+      "url": "https://github.com/features/codespaces"
+    },
+    "github-copilot": {
+      "aliases": [
+        "GitHub Copilot CLI",
+        "GitHub Copilot cloud agent"
+      ],
+      "category": "coding-agents",
+      "licence": "commercial service",
+      "name": "GitHub Copilot",
+      "status": "active",
+      "url": "https://github.com/features/copilot"
+    },
+    "gitingest": {
+      "category": "repository-context",
+      "licence": "MIT",
+      "name": "Gitingest",
+      "status": "active",
+      "url": "https://github.com/coderamp-labs/gitingest"
+    },
+    "google-antigravity": {
+      "aliases": [
+        "Antigravity",
+        "Antigravity CLI"
+      ],
+      "category": "coding-agents",
+      "licence": "proprietary",
+      "name": "Google Antigravity",
+      "status": "active",
+      "url": "https://antigravity.google/"
+    },
+    "google-code-wiki": {
+      "category": "repository-context",
+      "licence": "commercial service",
+      "name": "Code Wiki",
+      "status": "active",
+      "url": "https://codewiki.google/"
+    },
+    "google-gemini-api": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "Google Gemini API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://ai.google.dev/gemini-api/docs"
+    },
+    "google-jules": {
+      "aliases": [
+        "Jules"
+      ],
+      "category": "coding-agents",
+      "licence": "commercial service",
+      "name": "Google Jules",
+      "status": "active",
+      "url": "https://jules.google/"
+    },
+    "goose": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Goose",
+      "status": "active",
+      "url": "https://github.com/block/goose"
+    },
+    "gstack": {
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "gstack",
+      "status": "active",
+      "url": "https://github.com/garrytan/gstack"
+    },
+    "gvisor": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "gVisor",
+      "status": "active",
+      "url": "https://gvisor.dev/"
+    },
+    "harness-cosmos": {
+      "category": "software-factory",
+      "licence": "commercial service",
+      "name": "Harness Cosmos",
+      "status": "active",
+      "url": "https://www.harness.io/products/cosmos-software-factory-agent"
+    },
+    "haystack": {
+      "category": "llm-app-framework",
+      "licence": "Apache-2.0",
+      "name": "Haystack",
+      "status": "active",
+      "url": "https://github.com/deepset-ai/haystack"
+    },
+    "herdr": {
+      "category": "terminals-for-agents",
+      "licence": "Apache-2.0",
+      "name": "Herdr",
+      "status": "active",
+      "url": "https://github.com/ogulcancelik/herdr"
+    },
+    "inspect-ai": {
+      "aliases": [
+        "Inspect AI"
+      ],
+      "category": "evaluation",
+      "licence": "MIT",
+      "name": "Inspect",
+      "status": "active",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
+    },
+    "junie": {
+      "category": "coding-agents",
+      "licence": "commercial service",
+      "name": "Junie",
+      "status": "active",
+      "url": "https://www.jetbrains.com/junie/"
+    },
+    "kata-containers": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "Kata Containers",
+      "status": "active",
+      "url": "https://katacontainers.io/"
+    },
+    "kiro": {
+      "aliases": [
+        "Kiro CLI"
+      ],
+      "category": "coding-agents",
+      "licence": "proprietary",
+      "name": "Kiro",
+      "status": "active",
+      "url": "https://kiro.dev/"
+    },
+    "langchain": {
+      "category": "llm-app-framework",
+      "licence": "MIT",
+      "name": "LangChain",
+      "status": "active",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    "langchain4j": {
+      "category": "llm-app-framework",
+      "licence": "Apache-2.0",
+      "name": "LangChain4j",
+      "status": "active",
+      "url": "https://github.com/langchain4j/langchain4j"
+    },
+    "langfuse": {
+      "category": "llm-observability",
+      "except the enterprise directories": null,
+      "licence": "MIT",
+      "name": "Langfuse",
+      "status": "active",
+      "url": "https://langfuse.com/"
+    },
+    "langgraph": {
+      "category": "agent-framework",
+      "licence": "MIT",
+      "name": "LangGraph",
+      "status": "active",
+      "url": "https://www.langchain.com/langgraph"
+    },
+    "langsmith": {
+      "category": "llm-observability",
+      "licence": "commercial service",
+      "name": "LangSmith",
+      "status": "active",
+      "url": "https://www.langchain.com/langsmith"
+    },
+    "llamaindex": {
+      "category": "llm-app-framework",
+      "licence": "MIT",
+      "name": "LlamaIndex",
+      "status": "active",
+      "url": "https://github.com/run-llama/llama_index"
+    },
+    "macos": {
+      "category": "desktop-operating-systems",
+      "licence": "proprietary",
+      "name": "macOS",
+      "status": "active",
+      "url": "https://www.apple.com/macos/"
+    },
+    "mastra": {
+      "aliases": [
+        "Mastra"
+      ],
+      "category": "software-factory",
+      "licence": "Apache-2.0 core; ee/ directories under an enterprise licence",
+      "name": "Mastra Factory",
+      "status": "active",
+      "url": "https://github.com/mastra-ai/mastra"
+    },
+    "mermaid": {
+      "category": "diagrams-as-code",
+      "licence": "MIT",
+      "name": "Mermaid",
+      "status": "active",
+      "url": "https://github.com/mermaid-js/mermaid"
+    },
+    "microsoft-foundry-evaluations": {
+      "aliases": [
+        "Microsoft Foundry evaluations"
+      ],
+      "category": "evaluation",
+      "licence": "commercial service",
+      "name": "Foundry evaluations",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/observability"
+    },
+    "mintlify": {
+      "category": "documentation-platforms",
+      "licence": "commercial service",
+      "name": "Mintlify",
+      "status": "active",
+      "url": "https://www.mintlify.com/"
+    },
+    "mlflow": {
+      "category": "llm-observability",
+      "licence": "Apache-2.0",
+      "name": "MLflow",
+      "status": "active",
+      "url": "https://mlflow.org/"
+    },
+    "modal-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary service",
+      "name": "Modal Sandboxes",
+      "status": "active",
+      "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "omarchy": {
+      "category": "desktop-operating-systems",
+      "licence": "MIT",
+      "name": "Omarchy",
+      "status": "active",
+      "url": "https://github.com/basecamp/omarchy"
+    },
+    "openai-api": {
+      "category": "model-service",
+      "licence": "commercial service",
+      "name": "OpenAI API",
+      "reviewed": "2026-12-28",
+      "status": "active",
+      "url": "https://platform.openai.com/docs"
+    },
+    "openai-codex": {
+      "aliases": [
+        "Codex CLI",
+        "Codex cloud"
+      ],
+      "category": "coding-agents",
+      "licence": "Commercial; CLI Apache-2.0",
+      "name": "OpenAI Codex",
+      "status": "active",
+      "url": "https://openai.com/codex/"
+    },
+    "openai-evals": {
+      "category": "evaluation",
+      "licence": "MIT",
+      "name": "OpenAI Evals",
+      "status": "active",
+      "url": "https://github.com/openai/evals"
+    },
+    "opencode": {
+      "category": "coding-agents",
+      "licence": "MIT",
+      "name": "OpenCode",
+      "status": "active",
+      "url": "https://github.com/sst/opencode"
+    },
+    "openhands": {
+      "category": "coding-agents",
+      "licence": "MIT",
+      "name": "OpenHands",
+      "status": "active",
+      "url": "https://github.com/All-Hands-AI/OpenHands"
+    },
+    "openspec": {
+      "category": "spec-driven-tools",
+      "licence": "MIT",
+      "name": "OpenSpec",
+      "status": "active",
+      "url": "https://github.com/Fission-AI/OpenSpec"
+    },
+    "orca-stably": {
+      "category": "agent-desktop-apps",
+      "licence": "MIT",
+      "name": "Orca",
+      "status": "active",
+      "url": "https://github.com/stablyai/orca"
+    },
+    "paperclip": {
+      "category": "agent-coordination",
+      "licence": "MIT",
+      "name": "Paperclip",
+      "status": "active",
+      "url": "https://github.com/paperclipai/paperclip"
+    },
+    "paradev": {
+      "aliases": [
+        "Superset"
+      ],
+      "category": "agent-desktop-apps",
+      "licence": "MIT",
+      "name": "Paradev",
+      "status": "active",
+      "url": "https://github.com/ParadevAI/Paradev"
+    },
+    "plantuml": {
+      "category": "diagrams-as-code",
+      "licence": "GPL-3.0 (other licences available)",
+      "name": "PlantUML",
+      "status": "active",
+      "url": "https://plantuml.com/"
+    },
+    "promptfoo": {
+      "category": "evaluation",
+      "licence": "MIT",
+      "name": "promptfoo",
+      "status": "active",
+      "url": "https://www.promptfoo.dev/"
+    },
+    "pydantic-ai": {
+      "category": "llm-app-framework",
+      "licence": "MIT",
+      "name": "Pydantic AI",
+      "status": "active",
+      "url": "https://github.com/pydantic/pydantic-ai"
+    },
+    "ragas": {
+      "category": "evaluation",
+      "licence": "Apache-2.0",
+      "name": "Ragas",
+      "status": "active",
+      "url": "https://github.com/explodinggradients/ragas"
+    },
+    "readme-com": {
+      "category": "documentation-platforms",
+      "licence": "commercial service",
+      "name": "ReadMe",
+      "status": "active",
+      "url": "https://readme.com/"
+    },
+    "repomix": {
+      "category": "repository-context",
+      "licence": "MIT",
+      "name": "Repomix",
+      "status": "active",
+      "url": "https://github.com/yamadashy/repomix"
+    },
+    "roo-code": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Roo Code",
+      "status": "active",
+      "url": "https://github.com/RooCodeInc/Roo-Code"
+    },
+    "ruler": {
+      "category": "agent-configuration",
+      "licence": "MIT",
+      "name": "Ruler",
+      "status": "active",
+      "url": "https://github.com/intellectronica/ruler"
+    },
+    "rulesync": {
+      "category": "agent-configuration",
+      "licence": "MIT",
+      "name": "Rulesync",
+      "status": "active",
+      "url": "https://github.com/dyoshikawa/rulesync"
+    },
+    "smolagents": {
+      "category": "llm-app-framework",
+      "licence": "Apache-2.0",
+      "name": "smolagents",
+      "status": "active",
+      "url": "https://github.com/huggingface/smolagents"
+    },
+    "spec-kit": {
+      "category": "spec-driven-tools",
+      "licence": "MIT",
+      "name": "Spec Kit",
+      "status": "active",
+      "url": "https://github.com/github/spec-kit"
+    },
+    "spring-ai": {
+      "category": "llm-app-framework",
+      "licence": "Apache-2.0",
+      "name": "Spring AI",
+      "status": "active",
+      "url": "https://github.com/spring-projects/spring-ai"
+    },
+    "structurizr": {
+      "category": "diagrams-as-code",
+      "licence": "Apache-2.0 tooling; hosted service is commercial",
+      "name": "Structurizr",
+      "status": "active",
+      "url": "https://structurizr.com/"
+    },
+    "superclaude": {
+      "aliases": [
+        "SuperClaude Framework"
+      ],
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "SuperClaude",
+      "status": "active",
+      "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework"
+    },
+    "superpowers": {
+      "category": "coding-agent-layers",
+      "licence": "MIT",
+      "name": "Superpowers",
+      "status": "active",
+      "url": "https://github.com/obra/superpowers"
+    },
+    "tessl": {
+      "category": "spec-driven-tools",
+      "licence": "commercial service",
+      "name": "Tessl",
+      "status": "active",
+      "url": "https://tessl.io/"
+    },
+    "tmux": {
+      "category": "terminals-for-agents",
+      "licence": "ISC",
+      "name": "tmux",
+      "status": "active",
+      "url": "https://github.com/tmux/tmux"
+    },
+    "vercel-ai-sdk": {
+      "aliases": [
+        "AI SDK"
+      ],
+      "category": "llm-app-framework",
+      "licence": "Apache-2.0",
+      "name": "Vercel AI SDK",
+      "status": "active",
+      "url": "https://github.com/vercel/ai"
+    },
+    "warp": {
+      "aliases": [
+        "Warp Factories"
+      ],
+      "category": "terminals-for-agents",
+      "licence": "AGPL-3.0 client; MIT UI framework",
+      "name": "Warp",
+      "status": "active",
+      "url": "https://github.com/warpdotdev/Warp"
+    },
+    "weights-biases-weave": {
+      "category": "llm-observability",
+      "licence": "Apache-2.0 (SDK); hosted service is commercial",
+      "name": "Weights & Biases Weave",
+      "status": "active",
+      "url": "https://wandb.ai/site/weave/"
+    },
+    "windows-11": {
+      "category": "desktop-operating-systems",
+      "licence": "proprietary",
+      "name": "Windows 11",
+      "status": "active",
+      "url": "https://www.microsoft.com/windows/"
+    },
+    "windsurf": {
+      "category": "coding-agents",
+      "licence": "proprietary",
+      "name": "Windsurf",
+      "status": "active",
+      "url": "https://windsurf.com/"
+    },
+    "zed": {
+      "category": "coding-agents",
+      "licence": "GPL-3.0, AGPL-3.0 and Apache-2.0 by component",
+      "name": "Zed",
+      "status": "active",
+      "url": "https://github.com/zed-industries/zed"
+    },
+    "zellij": {
+      "category": "terminals-for-agents",
+      "licence": "MIT",
+      "name": "Zellij",
+      "status": "active",
+      "url": "https://github.com/zellij-org/zellij"
+    }
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "abreu-2025-moving-faster-reducing": {
+      "citation": "Abreu, R. et al. \"Moving Faster and Reducing Risk: Using LLMs in Release Deployment\". *ICSE-SEIP*, 2025.",
+      "kind": "article",
+      "title": "Moving Faster and Reducing Risk: Using LLMs in Release Deployment",
+      "year": 2025
+    },
+    "adzic-2011-specification-example": {
+      "citation": "Adzic, G. *Specification by Example*. Manning, 2011.",
+      "kind": "book",
+      "title": "Specification by Example",
+      "year": 2011
+    },
+    "agarwal-2026-ai-ides-or": {
+      "citation": "Agarwal, S., He, H. and Vasilescu, B. \"AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development\". *MSR*, 2026.",
+      "kind": "article",
+      "title": "AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development",
+      "year": 2026
+    },
+    "agent-client-protocol-2026-introduction-specification": {
+      "citation": "Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted December 2026.",
+      "kind": "specification",
+      "label": "Agent Client Protocol",
+      "title": "Introduction and Specification",
+      "year": 2026
+    },
+    "agent-skills-2026-specification": {
+      "citation": "Agent Skills. *Specification*. agentskills.io, consulted December 2026.",
+      "kind": "specification",
+      "label": "Agent Skills specification",
+      "title": "Specification",
+      "year": 2026
+    },
+    "agentic-ai-foundation-2026-model-context-protocol": {
+      "aliases": [
+        "MCP specification"
+      ],
+      "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
+      "kind": "specification",
+      "label": "Model Context Protocol",
+      "title": "Model Context Protocol Specification",
+      "year": 2026
+    },
+    "agentic-ai-foundation-agents-md": {
+      "citation": "Agentic AI Foundation. *AGENTS.md*, open format. agents.md.",
+      "kind": "specification",
+      "label": "AGENTS.md",
+      "title": "AGENTS.md"
+    },
+    "aics-1999-software-engineering-code": {
+      "citation": "ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*. 1999.",
+      "kind": "guideline",
+      "label": "Software Engineering Code of Ethics and Professional Practice",
+      "title": "Software Engineering Code of Ethics and Professional Practice",
+      "year": 1999
+    },
+    "amershi-2019-software-engineering-machine": {
+      "citation": "Amershi, S. et al. \"Software Engineering for Machine Learning: A Case Study\". *ICSE-SEIP*, 2019.",
+      "kind": "article",
+      "title": "Software Engineering for Machine Learning: A Case Study",
+      "year": 2019
+    },
+    "anthropic-2024-building-effective-agents": {
+      "citation": "Anthropic. \"Building Effective Agents\". Anthropic Engineering, December 2024.",
+      "kind": "article",
+      "title": "Building Effective Agents",
+      "year": 2024
+    },
+    "anthropic-2025-effective-context-engineering": {
+      "citation": "Anthropic. \"Effective Context Engineering for AI Agents\". 2025.",
+      "kind": "article",
+      "title": "Effective Context Engineering for AI Agents",
+      "year": 2025
+    },
+    "anthropic-2025-how-we-built": {
+      "citation": "Anthropic. \"How We Built Our Multi-Agent Research System\". 2025.",
+      "kind": "article",
+      "title": "How We Built Our Multi-Agent Research System",
+      "year": 2025
+    },
+    "anthropic-2025-writing-effective-tools": {
+      "citation": "Anthropic. \"Writing Effective Tools for Agents — with Agents\". 2025.",
+      "kind": "article",
+      "title": "Writing Effective Tools for Agents — with Agents",
+      "year": 2025
+    },
+    "anthropic-2026-hooks-reference": {
+      "citation": "Anthropic. \"Hooks reference\". Claude Code documentation, consulted December 2026.",
+      "kind": "article",
+      "title": "Hooks reference",
+      "year": 2026
+    },
+    "anthropic-2026-keep-claude-working": {
+      "citation": "Anthropic. \"Keep Claude working toward a goal\". Claude Code documentation, consulted December 2026.",
+      "kind": "article",
+      "title": "Keep Claude working toward a goal",
+      "year": 2026
+    },
+    "anthropic-2026-plugin-manifest-reference": {
+      "citation": "Anthropic. \"Plugin manifest reference\". Claude Code documentation, consulted December 2026.",
+      "kind": "article",
+      "title": "Plugin manifest reference",
+      "year": 2026
+    },
+    "atlow-2026-automated-diagnosis-repair": {
+      "citation": "Atlow, M. et al. \"Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System\". arXiv 2612.14604, 2026.",
+      "kind": "article",
+      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+      "year": 2026
+    },
+    "austin-1996-measuring-managing-performance": {
+      "citation": "Austin, R. D. *Measuring and Managing Performance in Organizations*. Dorset House, 1996.",
+      "kind": "book",
+      "title": "Measuring and Managing Performance in Organizations",
+      "year": 1996
+    },
+    "bacchelli-2013-expectations-outcomes-challenges": {
+      "citation": "Bacchelli, A. and Bird, C. \"Expectations, Outcomes, and Challenges of Modern Code Review\". *ICSE*, 2013.",
+      "kind": "article",
+      "title": "Expectations, Outcomes, and Challenges of Modern Code Review",
+      "year": 2013
+    },
+    "bainbridge-1983-ironies-automation": {
+      "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
+      "kind": "article",
+      "title": "Ironies of Automation",
+      "year": 1983
+    },
+    "barke-2023-grounded-copilot-how": {
+      "citation": "Barke, S., James, M. B. and Polikarpova, N. \"Grounded Copilot: How Programmers Interact with Code-Generating Models\". *Proceedings of the ACM on Programming Languages (OOPSLA)*, 2023.",
+      "kind": "article",
+      "title": "Grounded Copilot: How Programmers Interact with Code-Generating Models",
+      "year": 2023
+    },
+    "basili-1994-goal-question-metric": {
+      "citation": "Basili, V. R., Caldiera, G. and Rombach, H. D. \"The Goal Question Metric Approach\". *Encyclopedia of Software Engineering*. Wiley, 1994.",
+      "kind": "article",
+      "title": "The Goal Question Metric Approach",
+      "year": 1994
+    },
+    "bass-2021-software-architecture-practice": {
+      "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
+      "kind": "book",
+      "title": "Software Architecture in Practice",
+      "year": 2021
+    },
+    "bass-2025-engineering-ai-systems": {
+      "citation": "Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps Essentials*. Addison-Wesley, 2025.",
+      "kind": "book",
+      "title": "Engineering AI Systems: Architecture and DevOps Essentials",
+      "year": 2025
+    },
+    "beck-2002-test-driven-development": {
+      "citation": "Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.",
+      "kind": "book",
+      "title": "Test-Driven Development: By Example",
+      "year": 2002
+    },
+    "becker-2025-measuring-impact-early": {
+      "citation": "Becker, J. et al. \"Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\". METR, 2025.",
+      "kind": "article",
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "year": 2025
+    },
+    "begimher-2026-balancing-speed-safety": {
+      "citation": "Begimher, D. and Cortegaca, D. \"Balancing Speed and Safety: A Control Framework for AI Coding Agents\". AWS Security Blog, 30 July 2026.",
+      "kind": "article",
+      "title": "Balancing Speed and Safety: A Control Framework for AI Coding Agents",
+      "year": 2026
+    },
+    "bellotti-2021-kill-it-fire": {
+      "citation": "Bellotti, M. *Kill It with Fire: Manage Aging Computer Systems*. No Starch Press, 2021.",
+      "kind": "book",
+      "title": "Kill It with Fire: Manage Aging Computer Systems",
+      "year": 2021
+    },
+    "berryman-2025-prompt-engineering-llms": {
+      "citation": "Berryman, J. and Ziegler, A. *Prompt Engineering for LLMs*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Prompt Engineering for LLMs",
+      "year": 2025
+    },
+    "beyer-2018-site-reliability-workbook": {
+      "citation": "Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.",
+      "kind": "book",
+      "title": "The Site Reliability Workbook",
+      "year": 2018
+    },
+    "beyer-2026-site-reliability-engineering": {
+      "citation": "Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "title": "Site Reliability Engineering",
+      "year": 2026
+    },
+    "bockeler-2025-understanding-spec-driven": {
+      "citation": "Böckeler, B. \"Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl\". martinfowler.com, 2025.",
+      "kind": "article",
+      "title": "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl",
+      "year": 2025
+    },
+    "bockeler-2026-harness-engineering-coding": {
+      "citation": "Böckeler, B. \"Harness Engineering for Coding Agent Users\". martinfowler.com, April 2026.",
+      "kind": "article",
+      "title": "Harness Engineering for Coding Agent Users",
+      "year": 2026
+    },
+    "breck-2017-ml-test-score": {
+      "citation": "Breck, E. et al. \"The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction\". *IEEE International Conference on Big Data*, 2017.",
+      "kind": "article",
+      "title": "The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction",
+      "year": 2017
+    },
+    "brooker-timeouts-retries-backoff": {
+      "citation": "Brooker, M. \"Timeouts, Retries, and Backoff with Jitter\". Amazon Builders' Library.",
+      "kind": "article",
+      "title": "Timeouts, Retries, and Backoff with Jitter"
+    },
+    "brooks-1995-mythical-man-month": {
+      "citation": "Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.",
+      "kind": "book",
+      "title": "The Mythical Man-Month",
+      "year": 1995
+    },
+    "brooks-1995-no-silver-bullet": {
+      "citation": "Brooks, F. P. \"No Silver Bullet: Essence and Accidents of Software Engineering\". 1986. Reprinted in *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.",
+      "kind": "article",
+      "title": "No Silver Bullet: Essence and Accidents of Software Engineering",
+      "year": 1995
+    },
+    "brown-2020-language-models-are": {
+      "citation": "Brown, T. B. et al. \"Language Models Are Few-Shot Learners\". *NeurIPS*, 2020.",
+      "kind": "article",
+      "title": "Language Models Are Few-Shot Learners",
+      "year": 2020
+    },
+    "brown-c4-model-visualising": {
+      "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
+      "kind": "framework",
+      "title": "The C4 Model for Visualising Software Architecture"
+    },
+    "brynjolfsson-2026-canaries-coal-mine": {
+      "citation": "Brynjolfsson, E., Chandar, B. and Chen, R. \"Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence\". Stanford Digital Economy Lab, revised 2026.",
+      "kind": "article",
+      "title": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+      "year": 2026
+    },
+    "bursuc-2025-benchmark-vericoding-formally": {
+      "citation": "Bursuc, S. et al. \"A benchmark for vericoding: formally verified program synthesis\". arXiv 2509.22908, 2025.",
+      "kind": "article",
+      "title": "A benchmark for vericoding: formally verified program synthesis",
+      "year": 2025
+    },
+    "caelen-2023-developing-apps-gpt": {
+      "citation": "Caelen, O. and Blete, M.-A. *Developing Apps with GPT-4 and ChatGPT*. O'Reilly Media, 2023.",
+      "kind": "book",
+      "title": "Developing Apps with GPT-4 and ChatGPT",
+      "year": 2023
+    },
+    "cemri-2025-why-do-multi": {
+      "citation": "Cemri, M. et al. \"Why Do Multi-Agent LLM Systems Fail?\". *Advances in Neural Information Processing Systems 38*, 2025.",
+      "kind": "article",
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "year": 2025
+    },
+    "chang-2024-leveling-up-fuzzing": {
+      "citation": "Chang, O., Liu, D. and Metzman, J. \"Leveling Up Fuzzing: Finding more vulnerabilities with AI\". Google Security Blog, 20 November 2024.",
+      "kind": "article",
+      "title": "Leveling Up Fuzzing: Finding more vulnerabilities with AI",
+      "year": 2024
+    },
+    "chatlatanagulchai-2025-agent-readmes-empirical": {
+      "citation": "Chatlatanagulchai, W. et al. \"Agent READMEs: An Empirical Study of Context Files for Agentic Coding\". 2025.",
+      "kind": "article",
+      "title": "Agent READMEs: An Empirical Study of Context Files for Agentic Coding",
+      "year": 2025
+    },
+    "chen-2018-metamorphic-testing-review": {
+      "citation": "Chen, T. Y. et al. \"Metamorphic Testing: A Review of Challenges and Opportunities\". *ACM Computing Surveys*, 2018.",
+      "kind": "article",
+      "title": "Metamorphic Testing: A Review of Challenges and Opportunities",
+      "year": 2018
+    },
+    "chen-2021-evaluating-large-language": {
+      "citation": "Chen, M. et al. \"Evaluating Large Language Models Trained on Code\". 2021.",
+      "kind": "article",
+      "title": "Evaluating Large Language Models Trained on Code",
+      "year": 2021
+    },
+    "chen-2023-frugalgpt-how-use": {
+      "citation": "Chen, L., Zaharia, M. and Zou, J. \"FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance\". arXiv 2305.05176, 2023.",
+      "kind": "article",
+      "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+      "year": 2023
+    },
+    "chen-2023-how-is-chatgpt": {
+      "citation": "Chen, L., Zaharia, M. and Zou, J. \"How Is ChatGPT's Behavior Changing over Time?\". arXiv 2307.09009, 2023.",
+      "kind": "article",
+      "title": "How Is ChatGPT's Behavior Changing over Time?",
+      "year": 2023
+    },
+    "chen-2024-automatic-root-cause": {
+      "citation": "Chen, Y. et al. \"Automatic Root Cause Analysis via Large Language Models for Cloud Incidents\". *EuroSys*, 2024.",
+      "kind": "article",
+      "title": "Automatic Root Cause Analysis via Large Language Models for Cloud Incidents",
+      "year": 2024
+    },
+    "churilov-2026-range-shrinks-threat": {
+      "citation": "Churilov, A. \"The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on the 2026 Frontier-Model Cohort\". arXiv 2605.17062, 2026.",
+      "kind": "article",
+      "title": "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on the 2026 Frontier-Model Cohort",
+      "year": 2026
+    },
+    "cihan-2024-automated-code-review": {
+      "citation": "Cihan, U. et al. \"Automated Code Review in Practice\". arXiv 2412.18531, 2024.",
+      "kind": "article",
+      "title": "Automated Code Review in Practice",
+      "year": 2024
+    },
+    "claessen-2000-quickcheck-lightweight-tool": {
+      "citation": "Claessen, K. and Hughes, J. \"QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs\". *ICFP*, 2000.",
+      "kind": "article",
+      "title": "QuickCheck: A Lightweight Tool for Random Testing of Haskell Programs",
+      "year": 2000
+    },
+    "cloudevents-cloudevents-specification": {
+      "citation": "CloudEvents. *CloudEvents Specification*, version 1.0. Cloud Native Computing Foundation.",
+      "kind": "specification",
+      "label": "CloudEvents",
+      "title": "CloudEvents Specification"
+    },
+    "cockburn-2005-hexagonal-architecture": {
+      "citation": "Cockburn, A. \"Hexagonal Architecture\". 2005.",
+      "kind": "article",
+      "title": "Hexagonal Architecture",
+      "year": 2005
+    },
+    "cohn-2009-succeeding-agile": {
+      "citation": "Cohn, M. *Succeeding with Agile*. Addison-Wesley, 2009.",
+      "kind": "book",
+      "title": "Succeeding with Agile",
+      "year": 2009
+    },
+    "composio-2026-best-ai-software": {
+      "citation": "Composio. \"Best AI Software Factories in 2026\". 20 November 2026.",
+      "kind": "article",
+      "title": "Best AI Software Factories in 2026",
+      "year": 2026
+    },
+    "configuration-synchronizers": {
+      "citation": "Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel Labs).",
+      "kind": "documentation"
+    },
+    "conventional-commits-conventional-commits-specification": {
+      "citation": "Conventional Commits. *Conventional Commits Specification*, version 1.0.0.",
+      "kind": "specification",
+      "label": "Conventional Commits",
+      "title": "Conventional Commits Specification"
+    },
+    "conway-1968-how-do-committees": {
+      "citation": "Conway, M. \"How Do Committees Invent?\". *Datamation*, 14(4), 1968.",
+      "kind": "article",
+      "title": "How Do Committees Invent?",
+      "year": 1968
+    },
+    "cox-2026-under-hood-security": {
+      "citation": "Cox, L. and Zhou, J. \"Under the hood: Security architecture of GitHub Agentic Workflows\". GitHub Blog, 9 March 2026.",
+      "kind": "article",
+      "title": "Under the hood: Security architecture of GitHub Agentic Workflows",
+      "year": 2026
+    },
+    "cui-2025-effects-generative-ai": {
+      "citation": "Cui, Z. K. et al. \"The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers\". *Management Science*, 2025.",
+      "kind": "article",
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "year": 2025
+    },
+    "cunningham-1992-wycash-portfolio-management": {
+      "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
+      "kind": "article",
+      "title": "The WyCash Portfolio Management System",
+      "year": 1992
+    },
+    "daneshyan-2025-smartnote-llm-powered": {
+      "citation": "Daneshyan, F. et al. \"SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works\". *FSE*, 2025.",
+      "kind": "article",
+      "title": "SmartNote: An LLM-Powered, Personalised Release Note Generator That Just Works",
+      "year": 2025
+    },
+    "de-michele-2026-documentation-drift-ai": {
+      "citation": "De Michele, W. and Tantithamthavorn, K. \"Documentation Drift in AI-Generated Pull Requests\". arXiv 2610.27381, 2026.",
+      "kind": "article",
+      "title": "Documentation Drift in AI-Generated Pull Requests",
+      "year": 2026
+    },
+    "dean-2013-tail-scale": {
+      "citation": "Dean, J. and Barroso, L. A. \"The Tail at Scale\". *Communications of the ACM*, 56(2), 2013.",
+      "kind": "article",
+      "title": "The Tail at Scale",
+      "year": 2013
+    },
+    "dell-acqua-2023-navigating-jagged-technological-2": {
+      "citation": "Dell'Acqua, F. et al. \"Navigating the Jagged Technological Frontier\". Harvard Business School working paper 24-013, 2023.",
+      "kind": "article",
+      "title": "Navigating the Jagged Technological Frontier",
+      "year": 2023
+    },
+    "dhar-2024-can-llms-generate": {
+      "citation": "Dhar, R., Vaidhyanathan, K. and Varma, V. \"Can LLMs Generate Architectural Design Decisions? An Exploratory Empirical Study\". arXiv 2403.01709, 2024.",
+      "kind": "article",
+      "title": "Can LLMs Generate Architectural Design Decisions? An Exploratory Empirical Study",
+      "year": 2024
+    },
+    "dora-2024-accelerate-state-devops": {
+      "citation": "DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.",
+      "kind": "report",
+      "title": "Accelerate State of DevOps Report",
+      "year": 2024
+    },
+    "dora-2025-dora-ai-capabilities": {
+      "aliases": [
+        "*AI Capabilities Model*"
+      ],
+      "citation": "DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.",
+      "kind": "report",
+      "title": "DORA AI Capabilities Model",
+      "year": 2025
+    },
+    "dora-2025-state-ai-assisted": {
+      "citation": "DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.",
+      "kind": "web",
+      "title": "State of AI-assisted Software Development",
+      "year": 2025
+    },
+    "editors": {
+      "citation": "Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude Code (terminal and web), Cline, Codex CLI and Codex cloud (OpenAI), Continue, Cursor (editor, CLI, background agents), Devin (Cognition), Factory, Gemini CLI, Google Antigravity and Antigravity CLI, Google Jules, GitHub Copilot (editor extensions, CLI, cloud agent), Goose, Harness Cosmos, JetBrains AI Assistant and Junie, Kiro and Kiro CLI, Mastra Factory, OpenCode, OpenHands, Paperclip, Roo Code, Warp and Warp Factories, Windsurf, Zed.",
+      "kind": "documentation"
+    },
+    "ericsson-1993-role-deliberate-practice": {
+      "citation": "Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. \"The Role of Deliberate Practice in the Acquisition of Expert Performance\". *Psychological Review*, 1993.",
+      "kind": "article",
+      "title": "The Role of Deliberate Practice in the Acquisition of Expert Performance",
+      "year": 1993
+    },
+    "eu-directive-2019-790": {
+      "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
+      "kind": "law",
+      "label": "Directive (EU) 2019/790",
+      "title": "Directive on Copyright and Related Rights in the Digital Single Market",
+      "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
+      "year": 2019
+    },
+    "eu-directive-2024-2853": {
+      "citation": "Directive (EU) 2024/2853 on liability for defective products. 2024.",
+      "kind": "law",
+      "label": "Directive (EU) 2024/2853",
+      "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
+      "year": 2024
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
+    },
+    "eu-regulation-2024-1689": {
+      "aliases": [
+        "EU AI Act",
+        "Artificial Intelligence Act",
+        "Regulation (EU) 2024/1689"
+      ],
+      "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
+      "kind": "law",
+      "label": "AI Act",
+      "status": "current",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "year": 2026
+    },
+    "eu-regulation-2024-2847": {
+      "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
+      "kind": "law",
+      "label": "Regulation (EU) 2024/2847",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
+      "year": 2024
+    },
+    "evaluation-tools": {
+      "citation": "Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix, Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security Institute), LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights & Biases Weave.",
+      "kind": "documentation"
+    },
+    "evans-2003-domain-driven-design": {
+      "citation": "Evans, E. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley, 2003.",
+      "kind": "book",
+      "title": "Domain-Driven Design: Tackling Complexity in the Heart of Software",
+      "year": 2003
+    },
+    "fan-2023-large-language-models": {
+      "citation": "Fan, A. et al. \"Large Language Models for Software Engineering: Survey and Open Problems\". *ICSE, Future of Software Engineering*, 2023.",
+      "kind": "article",
+      "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+      "year": 2023
+    },
+    "farley-2022-modern-software-engineering": {
+      "citation": "Farley, D. *Modern Software Engineering*. Addison-Wesley, 2022.",
+      "kind": "book",
+      "title": "Modern Software Engineering",
+      "year": 2022
+    },
+    "feathers-2004-working-effectively-legacy": {
+      "citation": "Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.",
+      "kind": "book",
+      "title": "Working Effectively with Legacy Code",
+      "year": 2004
+    },
+    "ford-2021-software-architecture-hard": {
+      "citation": "Ford, N., Richards, M., Sadalage, P. and Dehghani, Z. *Software Architecture: The Hard Parts*. O'Reilly Media, 2021.",
+      "kind": "book",
+      "title": "Software Architecture: The Hard Parts",
+      "year": 2021
+    },
+    "ford-2022-building-evolutionary-architectures": {
+      "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
+      "kind": "book",
+      "title": "Building Evolutionary Architectures",
+      "year": 2022
+    },
+    "forsgren-2018-accelerate-science-lean": {
+      "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
+      "kind": "book",
+      "title": "Accelerate: The Science of Lean Software and DevOps",
+      "year": 2018
+    },
+    "forsgren-2021-space-developer-productivity": {
+      "citation": "Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. \"The SPACE of Developer Productivity\". *ACM Queue*, 19(1), 2021.",
+      "kind": "article",
+      "title": "The SPACE of Developer Productivity",
+      "year": 2021
+    },
+    "fournier-2024-platform-engineering": {
+      "citation": "Fournier, C. and Nowland, I. *Platform Engineering*. O'Reilly Media, 2024.",
+      "kind": "book",
+      "title": "Platform Engineering",
+      "year": 2024
+    },
+    "fowler-2018-refactoring": {
+      "citation": "Fowler, M. *Refactoring*, 2nd ed. Addison-Wesley, 2018.",
+      "kind": "book",
+      "title": "Refactoring",
+      "year": 2018
+    },
+    "fowler-2024-strangler-fig-application": {
+      "citation": "Fowler, M. \"Strangler Fig Application\". martinfowler.com, 2004, revised 2024.",
+      "kind": "article",
+      "title": "Strangler Fig Application",
+      "year": 2024
+    },
+    "freeman-2009-growing-object-oriented": {
+      "citation": "Freeman, S. and Pryce, N. *Growing Object-Oriented Software, Guided by Tests*. Addison-Wesley, 2009.",
+      "kind": "book",
+      "title": "Growing Object-Oriented Software, Guided by Tests",
+      "year": 2009
+    },
+    "garcia-molina-1987-sagas": {
+      "citation": "Garcia-Molina, H. and Salem, K. \"Sagas\". *ACM SIGMOD*, 1987.",
+      "kind": "article",
+      "title": "Sagas",
+      "year": 1987
+    },
+    "geewax-2021-api-design-patterns": {
+      "citation": "Geewax, J. J. *API Design Patterns*. Manning, 2021.",
+      "kind": "book",
+      "title": "API Design Patterns",
+      "year": 2021
+    },
+    "gentle-2017-docs-like-code": {
+      "citation": "Gentle, A. *Docs Like Code*. Just Write Click, 2017.",
+      "kind": "book",
+      "title": "Docs Like Code",
+      "year": 2017
+    },
+    "ghaleb-2026-when-ai-agents": {
+      "citation": "Ghaleb, T. A. \"When AI Agents Touch CI/CD Configurations: Frequency and Success\". *MSR*, 2026.",
+      "kind": "article",
+      "title": "When AI Agents Touch CI/CD Configurations: Frequency and Success",
+      "year": 2026
+    },
+    "ghimire-2026-does-agent-s": {
+      "citation": "Ghimire, B. and Damian, D. \"Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code\". arXiv 2611.29916, 2026.",
+      "kind": "article",
+      "title": "Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code",
+      "year": 2026
+    },
+    "gitclear-2026-maintainability-gap-ai": {
+      "citation": "GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.",
+      "kind": "report",
+      "title": "The Maintainability Gap: AI Code Quality in 2026",
+      "year": 2026
+    },
+    "github-2025-spec-driven-development": {
+      "citation": "GitHub. \"Spec-driven development with AI: Get started with a new open source toolkit\". 2025.",
+      "kind": "article",
+      "title": "Spec-driven development with AI: Get started with a new open source toolkit",
+      "year": 2025
+    },
+    "github-2026-about-third-party": {
+      "citation": "GitHub. \"About third-party coding agents\". GitHub Docs, consulted December 2026.",
+      "kind": "article",
+      "title": "About third-party coding agents",
+      "year": 2026
+    },
+    "gloaguen-2026-evaluating-agents-md": {
+      "citation": "Gloaguen, T. et al. \"Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?\" arXiv, 2026.",
+      "kind": "article",
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "year": 2026
+    },
+    "greshake-2023-not-what-you": {
+      "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
+      "kind": "article",
+      "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "year": 2023
+    },
+    "hassan-2025-agentic-software-engineering": {
+      "citation": "Hassan, A. E. et al. \"Agentic Software Engineering: Foundational Pillars and a Research Roadmap\". arXiv 2509.06216, 2025.",
+      "kind": "article",
+      "title": "Agentic Software Engineering: Foundational Pillars and a Research Roadmap",
+      "year": 2025
+    },
+    "herdr-herdr-documentation": {
+      "citation": "Herdr. *Herdr Documentation*. herdr.dev.",
+      "kind": "web",
+      "title": "Herdr Documentation"
+    },
+    "hong-2024-metagpt-meta-programming": {
+      "citation": "Hong, S. et al. \"MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework\". *ICLR*, 2024.",
+      "kind": "article",
+      "title": "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework",
+      "year": 2024
+    },
+    "hou-2024-large-language-models": {
+      "citation": "Hou, X. et al. \"Large Language Models for Software Engineering: A Systematic Literature Review\". *ACM Transactions on Software Engineering and Methodology*, 2024.",
+      "kind": "article",
+      "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+      "year": 2024
+    },
+    "huang-2024-large-language-models": {
+      "citation": "Huang, J. et al. \"Large Language Models Cannot Self-Correct Reasoning Yet\". *ICLR*, 2024.",
+      "kind": "article",
+      "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+      "year": 2024
+    },
+    "hulten-2018-building-intelligent-systems": {
+      "citation": "Hulten, G. *Building Intelligent Systems: A Guide to Machine Learning Engineering*. Apress, 2018.",
+      "kind": "book",
+      "title": "Building Intelligent Systems: A Guide to Machine Learning Engineering",
+      "year": 2018
+    },
+    "humble-2010-continuous-delivery": {
+      "citation": "Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.",
+      "kind": "book",
+      "title": "Continuous Delivery",
+      "year": 2010
+    },
+    "huyen-2025-ai-engineering-building": {
+      "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "AI Engineering: Building Applications with Foundation Models",
+      "year": 2025
+    },
+    "isbarov-2026-gitinject-real-world": {
+      "citation": "Isbarov, J. et al. \"GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines\". arXiv 2606.09935, 2026.",
+      "kind": "article",
+      "title": "GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines",
+      "year": 2026
+    },
+    "iso-iec-25010": {
+      "aliases": [
+        "ISO/IEC 25010"
+      ],
+      "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
+      "kind": "standard",
+      "label": "ISO/IEC 25010:2023",
+      "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
+      "url": "https://www.iso.org/standard/78176.html",
+      "year": 2023
+    },
+    "iso-iec-25059": {
+      "aliases": [
+        "ISO/IEC 25059"
+      ],
+      "citation": "ISO/IEC 25059:2023, *Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems*.",
+      "edition": "2023",
+      "kind": "standard",
+      "label": "ISO/IEC 25059:2023",
+      "title": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems",
+      "year": 2023
+    },
+    "iso-iec-ieee-12207-2026-2026-systems-software-engineering": {
+      "aliases": [
+        "ISO/IEC/IEEE 12207"
+      ],
+      "citation": "ISO/IEC/IEEE 12207:2026. *Systems and software engineering: Software life cycle processes*. 2026.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 12207:2026",
+      "title": "Systems and software engineering: Software life cycle processes",
+      "year": 2026
+    },
+    "iso-iec-ieee-29119-software-systems-engineering": {
+      "aliases": [
+        "ISO 29119"
+      ],
+      "citation": "ISO/IEC/IEEE 29119. *Software and systems engineering — Software testing*, several parts.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 29119",
+      "title": "Software and systems engineering — Software testing"
+    },
+    "iso-iec-ieee-29148-2018-2018-systems-software-engineering": {
+      "aliases": [
+        "ISO/IEC/IEEE 29148"
+      ],
+      "citation": "ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements engineering*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 29148:2018",
+      "title": "Systems and software engineering — Life cycle processes — Requirements engineering",
+      "year": 2018
+    },
+    "iso-iec-ieee-42010": {
+      "aliases": [
+        "ISO/IEC/IEEE 42010:2022"
+      ],
+      "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42010",
+      "title": "Software, Systems and Enterprise — Architecture Description",
+      "url": "https://www.iso.org/standard/74393.html",
+      "year": 2010
+    },
+    "iso-iec-ts-42119-2": {
+      "aliases": [
+        "ISO/IEC TS 42119-2"
+      ],
+      "citation": "ISO/IEC TS 42119-2:2025. *Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems*.",
+      "edition": "2025",
+      "kind": "standard",
+      "label": "ISO/IEC TS 42119-2:2025",
+      "title": "Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems",
+      "year": 2025
+    },
+    "isolation": {
+      "citation": "Isolation and terminals, from their documentation: Daytona, Development Containers specification, Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers, Modal Sandboxes, Podman, tmux, Zellij.",
+      "kind": "documentation"
+    },
+    "jia-2011-analysis-survey-development": {
+      "citation": "Jia, Y. and Harman, M. \"An Analysis and Survey of the Development of Mutation Testing\". *IEEE Transactions on Software Engineering*, 2011.",
+      "kind": "article",
+      "title": "An Analysis and Survey of the Development of Mutation Testing",
+      "year": 2011
+    },
+    "jimenez-2024-swe-bench-can": {
+      "citation": "Jimenez, C. E. et al. \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\". *ICLR*, 2024.",
+      "kind": "article",
+      "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "year": 2024
+    },
+    "json-schema-2020-json-schema-media": {
+      "citation": "JSON Schema. *JSON Schema: A Media Type for Describing JSON Documents*, Draft 2020-12.",
+      "kind": "book",
+      "title": "JSON Schema: A Media Type for Describing JSON Documents",
+      "year": 2020
+    },
+    "karpathy-2017-software-2-0": {
+      "citation": "Karpathy, A. \"Software 2.0\". 2017.",
+      "kind": "article",
+      "title": "Software 2.0",
+      "year": 2017
+    },
+    "kastner-2025-machine-learning-production": {
+      "citation": "Kästner, C. *Machine Learning in Production: From Models to Products*. MIT Press, 2025.",
+      "kind": "book",
+      "title": "Machine Learning in Production: From Models to Products",
+      "year": 2025
+    },
+    "keeling-2017-design-it-programmer": {
+      "citation": "Keeling, M. *Design It! From Programmer to Software Architect*. Pragmatic Bookshelf, 2017.",
+      "kind": "book",
+      "title": "Design It! From Programmer to Software Architect",
+      "year": 2017
+    },
+    "khattab-2024-dspy-compiling-declarative": {
+      "citation": "Khattab, O. et al. \"DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines\". *ICLR*, 2024.",
+      "kind": "article",
+      "title": "DSPy: Compiling Declarative Language Model Calls into State-of-the-Art Pipelines",
+      "year": 2024
+    },
+    "khorikov-2020-unit-testing-principles": {
+      "citation": "Khorikov, V. *Unit Testing Principles, Practices, and Patterns*. Manning, 2020.",
+      "kind": "book",
+      "title": "Unit Testing Principles, Practices, and Patterns",
+      "year": 2020
+    },
+    "kim-2025-vibe-coding": {
+      "citation": "Kim, G. and Yegge, S. *Vibe Coding*. IT Revolution, 2025.",
+      "kind": "book",
+      "title": "Vibe Coding",
+      "year": 2025
+    },
+    "kleppmann-2026-designing-data-intensive": {
+      "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
+      "kind": "book",
+      "title": "Designing Data-Intensive Applications",
+      "year": 2026
+    },
+    "kohavi-2020-trustworthy-online-controlled": {
+      "citation": "Kohavi, R., Tang, D. and Xu, Y. *Trustworthy Online Controlled Experiments*. Cambridge University Press, 2020.",
+      "kind": "book",
+      "title": "Trustworthy Online Controlled Experiments",
+      "year": 2020
+    },
+    "kwa-2025-measuring-ai-ability": {
+      "citation": "Kwa, T. et al. \"Measuring AI Ability to Complete Long Tasks\". METR, 2025.",
+      "kind": "article",
+      "title": "Measuring AI Ability to Complete Long Tasks",
+      "year": 2025
+    },
+    "ladisa-2023-sok-taxonomy-attacks": {
+      "citation": "Ladisa, P. et al. \"SoK: Taxonomy of Attacks on Open-Source Software Supply Chains\". *IEEE Symposium on Security and Privacy*, 2023.",
+      "kind": "article",
+      "title": "SoK: Taxonomy of Attacks on Open-Source Software Supply Chains",
+      "year": 2023
+    },
+    "laouali-abdou-2026-guardrails-ai-agents": {
+      "citation": "Laouali Abdou, I., Biswas, O. and Surani, M. \"Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK\". AWS DevOps Blog, 9 December 2026.",
+      "kind": "article",
+      "title": "Guardrails for AI Agents: AWS Managed Proactive Controls in CloudFormation and CDK",
+      "year": 2026
+    },
+    "lehman-1980-programs-life-cycles": {
+      "citation": "Lehman, M. M. \"Programs, Life Cycles, and Laws of Software Evolution\". *Proceedings of the IEEE*, 1980.",
+      "kind": "article",
+      "title": "Programs, Life Cycles, and Laws of Software Evolution",
+      "year": 1980
+    },
+    "liang-2024-large-scale-survey": {
+      "citation": "Liang, J. T., Yang, C. and Myers, B. A. \"A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges\". *ICSE*, 2024.",
+      "kind": "article",
+      "title": "A Large-Scale Survey on the Usability of AI Programming Assistants: Successes and Challenges",
+      "year": 2024
+    },
+    "liu-2023-is-your-code": {
+      "citation": "Liu, J. et al. \"Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation\". *NeurIPS*, 2023.",
+      "kind": "article",
+      "title": "Is Your Code Generated by ChatGPT Really Correct? Rigorous Evaluation of Large Language Models for Code Generation",
+      "year": 2023
+    },
+    "liu-2024-lost-middle-how": {
+      "citation": "Liu, N. F. et al. \"Lost in the Middle: How Language Models Use Long Contexts\". *Transactions of the Association for Computational Linguistics*, 12, 2024.",
+      "kind": "article",
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "year": 2024
+    },
+    "liu-2025-large-language-model": {
+      "citation": "Liu, J. et al. \"Large Language Model-Based Agents for Software Engineering: A Survey\". arXiv 2409.02977, 2024, revised 2025.",
+      "kind": "article",
+      "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+      "year": 2025
+    },
+    "liu-2026-agent-skills-wild": {
+      "citation": "Liu, Y. et al. \"Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale\". arXiv 2601.10338, 2026.",
+      "kind": "article",
+      "title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
+      "year": 2026
+    },
+    "lopopolo-2026-harness-engineering-leveraging": {
+      "citation": "Lopopolo, R. \"Harness Engineering: Leveraging Codex in an Agent-First World\". OpenAI, 11 February 2026.",
+      "kind": "article",
+      "title": "Harness Engineering: Leveraging Codex in an Agent-First World",
+      "year": 2026
+    },
+    "lu-2023-responsible-ai-best": {
+      "citation": "Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy AI Systems*. Addison-Wesley, 2023.",
+      "kind": "book",
+      "title": "Responsible AI: Best Practices for Creating Trustworthy AI Systems",
+      "year": 2023
+    },
+    "luo-2014-empirical-analysis-flaky": {
+      "citation": "Luo, Q. et al. \"An Empirical Analysis of Flaky Tests\". *FSE*, 2014.",
+      "kind": "article",
+      "title": "An Empirical Analysis of Flaky Tests",
+      "year": 2014
+    },
+    "maciver-2019-hypothesis-new-approach": {
+      "citation": "MacIver, D. R. et al. \"Hypothesis: A New Approach to Property-Based Testing\". *Journal of Open Source Software*, 2019.",
+      "kind": "article",
+      "title": "Hypothesis: A New Approach to Property-Based Testing",
+      "year": 2019
+    },
+    "madr-contributors-markdown-architectural-decision": {
+      "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
+      "kind": "web",
+      "title": "Markdown Architectural Decision Records (MADR)"
+    },
+    "majors-2026-observability-engineering": {
+      "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "title": "Observability Engineering",
+      "year": 2026
+    },
+    "market-agent-applications": {
+      "citation": "Applications for agents of several makers, from their documentation: Conductor (conductor.build), Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.",
+      "kind": "documentation"
+    },
+    "market-coding-agent-layers": {
+      "citation": "Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework, Superpowers.",
+      "kind": "documentation"
+    },
+    "market-model-application-libraries": {
+      "citation": "Libraries for applications with models, from their documentation: Haystack (deepset), LangChain and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents (Hugging Face), Spring AI, Vercel AI SDK.",
+      "kind": "documentation"
+    },
+    "martin-2017-clean-architecture": {
+      "citation": "Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.",
+      "kind": "book",
+      "title": "Clean Architecture",
+      "year": 2017
+    },
+    "martin-2026-crap-metric-coding-agents": {
+      "citation": "Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript in the repository osolmaz/slophammer, GitHub.",
+      "kind": "web",
+      "year": 2026
+    },
+    "martraire-2019-living-documentation": {
+      "citation": "Martraire, C. *Living Documentation*. Addison-Wesley, 2019.",
+      "kind": "book",
+      "title": "Living Documentation",
+      "year": 2019
+    },
+    "mathews-2024-test-driven-development": {
+      "citation": "Mathews, N. S. and Nagappan, M. \"Test-Driven Development for Code Generation\". arXiv 2402.13521, 2024.",
+      "kind": "article",
+      "title": "Test-Driven Development for Code Generation",
+      "year": 2024
+    },
+    "mavin-2009-easy-approach-requirements": {
+      "citation": "Mavin, A. et al. \"Easy Approach to Requirements Syntax (EARS)\". *IEEE International Requirements Engineering Conference*, 2009.",
+      "kind": "article",
+      "title": "Easy Approach to Requirements Syntax (EARS)",
+      "year": 2009
+    },
+    "mccain-2026-measuring-ai-agent": {
+      "citation": "McCain, M. et al. \"Measuring AI Agent Autonomy in Practice\". Anthropic, 2026.",
+      "kind": "article",
+      "title": "Measuring AI Agent Autonomy in Practice",
+      "year": 2026
+    },
+    "mcintosh-2014-impact-code-review": {
+      "citation": "McIntosh, S. et al. \"The Impact of Code Review Coverage and Code Review Participation on Software Quality\". *MSR*, 2014.",
+      "kind": "article",
+      "title": "The Impact of Code Review Coverage and Code Review Participation on Software Quality",
+      "year": 2014
+    },
+    "meszaros-2007-xunit-test-patterns": {
+      "citation": "Meszaros, G. *xUnit Test Patterns: Refactoring Test Code*. Addison-Wesley, 2007.",
+      "kind": "book",
+      "title": "xUnit Test Patterns: Refactoring Test Code",
+      "year": 2007
+    },
+    "metr-2026-ai-r-d": {
+      "citation": "METR. \"AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure\". 20 November 2026.",
+      "kind": "article",
+      "title": "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to Measure",
+      "year": 2026
+    },
+    "metr-2026-we-are-changing": {
+      "citation": "METR. \"We Are Changing Our Developer Productivity Experiment Design\". February 2026.",
+      "kind": "article",
+      "title": "We Are Changing Our Developer Productivity Experiment Design",
+      "year": 2026
+    },
+    "meyer-1992-applying-design-contract": {
+      "citation": "Meyer, B. \"Applying Design by Contract\". *IEEE Computer*, 1992.",
+      "kind": "article",
+      "title": "Applying Design by Contract",
+      "year": 1992
+    },
+    "model-interfaces": {
+      "citation": "Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI API.",
+      "kind": "documentation"
+    },
+    "murphy-hill-2026-adoption-impact-command": {
+      "citation": "Murphy-Hill, E., Butler, J. and Savelieva, A. \"Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout\". arXiv 2607.01418, 2026.",
+      "kind": "article",
+      "title": "Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout",
+      "year": 2026
+    },
+    "nagappan-2025-diff-risk-score": {
+      "citation": "Nagappan, N. \"Diff Risk Score: AI-driven risk-aware software development\". Engineering at Meta, 6 August 2025.",
+      "kind": "article",
+      "title": "Diff Risk Score: AI-driven risk-aware software development",
+      "year": 2025
+    },
+    "nahar-2022-collaboration-challenges-building": {
+      "citation": "Nahar, N. et al. \"Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering, and Process\". *ICSE*, 2022.",
+      "kind": "article",
+      "title": "Collaboration Challenges in Building ML-Enabled Systems: Communication, Documentation, Engineering, and Process",
+      "year": 2022
+    },
+    "naur-1985-programming-as-theory": {
+      "citation": "Naur, P. \"Programming as Theory Building\". *Microprocessing and Microprogramming*, 1985.",
+      "kind": "article",
+      "title": "Programming as Theory Building",
+      "year": 1985
+    },
+    "newman-2019-monolith-microservices": {
+      "citation": "Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.",
+      "kind": "book",
+      "title": "Monolith to Microservices",
+      "year": 2019
+    },
+    "nist-2022-secure-software-development": {
+      "aliases": [
+        "SSDF",
+        "NIST SP 800-218"
+      ],
+      "citation": "National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.",
+      "kind": "framework",
+      "label": "Secure Software Development Framework",
+      "title": "Secure Software Development Framework (SSDF) Version 1.1",
+      "year": 2022
+    },
+    "nist-2024-secure-software-development": {
+      "aliases": [
+        "SP 800-218A"
+      ],
+      "citation": "National Institute of Standards and Technology. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.",
+      "kind": "guideline",
+      "label": "NIST SP 800-218A",
+      "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
+      "year": 2024
+    },
+    "noda-2023-devex-what-actually": {
+      "citation": "Noda, A. et al. \"DevEx: What Actually Drives Productivity\". *ACM Queue*, 2023.",
+      "kind": "article",
+      "title": "DevEx: What Actually Drives Productivity",
+      "year": 2023
+    },
+    "nygard-2011-documenting-architecture-decisions": {
+      "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
+      "kind": "article",
+      "title": "Documenting Architecture Decisions",
+      "year": 2011
+    },
+    "nygard-2018-release-it-design": {
+      "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
+      "kind": "book",
+      "title": "Release It! Design and Deploy Production-Ready Software",
+      "year": 2018
+    },
+    "o-2026-get-started-next": {
+      "citation": "Operating systems prepared for agents, from their documentation: Apple, \"Get started with the next generation of Apple Intelligence\" (14 December 2026); Bluefin, \"Bluefin Spring 2026\" (12 May 2026); deepin 25 release notes; Microsoft, \"Experimental agentic features\" in Windows 11; Omarchy (omarchy.org); Shadowfetch Linux (shadowfetch.com).",
+      "kind": "article",
+      "title": "Get started with the next generation of Apple Intelligence",
+      "year": 2026
+    },
+    "ogsp-2025-owasp-top-10": {
+      "aliases": [
+        "Top 10 for Agentic Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for Agentic Applications",
+      "title": "OWASP Top 10 for Agentic Applications for 2026",
+      "year": 2025
+    },
+    "ogsp-2026-owasp-top-10": {
+      "aliases": [
+        "Top 10 for LLM Applications"
+      ],
+      "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
+      "kind": "guideline",
+      "label": "OWASP Top 10 for LLM Applications",
+      "title": "OWASP Top 10 for LLM Applications 2026",
+      "year": 2026
+    },
+    "olewicki-2024-impact-llm-based": {
+      "citation": "Olewicki, D. et al. \"Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User Study\". arXiv 2411.07091, 2024.",
+      "kind": "article",
+      "title": "Impact of LLM-based Review Comment Generation in Practice: A Mixed Open-/Closed-source User Study",
+      "year": 2024
+    },
+    "openai-2026-separating-signal-noise": {
+      "citation": "OpenAI. \"Separating Signal from Noise in Coding Evaluations\". July 2026.",
+      "kind": "article",
+      "title": "Separating Signal from Noise in Coding Evaluations",
+      "year": 2026
+    },
+    "openai-2026-why-we-no": {
+      "citation": "OpenAI. \"Why We No Longer Evaluate SWE-bench Verified\". February 2026.",
+      "kind": "article",
+      "title": "Why We No Longer Evaluate SWE-bench Verified",
+      "year": 2026
+    },
+    "openapi-initiative-openapi-specification": {
+      "aliases": [
+        "OpenAPI"
+      ],
+      "citation": "OpenAPI Initiative. *OpenAPI Specification*, version 3.1.",
+      "kind": "specification",
+      "label": "OpenAPI Specification",
+      "title": "OpenAPI Specification"
+    },
+    "openssf-2025-security-focused-ai": {
+      "citation": "OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.",
+      "kind": "guideline",
+      "title": "Security-Focused Guide for AI Code Assistant Instructions",
+      "year": 2025
+    },
+    "opentelemetry-semantic-conventions-generative": {
+      "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
+      "kind": "specification",
+      "label": "OpenTelemetry semantic conventions for generative AI",
+      "title": "Semantic Conventions for Generative AI Systems"
+    },
+    "osmani-2025-beyond-vibe-coding": {
+      "citation": "Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Beyond Vibe Coding",
+      "year": 2025
+    },
+    "ousterhout-2021-philosophy-software-design": {
+      "citation": "Ousterhout, J. *A Philosophy of Software Design*, 2nd ed. Yaknyam Press, 2021.",
+      "kind": "book",
+      "title": "A Philosophy of Software Design",
+      "year": 2021
+    },
+    "owasp-2025-application-security-verification": {
+      "aliases": [
+        "ASVS"
+      ],
+      "citation": "OWASP. *Application Security Verification Standard*, version 5.0. 2025.",
+      "kind": "standard",
+      "label": "Application Security Verification Standard",
+      "title": "Application Security Verification Standard",
+      "year": 2025
+    },
+    "owasp-foundation-cyclonedx-bill-materials": {
+      "citation": "OWASP Foundation. *CycloneDX Bill of Materials Specification*.",
+      "kind": "specification",
+      "label": "CycloneDX",
+      "title": "CycloneDX Bill of Materials Specification"
+    },
+    "ozkaya-2020-what-is-really": {
+      "citation": "Ozkaya, I. \"What Is Really Different in Engineering AI-Enabled Systems?\". *IEEE Software*, 2020.",
+      "kind": "article",
+      "title": "What Is Really Different in Engineering AI-Enabled Systems?",
+      "year": 2020
+    },
+    "papapanagiotou-2026-ai-sre-how": {
+      "citation": "Papapanagiotou, I. et al. \"AI in SRE: How Google is Engineering the Future of Reliable Operations\". Google SRE, accessed December 2026.",
+      "kind": "article",
+      "title": "AI in SRE: How Google is Engineering the Future of Reliable Operations",
+      "year": 2026
+    },
+    "paperclip-paperclip-readme": {
+      "citation": "Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.",
+      "kind": "web",
+      "title": "Paperclip README"
+    },
+    "parasuraman-2010-complacency-bias-human": {
+      "citation": "Parasuraman, R. and Manzey, D. H. \"Complacency and Bias in Human Use of Automation: An Attentional Integration\". *Human Factors*, 2010.",
+      "kind": "article",
+      "title": "Complacency and Bias in Human Use of Automation: An Attentional Integration",
+      "year": 2010
+    },
+    "parnas-1972-criteria-be-used": {
+      "citation": "Parnas, D. L. \"On the Criteria To Be Used in Decomposing Systems into Modules\". *Communications of the ACM*, 1972.",
+      "kind": "article",
+      "title": "On the Criteria To Be Used in Decomposing Systems into Modules",
+      "year": 1972
+    },
+    "parnas-1986-rational-design-process": {
+      "citation": "Parnas, D. L. and Clements, P. C. \"A Rational Design Process: How and Why to Fake It\". *IEEE Transactions on Software Engineering*, 1986.",
+      "kind": "article",
+      "title": "A Rational Design Process: How and Why to Fake It",
+      "year": 1986
+    },
+    "parnin-2025-building-your-own": {
+      "citation": "Parnin, C. et al. \"Building Your Own Product Copilot: Challenges, Opportunities, and Needs\". *SANER*, 2025.",
+      "kind": "article",
+      "title": "Building Your Own Product Copilot: Challenges, Opportunities, and Needs",
+      "year": 2025
+    },
+    "pathak-2026-using-goals-codex": {
+      "citation": "Pathak, R. and Fabbri, S. \"Using Goals in Codex: Persistent Objectives for Long-Running Work\". OpenAI Cookbook, 2026.",
+      "kind": "article",
+      "title": "Using Goals in Codex: Persistent Objectives for Long-Running Work",
+      "year": 2026
+    },
+    "pearce-2022-asleep-keyboard-assessing": {
+      "citation": "Pearce, H. et al. \"Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions\". *IEEE Symposium on Security and Privacy*, 2022.",
+      "kind": "article",
+      "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions",
+      "year": 2022
+    },
+    "peng-2023-impact-ai-developer": {
+      "citation": "Peng, S. et al. \"The Impact of AI on Developer Productivity: Evidence from GitHub Copilot\". arXiv 2302.06590, 2023.",
+      "kind": "article",
+      "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+      "year": 2023
+    },
+    "perry-1992-foundations-study-software": {
+      "citation": "Perry, D. E. and Wolf, A. L. \"Foundations for the Study of Software Architecture\". *ACM SIGSOFT Software Engineering Notes*, 1992.",
+      "kind": "article",
+      "title": "Foundations for the Study of Software Architecture",
+      "year": 1992
+    },
+    "perry-2023-do-users-write": {
+      "citation": "Perry, N. et al. \"Do Users Write More Insecure Code with AI Assistants?\". *ACM CCS*, 2023.",
+      "kind": "article",
+      "title": "Do Users Write More Insecure Code with AI Assistants?",
+      "year": 2023
+    },
+    "petrovi-2018-state-mutation-testing": {
+      "citation": "Petrović, G. and Ivanković, M. \"State of Mutation Testing at Google\". *ICSE-SEIP*, 2018.",
+      "kind": "article",
+      "title": "State of Mutation Testing at Google",
+      "year": 2018
+    },
+    "piskala-2026-spec-driven-development": {
+      "citation": "Piskala, D. B. \"Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants\". arXiv 2602.00180, 2026.",
+      "kind": "article",
+      "title": "Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants",
+      "year": 2026
+    },
+    "popescu-2026-investigating-autonomous-agent": {
+      "citation": "Popescu, R. M. et al. \"Investigating Autonomous Agent Contributions in the Wild: Activity Patterns and Code Change over Time\". 2026.",
+      "kind": "article",
+      "title": "Investigating Autonomous Agent Contributions in the Wild: Activity Patterns and Code Change over Time",
+      "year": 2026
+    },
+    "prather-2024-widening-gap-benefits": {
+      "citation": "Prather, J. et al. \"The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers\". *ICER*, ACM, 2024.",
+      "kind": "article",
+      "title": "The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers",
+      "year": 2024
+    },
+    "preston-werner-semantic-versioning": {
+      "citation": "Preston-Werner, T. *Semantic Versioning*, version 2.0.0.",
+      "kind": "specification",
+      "label": "Semantic Versioning",
+      "title": "Semantic Versioning"
+    },
+    "qian-2024-chatdev-communicative-agents": {
+      "citation": "Qian, C. et al. \"ChatDev: Communicative Agents for Software Development\". *ACL*, 2024.",
+      "kind": "article",
+      "title": "ChatDev: Communicative Agents for Software Development",
+      "year": 2024
+    },
+    "radhakrishna-2026-uncle-bob-vs": {
+      "citation": "Radhakrishna, M. V. \"Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI\". Tech Tips, Tricks & Trivia, 15 April 2026.",
+      "kind": "article",
+      "title": "Uncle Bob vs. Grady Booch: Rethinking Code Reviews in the Age of AI",
+      "year": 2026
+    },
+    "raja-sp-2025-ai-driven-development": {
+      "citation": "Raja SP. \"AI-Driven Development Life Cycle: Reimagining Software Engineering\". AWS DevOps Blog, 31 July 2025.",
+      "kind": "article",
+      "title": "AI-Driven Development Life Cycle: Reimagining Software Engineering",
+      "year": 2025
+    },
+    "reilly-2022-staff-engineer-s": {
+      "citation": "Reilly, T. *The Staff Engineer's Path*. O'Reilly Media, 2022.",
+      "kind": "book",
+      "title": "The Staff Engineer's Path",
+      "year": 2022
+    },
+    "reinertsen-2009-principles-product-development": {
+      "citation": "Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product Development*. Celeritas Publishing, 2009.",
+      "kind": "book",
+      "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
+      "year": 2009
+    },
+    "repository-context": {
+      "citation": "Repository context, diagrams and documentation, from their documentation: Aider (repository map), Archify, Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open, draw.io MCP server (JGraph), Fern, GitBook, Gitingest, Mintlify, ReadMe, Repomix.",
+      "kind": "documentation"
+    },
+    "ribeiro-2020-beyond-accuracy-behavioral": {
+      "citation": "Ribeiro, M. T. et al. \"Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\". *ACL*, 2020.",
+      "kind": "article",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+      "year": 2020
+    },
+    "richards-2025-fundamentals-software-architecture": {
+      "citation": "Richards, M. and Ford, N. *Fundamentals of Software Architecture*, 2nd ed. O'Reilly Media, 2025.",
+      "kind": "book",
+      "title": "Fundamentals of Software Architecture",
+      "year": 2025
+    },
+    "richardson-2019-microservices-patterns": {
+      "citation": "Richardson, C. *Microservices Patterns*. Manning, 2019.",
+      "kind": "book",
+      "title": "Microservices Patterns",
+      "year": 2019
+    },
+    "rogers-2003-diffusion-innovations": {
+      "citation": "Rogers, E. M. *Diffusion of Innovations*, 5th ed. Free Press, 2003.",
+      "kind": "book",
+      "title": "Diffusion of Innovations",
+      "year": 2003
+    },
+    "sadowski-2018-modern-code-review": {
+      "citation": "Sadowski, C. et al. \"Modern Code Review: A Case Study at Google\". *ICSE-SEIP*, 2018.",
+      "kind": "article",
+      "title": "Modern Code Review: A Case Study at Google",
+      "year": 2018
+    },
+    "sadowski-2019-rethinking-productivity-software": {
+      "citation": "Sadowski, C. and Zimmermann, T. (eds.) *Rethinking Productivity in Software Engineering*. Apress, 2019.",
+      "kind": "book",
+      "title": "Rethinking Productivity in Software Engineering",
+      "year": 2019
+    },
+    "sahoo-2024-systematic-survey-prompt": {
+      "citation": "Sahoo, P. et al. \"A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications\". arXiv 2402.07927, 2024.",
+      "kind": "article",
+      "title": "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications",
+      "year": 2024
+    },
+    "saltzer-1975-protection-information-computer": {
+      "citation": "Saltzer, J. H. and Schroeder, M. D. \"The Protection of Information in Computer Systems\". *Proceedings of the IEEE*, 1975.",
+      "kind": "article",
+      "title": "The Protection of Information in Computer Systems",
+      "year": 1975
+    },
+    "savoia-2007-crap-metric-crap4j": {
+      "citation": "Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.",
+      "kind": "web",
+      "title": "CRAP metric and Crap4j",
+      "year": 2007
+    },
+    "schick-2023-toolformer-language-models": {
+      "citation": "Schick, T. et al. \"Toolformer: Language Models Can Teach Themselves to Use Tools\". *Advances in Neural Information Processing Systems 36*, 2023.",
+      "kind": "article",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "year": 2023
+    },
+    "sculley-2015-hidden-technical-debt": {
+      "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
+      "kind": "article",
+      "title": "Hidden Technical Debt in Machine Learning Systems",
+      "year": 2015
+    },
+    "sekaran-2026-why-microvms-architecture": {
+      "citation": "Sekaran, S. and Gumbley, C. \"Why MicroVMs: The Architecture Behind Docker Sandboxes\". Docker blog, 16 April 2026.",
+      "kind": "article",
+      "title": "Why MicroVMs: The Architecture Behind Docker Sandboxes",
+      "year": 2026
+    },
+    "shankar-2024-who-validates-validators": {
+      "citation": "Shankar, S. et al. \"Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences\". *UIST*, 2024.",
+      "kind": "article",
+      "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+      "year": 2024
+    },
+    "shen-2026-how-ai-impacts": {
+      "citation": "Shen, J. H. and Tamkin, A. \"How AI Impacts Skill Formation\". arXiv 2601.20245, 2026.",
+      "kind": "article",
+      "title": "How AI Impacts Skill Formation",
+      "year": 2026
+    },
+    "skelton-2025-team-topologies-organizing": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
+      "kind": "book",
+      "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+      "year": 2025
+    },
+    "slater-2025-quantitative-analysis-technical": {
+      "citation": "Slater, T. \"Quantitative Analysis of Technical Debt and Pattern Violation in Large Language Model Architectures\". arXiv 2512.04273, 2025.",
+      "kind": "article",
+      "title": "Quantitative Analysis of Technical Debt and Pattern Violation in Large Language Model Architectures",
+      "year": 2025
+    },
+    "slsa-spec": {
+      "citation": "OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.",
+      "kind": "framework",
+      "label": "SLSA",
+      "title": "Supply-chain Levels for Software Artifacts (SLSA) Specification",
+      "url": "https://slsa.dev/spec/v1.2/",
+      "year": 2025
+    },
+    "solovyeva-2025-leveraging-llms-automated": {
+      "citation": "Solovyeva, L. et al. \"Leveraging LLMs for Automated Translation of Legacy Code: A Case Study on PL/SQL to Java Transformation\". arXiv 2508.19663, 2025.",
+      "kind": "article",
+      "title": "Leveraging LLMs for Automated Translation of Legacy Code: A Case Study on PL/SQL to Java Transformation",
+      "year": 2025
+    },
+    "soualhi-2026-co-modifying-application": {
+      "citation": "Soualhi, M. W. and Suleiman, B. \"Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull Requests\". arXiv 2610.12849, 2026.",
+      "kind": "article",
+      "title": "Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull Requests",
+      "year": 2026
+    },
+    "spdx-2024-spdx-specification-3": {
+      "aliases": [
+        "SPDX"
+      ],
+      "citation": "SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.",
+      "kind": "specification",
+      "label": "SPDX 3.0",
+      "title": "SPDX Specification 3.0",
+      "year": 2024
+    },
+    "specification-tools": {
+      "citation": "Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.",
+      "kind": "documentation"
+    },
+    "spracklen-2025-we-have-package": {
+      "citation": "Spracklen, J. et al. \"We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs\". *USENIX Security Symposium*, 2025.",
+      "kind": "article",
+      "title": "We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs",
+      "year": 2025
+    },
+    "stack-overflow-2026-developer-survey": {
+      "citation": "Stack Overflow. *Developer Survey*, 2025 and 2026.",
+      "kind": "report",
+      "title": "Developer Survey",
+      "year": 2026
+    },
+    "strathern-1997-improving-ratings-audit": {
+      "citation": "Strathern, M. \"'Improving Ratings': Audit in the British University System\". *European Review*, 5(3), 1997.",
+      "kind": "article",
+      "title": "'Improving Ratings': Audit in the British University System",
+      "year": 1997
+    },
+    "tafreshipour-2025-prompting-wild-empirical": {
+      "citation": "Tafreshipour, M. et al. \"Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories\". *MSR*, 2025.",
+      "kind": "article",
+      "title": "Prompting in the Wild: An Empirical Study of Prompt Evolution in Software Repositories",
+      "year": 2025
+    },
+    "tam-2024-let-me-speak": {
+      "citation": "Tam, Z. R. et al. \"Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models\". *EMNLP Industry Track*, 2024.",
+      "kind": "article",
+      "title": "Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models",
+      "year": 2024
+    },
+    "the-next-web-2026-antigravity-turns-into": {
+      "citation": "The Next Web. \"Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI, and SDK\". 19 May 2026.",
+      "kind": "article",
+      "title": "Antigravity Turns Into a Full Agentic Development Platform with Desktop App, CLI, and SDK",
+      "year": 2026
+    },
+    "thomas-2019-pragmatic-programmer": {
+      "citation": "Thomas, D. and Hunt, A. *The Pragmatic Programmer*, 20th anniversary ed. Addison-Wesley, 2019.",
+      "kind": "book",
+      "title": "The Pragmatic Programmer",
+      "year": 2019
+    },
+    "thoughtworks-2026-technology-radar": {
+      "citation": "Thoughtworks. *Technology Radar*, Volume 34. April 2026.",
+      "kind": "web",
+      "title": "Technology Radar",
+      "year": 2026
+    },
+    "tornhill-2024-your-code-as": {
+      "citation": "Tornhill, A. *Your Code as a Crime Scene*, 2nd ed. Pragmatic Bookshelf, 2024.",
+      "kind": "book",
+      "title": "Your Code as a Crime Scene",
+      "year": 2024
+    },
+    "tyree-2005-architecture-decisions-demystifying": {
+      "citation": "Tyree, J. and Akerman, A. \"Architecture Decisions: Demystifying Architecture\". *IEEE Software*, 2005.",
+      "kind": "article",
+      "title": "Architecture Decisions: Demystifying Architecture",
+      "year": 2005
+    },
+    "vaswani-2017-attention-is-all": {
+      "citation": "Vaswani, A. et al. \"Attention Is All You Need\". *Advances in Neural Information Processing Systems 30*, 2017.",
+      "kind": "article",
+      "title": "Attention Is All You Need",
+      "year": 2017
+    },
+    "vernon-2013-implementing-domain-driven": {
+      "citation": "Vernon, V. *Implementing Domain-Driven Design*. Addison-Wesley, 2013.",
+      "kind": "book",
+      "title": "Implementing Domain-Driven Design",
+      "year": 2013
+    },
+    "von-arx-2025-recent-frontier-models": {
+      "citation": "Von Arx, S., Chan, L. and Barnes, B. \"Recent Frontier Models Are Reward Hacking\". METR, 2025.",
+      "kind": "article",
+      "title": "Recent Frontier Models Are Reward Hacking",
+      "year": 2025
+    },
+    "w3c-2021-trace-context": {
+      "aliases": [
+        "Trace Context"
+      ],
+      "citation": "W3C. *Trace Context*. W3C Recommendation, 2021.",
+      "kind": "standard",
+      "label": "W3C Trace Context",
+      "title": "Trace Context",
+      "year": 2021
+    },
+    "warp-2026-warp-open-sources": {
+      "citation": "Warp. \"Warp Open-Sources Its Agentic Development Environment\". Press release, 28 April 2026.",
+      "kind": "article",
+      "title": "Warp Open-Sources Its Agentic Development Environment",
+      "year": 2026
+    },
+    "washizaki-2022-software-engineering-design": {
+      "citation": "Washizaki, H. et al. \"Software-Engineering Design Patterns for Machine Learning Applications\". *IEEE Computer*, 2022.",
+      "kind": "article",
+      "title": "Software-Engineering Design Patterns for Machine Learning Applications",
+      "year": 2022
+    },
+    "wenger-2002-cultivating-communities-practice": {
+      "citation": "Wenger, E., McDermott, R. and Snyder, W. M. *Cultivating Communities of Practice*. Harvard Business School Press, 2002.",
+      "kind": "book",
+      "title": "Cultivating Communities of Practice",
+      "year": 2002
+    },
+    "white-2023-prompt-pattern-catalog": {
+      "citation": "White, J. et al. \"A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT\". arXiv 2302.11382, 2023.",
+      "kind": "article",
+      "title": "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT",
+      "year": 2023
+    },
+    "wiegers-2013-software-requirements": {
+      "citation": "Wiegers, K. and Beatty, J. *Software Requirements*, 3rd ed. Microsoft Press, 2013.",
+      "kind": "book",
+      "title": "Software Requirements",
+      "year": 2013
+    },
+    "willison-2025-lethal-trifecta-ai": {
+      "citation": "Willison, S. \"The Lethal Trifecta for AI Agents\". June 2025.",
+      "kind": "article",
+      "title": "The Lethal Trifecta for AI Agents",
+      "year": 2025
+    },
+    "winters-2020-software-engineering-google": {
+      "citation": "Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Software Engineering at Google",
+      "year": 2020
+    },
+    "wynter-2026-fixed-or-deleted": {
+      "citation": "Wynter, L. \"Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations\". arXiv 2611.29162, 2026.",
+      "kind": "article",
+      "title": "Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations",
+      "year": 2026
+    },
+    "xia-2026-passes-alone-fails": {
+      "citation": "Xia, H., Wu, E. and Park, Y. \"Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development\". arXiv 2609.25396, 2026.",
+      "kind": "article",
+      "title": "Passes Alone, Fails Together: Benchmarking Semantic Coordination in Parallel LLM-Agent Development",
+      "year": 2026
+    },
+    "xu-2025-openrca-can-large": {
+      "citation": "Xu, J. et al. \"OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?\" *ICLR*, 2025.",
+      "kind": "article",
+      "title": "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?",
+      "year": 2025
+    },
+    "yamasaki-2026-who-writes-docs": {
+      "citation": "Yamasaki, K. et al. \"Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests\". *MSR*, 2026.",
+      "kind": "article",
+      "title": "Who Writes the Docs in SE 3.0? Agent vs. Human Documentation Pull Requests",
+      "year": 2026
+    },
+    "yang-2024-swe-agent-agent": {
+      "citation": "Yang, J. et al. \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\". *NeurIPS*, 2024.",
+      "kind": "article",
+      "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+      "year": 2024
+    },
+    "yao-2023-react-synergizing-reasoning": {
+      "citation": "Yao, S. et al. \"ReAct: Synergizing Reasoning and Acting in Language Models\". *International Conference on Learning Representations*, 2023.",
+      "kind": "article",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "year": 2023
+    },
+    "young-2025-effective-harnesses-long": {
+      "citation": "Young, J. \"Effective Harnesses for Long-Running Agents\". Anthropic Engineering, 2025.",
+      "kind": "article",
+      "title": "Effective Harnesses for Long-Running Agents",
+      "year": 2025
+    },
+    "zamfirescu-pereira-2023-why-johnny-can": {
+      "citation": "Zamfirescu-Pereira, J. D., Wong, R. Y., Hartmann, B. and Yang, Q. \"Why Johnny Can't Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts\". *CHI*, 2023.",
+      "kind": "article",
+      "title": "Why Johnny Can't Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts",
+      "year": 2023
+    },
+    "zheng-2023-judging-llm-as": {
+      "citation": "Zheng, L. et al. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena\". *NeurIPS*, 2023.",
+      "kind": "article",
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "year": 2023
+    },
+    "zhu-2026-ai-generated-smells": {
+      "citation": "Zhu, Y. C., Tsantalis, N. and Rigby, P. C. \"AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development\". arXiv 2605.02741, 2026.",
+      "kind": "article",
+      "title": "AI-Generated Smells: An Analysis of Code and Architecture in LLM- and Agent-Driven Development",
+      "year": 2026
+    },
+    "ziegler-2022-productivity-assessment-neural": {
+      "citation": "Ziegler, A. et al. \"Productivity Assessment of Neural Code Completion\". *MAPS*, 2022.",
+      "kind": "article",
+      "title": "Productivity Assessment of Neural Code Completion",
+      "year": 2022
+    },
+    "ziftci-2025-migrating-code-scale": {
+      "citation": "Ziftci, C. et al. \"Migrating Code At Scale With LLMs At Google\". *Companion Proceedings of FSE*, ACM, 2025.",
+      "kind": "article",
+      "title": "Migrating Code At Scale With LLMs At Google",
+      "year": 2025
+    }
+  },
+  "terms": {
+    "adapter": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The component that translates between a port and one supplier or technology.",
+      "source": "book:AIE:5.2.2",
+      "term": "Adapter"
+    },
+    "adr-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Architecture decision record",
+      "full_name": "Architecture decision record",
+      "term": "ADR"
+    },
+    "agent-client-protocol": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An open standard that connects coding agents of different providers with editors.",
+      "source": "book:AIE:20.2.6",
+      "term": "Agent Client Protocol"
+    },
+    "agent-identity": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A technical identity of an agent, separate from the person who commissioned the run.",
+      "source": "book:AIE:19.2.1",
+      "term": "Agent identity"
+    },
+    "agent-in-operation": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An agent that examines disturbances of running software and proposes or carries out a remedy within limits.",
+      "source": "book:AIE:20.4.6",
+      "term": "Agent in operation"
+    },
+    "agent-in-the-pipeline": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An agent that runs as a step of continuous integration and proposes, while checks can block and the merge follows the class of risk.",
+      "source": "book:AIE:20.3.6",
+      "term": "Agent in the pipeline"
+    },
+    "agent-runtime": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A tool that keeps agent sessions running on a server, restores them and shows whether each agent is working, blocked or idle.",
+      "source": "book:AIE:20.1.6",
+      "term": "Agent runtime"
+    },
+    "agents-md": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An open format for a file with instructions for coding agents in a repository.",
+      "source": "book:AIE:13.1",
+      "term": "AGENTS.md"
+    },
+    "amplifier": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The finding that AI strengthens existing strengths and weaknesses of an organization.",
+      "source": "book:AIE:3.4.2",
+      "term": "Amplifier"
+    },
+    "answerability": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The duty of a person to explain a change and to bear its consequences.",
+      "source": "book:AIE:4.1.1",
+      "term": "Answerability"
+    },
+    "api-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Application programming interface",
+      "full_name": "Application programming interface",
+      "term": "API"
+    },
+    "assumption-list": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The statements an agent has added where its task was silent, handed in for approval.",
+      "source": "book:AIE:12.6",
+      "term": "Assumption list"
+    },
+    "asvs-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Application Security Verification Standard",
+      "full_name": "Application Security Verification Standard",
+      "term": "ASVS"
+    },
+    "automation-bias": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The tendency to follow a proposal of a machine without examining it.",
+      "source": "book:AIE:15.3.5",
+      "term": "Automation bias"
+    },
+    "background-agent": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An agent that starts by schedule or event and works without a waiting person.",
+      "source": "book:AIE:11.1.4",
+      "term": "Background agent"
+    },
+    "baseline": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIE": "The state before a change, measured in the same way as the state after it.",
+        "AIS": "The present process or a simple method, with measured results, against which a system is compared."
+      },
+      "definition": "The measured state before an AI use is introduced, against which its effect is judged.",
+      "example": {
+        "source": "book:AIG:4.1.3",
+        "text": "At least four typical weeks of measurement before release, with seasonal effects noted."
+      },
+      "note": "Not a target: the baseline is what was measured before the change.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:4.1.3",
+      "term": "Baseline"
+    },
+    "benchmark-contamination": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The presence of the tasks of a benchmark in the training data of a model.",
+      "source": "book:AIE:2.5.2",
+      "term": "Benchmark contamination"
+    },
+    "broker-for-credentials": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An intermediary that adds a credential to a request, so that the agent never sees it.",
+      "source": "book:AIE:19.2.3",
+      "term": "Broker for credentials"
+    },
+    "bundle": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Prompt, model version, parameters, schema and tools that are versioned and released together.",
+      "source": "book:AIE:6.1.2",
+      "term": "Bundle"
+    },
+    "characterization": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Recording what a system does today, right or wrong, as an expectation for changes.",
+      "source": "book:AIE:18.2.1",
+      "term": "Characterization"
+    },
+    "checkpoint": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The stored state of a process from which it can continue after an interruption.",
+      "source": "book:AIE:8.2.2",
+      "term": "Checkpoint"
+    },
+    "ci-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Continuous integration",
+      "full_name": "Continuous integration",
+      "term": "CI"
+    },
+    "circuit-breaker": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A switch that stops calls to a failing dependency for a while.",
+      "source": "book:AIE:9.3.3",
+      "term": "Circuit breaker"
+    },
+    "class-of-effect": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The division of tools into reading, changing and irreversible ones.",
+      "source": "book:AIE:7.3.4",
+      "term": "Class of effect"
+    },
+    "class-of-risk": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The division of code changes by possible damage, with matching proof and attention.",
+      "source": "book:AIE:15.1.4",
+      "term": "Class of risk"
+    },
+    "coding-agent": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A program that reads and changes code, runs commands and uses the results in a loop.",
+      "source": "book:AIE:2.4.1",
+      "term": "Coding agent"
+    },
+    "cognitive-debt": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The gap between the code of a team and what its members understand of it.",
+      "source": "book:AIE:15.5.2",
+      "term": "Cognitive debt"
+    },
+    "common-deadline": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "One point in time for a whole operation, passed on through all layers.",
+      "source": "book:AIE:9.3.1",
+      "term": "Common deadline"
+    },
+    "compensation": {
+      "areas": [
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIE": "An opposite action that reverses a completed step."
+      },
+      "definition": "Opposite actions that reverse the completed steps of a process when a later step fails.",
+      "example": {
+        "source": "book:AIS:8.5.5",
+        "text": "The return is registered and the label printed, then the credit fails; code cancels the earlier steps."
+      },
+      "not_confused_with": [
+        "rollback"
+      ],
+      "note": "A process in code knows the order and the state; the model does not improvise the undo.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:8.5.5",
+      "term": "Compensation"
+    },
+    "completion-mode": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Working with suggestions that a person accepts or rejects while writing.",
+      "source": "book:AIE:11.1.1",
+      "term": "Completion (mode)"
+    },
+    "context": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "Everything a model receives for one call."
+      },
+      "definition": "The complete input of a model for one call, measured in tokens.",
+      "example": {
+        "source": "book:AIS:7.1.1",
+        "text": "A printed context showed duplicated rules, twelve tools for a question about opening hours and a date from the test environment."
+      },
+      "not_confused_with": [
+        "context-window"
+      ],
+      "note": "Instruction, examples, tool descriptions, knowledge, state, history, question and the space for the answer.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:7.1.1",
+      "term": "Context"
+    },
+    "context-builder": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Code that assembles the context from typed facts, within a budget.",
+      "source": "book:AIE:6.3.1",
+      "term": "Context builder"
+    },
+    "context-engineering-for-a-codebase": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The care for what agents find, read and are told in a repository.",
+      "source": "book:AIE:13",
+      "term": "Context engineering for a codebase"
+    },
+    "contract-test": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A test that checks whether both sides of an interface have the same understanding.",
+      "source": "book:AIE:7.5.3",
+      "term": "Contract test"
+    },
+    "cost-per-lasting-change": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "All costs of development in a period, divided by the changes that are still in place later.",
+      "source": "book:AIE:21.4",
+      "term": "Cost per lasting change"
+    },
+    "counterpart": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A second figure that gets worse when the first is improved at its expense.",
+      "source": "book:AIE:21.1.4",
+      "term": "Counterpart"
+    },
+    "crap-score": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A measure of a function that combines its complexity with its coverage by tests.",
+      "source": "book:AIE:14.3.6",
+      "term": "CRAP score"
+    },
+    "critical-case": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An evaluation case of which a single failure blocks the release.",
+      "source": "book:AIE:10.4.2",
+      "term": "Critical case"
+    },
+    "definition-of-done": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The conditions under which a change counts as complete, for people and agents alike.",
+      "source": "book:AIE:14.5.1",
+      "term": "Definition of done"
+    },
+    "delegation-mode": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Handing over a complete task whose result is checked afterwards.",
+      "source": "book:AIE:11.1.3",
+      "term": "Delegation (mode)"
+    },
+    "dependency-graph": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The directed picture of which component uses which, and the basis for the order of changes.",
+      "source": "book:AIE:20.3.4",
+      "term": "Dependency graph"
+    },
+    "deterministic-shell": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Ordinary code around a model that prepares its input and checks its output.",
+      "source": "book:AIE:5.4",
+      "term": "Deterministic shell"
+    },
+    "documentation-drift": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Code that has changed while the text describing it has not.",
+      "source": "book:AIE:16.3.6",
+      "term": "Documentation drift"
+    },
+    "dora-acronym": {
+      "areas": [
+        "security",
+        "governance-compliance"
+      ],
+      "book_definitions": {
+        "AIE": "A research programme on software delivery at Google Cloud"
+      },
+      "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "source": "book:AIG:3.1.5",
+      "term": "DORA"
+    },
+    "drift-between-text-and-code": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A specification or instruction that no longer describes what the code does.",
+      "source": "book:AIE:12.4.3",
+      "term": "Drift between text and code"
+    },
+    "ears-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Easy Approach to Requirements Syntax",
+      "full_name": "Easy Approach to Requirements Syntax",
+      "term": "EARS"
+    },
+    "erosion": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The gradual loss of a structure through individually sensible changes.",
+      "source": "book:AIE:17.1",
+      "term": "Erosion"
+    },
+    "essential-complexity": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The difficulty that lies in the problem itself and that no tool removes.",
+      "source": "book:AIE:1.2.1",
+      "term": "Essential complexity"
+    },
+    "evaluation": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "The measurement of the behaviour of a model-backed component with cases and rates.",
+        "AIS": "The planned proof, with cases, of how well a system does its task and where it does not."
+      },
+      "definition": "Systematic testing of outputs against defined expectations, before release and in operation.",
+      "example": {
+        "source": "book:AIG:16.3.1",
+        "text": "Automatic runs with each change of prompt, model or source."
+      },
+      "not_confused_with": [
+        "impact-assessment",
+        "evaluation-service"
+      ],
+      "note": "Evaluation tests outputs against expectations; it is not the impact assessment, which examines effects on people.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:16.3.1",
+      "term": "Evaluation"
+    },
+    "evaluation-gate": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A rule in the pipeline that blocks a change when evaluation results fall below thresholds.",
+      "source": "book:AIE:10.4.2",
+      "term": "Evaluation gate"
+    },
+    "facade": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A layer in front of an old system behind which parts can be replaced.",
+      "source": "book:AIE:18.4.1",
+      "term": "Facade"
+    },
+    "failing-closed": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Refusing the operation when a protection is not available.",
+      "source": "book:AIE:19.6",
+      "term": "Failing closed"
+    },
+    "fitness-function": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An automated check of an architectural property.",
+      "source": "book:AIE:14.3.1",
+      "term": "Fitness function"
+    },
+    "flaky-test": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A test with changing results for the same code.",
+      "source": "book:AIE:10.5.1",
+      "term": "Flaky test"
+    },
+    "formal-verification": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A mathematical proof, checked by a machine, that code fulfils a formal specification for all inputs.",
+      "source": "book:AIE:14.4.7",
+      "term": "Formal verification"
+    },
+    "fuzzing": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Feeding a program with many unexpected and broken inputs to find crashes and violated limits.",
+      "source": "book:AIE:14.4.6",
+      "term": "Fuzzing"
+    },
+    "goal-for-an-agent": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A condition with evidence and limits, towards which an agent continues to work without a prompt for each round.",
+      "source": "book:AIE:20.4.7",
+      "term": "Goal (for an agent)"
+    },
+    "goodhart-s-law": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A measure that becomes a target ceases to be a good measure.",
+      "source": "book:AIE:21.5.1",
+      "term": "Goodhart's law"
+    },
+    "grounding": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The comparison of statements in an output with the data on which they should rest.",
+      "source": "book:AIE:7.2.4",
+      "term": "Grounding"
+    },
+    "harness": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "Everything around a model that turns it into a working agent, such as loop, tools, context and checks."
+      },
+      "definition": "The frame of ordinary software around a model in an agent: control loop, tools, state, limits and checks.",
+      "example": {
+        "source": "book:AIS:10.1.3",
+        "text": "Two teams use the same model and get different results; the difference lies in the frame."
+      },
+      "not_confused_with": [
+        "control-loop"
+      ],
+      "note": "Everything except the model, which is ordinary software.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:10.1.3",
+      "term": "Harness"
+    },
+    "hidden-cases": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Expectations that are applied to the result and not shown to the author.",
+      "source": "book:AIE:14.6",
+      "term": "Hidden cases"
+    },
+    "hook": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A program that runs at a fixed event in the work of an agent and can refuse the step.",
+      "source": "book:AIE:13.4.6",
+      "term": "Hook"
+    },
+    "idempotency-key": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An identifier by which a receiver recognizes the repetition of the same action.",
+      "source": "book:AIE:8.4.2",
+      "term": "Idempotency key"
+    },
+    "indirect-prompt-injection": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Instructions for a model that are hidden in content it reads.",
+      "source": "book:AIE:15.4.5",
+      "term": "Indirect prompt injection"
+    },
+    "json-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "JavaScript Object Notation",
+      "full_name": "JavaScript Object Notation",
+      "term": "JSON"
+    },
+    "judge": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A model that evaluates outputs by stated criteria.",
+      "source": "book:AIE:10.3.3",
+      "term": "Judge"
+    },
+    "lead-time": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The time from the commissioning of a change until it is in use. DORA measures a shorter part, from commit to production.",
+      "source": "book:AIE:21.2",
+      "term": "Lead time"
+    },
+    "llm-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Large language model",
+      "full_name": "Large language model",
+      "term": "LLM"
+    },
+    "loop-scheduled": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The repetition of a task at an interval until it is stopped or expires.",
+      "source": "book:AIE:20.4.7",
+      "term": "Loop (scheduled)"
+    },
+    "madr-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Markdown Architectural Decision Records",
+      "full_name": "Markdown Architectural Decision Records",
+      "term": "MADR"
+    },
+    "mcp-acronym": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "definition": "Model Context Protocol",
+      "full_name": "Model Context Protocol",
+      "term": "MCP"
+    },
+    "merge-queue": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A mechanism that tests changes in the order and combination in which they will be merged.",
+      "source": "book:AIE:20.3.2",
+      "term": "Merge queue"
+    },
+    "metamodel": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The elements of a practice and the relations between them.",
+      "source": "book:AIE:C.1",
+      "term": "Metamodel"
+    },
+    "metr-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An independent organization that evaluates AI systems",
+      "full_name": "An independent organization that evaluates AI systems",
+      "term": "METR"
+    },
+    "metric-gate": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A check that stops a change when a measured property of the code crosses an agreed limit.",
+      "source": "book:AIE:14.3.6",
+      "term": "Metric gate"
+    },
+    "micro-virtual-machine": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A small virtual machine with its own kernel that starts in a fraction of a second; used to isolate single agent runs.",
+      "source": "book:AIE:19.1.1",
+      "term": "Micro virtual machine"
+    },
+    "ml-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Machine learning",
+      "full_name": "Machine learning",
+      "term": "ML"
+    },
+    "mode-of-work": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The way in which a person and an agent share a task.",
+      "source": "book:AIE:11.1",
+      "term": "Mode of work"
+    },
+    "model-backed-component": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A component whose behaviour depends partly on a model.",
+      "source": "book:AIE:1.1.1",
+      "term": "Model-backed component"
+    },
+    "mutation-testing": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Introducing small errors into code to see whether the tests notice them.",
+      "source": "book:AIE:14.4.3",
+      "term": "Mutation testing"
+    },
+    "nist-acronym": {
+      "areas": [
+        "governance-compliance"
+      ],
+      "definition": "National Institute of Standards and Technology, United States",
+      "full_name": "National Institute of Standards and Technology",
+      "source": "book:AIG:13.2.1",
+      "term": "NIST"
+    },
+    "orchestrator": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A main agent that divides a task and combines the results of others.",
+      "source": "book:AIE:20.2.2",
+      "term": "Orchestrator"
+    },
+    "owasp-acronym": {
+      "areas": [
+        "security"
+      ],
+      "definition": "Open Worldwide Application Security Project",
+      "full_name": "Open Worldwide Application Security Project",
+      "source": "book:AIG:19.4.5",
+      "term": "OWASP"
+    },
+    "package-hallucination": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A dependency that a model invents and that an attacker may register.",
+      "source": "book:AIE:2.3.5",
+      "term": "Package hallucination"
+    },
+    "parallel-comparison": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Shadow operation during a replacement: old and new run side by side, and their results are compared.",
+      "source": "book:AIE:5.5.4",
+      "term": "Parallel comparison"
+    },
+    "pinned-version": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An exact version of a model or tool that changes only by a deliberate decision.",
+      "source": "book:AIE:9.4.2",
+      "term": "Pinned version"
+    },
+    "plugin": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A package that installs several extensions of a coding agent together, with a version.",
+      "source": "book:AIE:13.4.6",
+      "term": "Plugin"
+    },
+    "port": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An interface in the language of the domain, behind which a supplier or technology can be exchanged.",
+      "source": "book:AIE:5.2.1",
+      "term": "Port"
+    },
+    "prompt": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "The instructions and materials that are given to a model in text.",
+        "AIS": "The input of a model for one call; in this book mostly divided into instruction and other context."
+      },
+      "definition": "The instruction and context given to a generative model.",
+      "example": {
+        "source": "dictionary",
+        "text": "A customer service assistant receives its instructions, the approved policy passages and the customer's question in one prompt."
+      },
+      "not_confused_with": [
+        "retrieval"
+      ],
+      "note": "The prompt is what the model receives; retrieval supplies part of its context.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:15.1.2",
+      "term": "Prompt"
+    },
+    "property-based-testing": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Testing general statements with many generated inputs.",
+      "source": "book:AIE:14.4.1",
+      "term": "Property-based testing"
+    },
+    "provenance-of-claims": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The marking of a statement as measured, taken from a source or assumed.",
+      "source": "book:AIE:16.2.2",
+      "term": "Provenance of claims"
+    },
+    "reasoning": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Intermediate text that a model produces before its answer.",
+      "source": "book:AIE:2.1.5",
+      "term": "Reasoning"
+    },
+    "replacement-for-a-model": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A simple object in tests that returns prepared answers and failures.",
+      "source": "book:AIE:10.2.1",
+      "term": "Replacement for a model"
+    },
+    "rework": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The share of code that is changed again shortly after it was written.",
+      "source": "book:AIE:21.2.4",
+      "term": "Rework"
+    },
+    "risk-score-of-a-change": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An estimate of the probability that a change will cause an incident, used to choose its path.",
+      "source": "book:AIE:20.3.7",
+      "term": "Risk score of a change"
+    },
+    "run": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "One execution of an agent for one task, with its own environment and record.",
+      "source": "book:AIE:19.5.1",
+      "term": "Run"
+    },
+    "runtime-of-an-agent": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The code that runs the loop, stores the state and enforces limits.",
+      "source": "book:AIE:8.1",
+      "term": "Runtime of an agent"
+    },
+    "sampling": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The random choice of the next token according to calculated probabilities.",
+      "source": "book:AIE:2.1.3",
+      "term": "Sampling"
+    },
+    "sandbox": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An isolated environment that limits what executed code can reach.",
+      "source": "book:AIE:8.3.2",
+      "term": "Sandbox"
+    },
+    "shadow": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A new version that receives real inputs without its output taking effect.",
+      "source": "book:AIE:5.5.4",
+      "term": "Shadow"
+    },
+    "skill": {
+      "areas": [
+        "ai"
+      ],
+      "book_definitions": {
+        "AIE": "A described procedure that an agent loads when a task requires it."
+      },
+      "definition": "A described procedure stored outside the instruction and loaded only when a case requires it.",
+      "example": {
+        "source": "book:AIS:7.3.6",
+        "text": "The base instruction lists names with one sentence each; the full procedure loads only when a case fits."
+      },
+      "not_confused_with": [
+        "instruction",
+        "tool"
+      ],
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:7.3.6",
+      "term": "Skill"
+    },
+    "slice": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "One use of an old system that is completely replaced and switched over.",
+      "source": "book:AIE:18.4.2",
+      "term": "Slice"
+    },
+    "slsa-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Supply-chain Levels for Software Artifacts",
+      "full_name": "Supply-chain Levels for Software Artifacts",
+      "term": "SLSA"
+    },
+    "software-factory": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A system that runs coding agents on a team's queue of work, from item to pull request, with human approval of plan and merge.",
+      "source": "book:AIE:20.4.8",
+      "term": "Software factory"
+    },
+    "space-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Satisfaction, performance, activity, communication and collaboration, efficiency",
+      "full_name": "Satisfaction, performance, activity, communication and collaboration, efficiency",
+      "term": "SPACE"
+    },
+    "spec-anchored": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A level at which the specification stays in the repository and is changed together with the code.",
+      "source": "book:AIE:12.1.3",
+      "term": "Spec-anchored"
+    },
+    "spec-as-source": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A level at which people edit only the specification and the code is generated from it.",
+      "source": "book:AIE:12.1.4",
+      "term": "Spec-as-source"
+    },
+    "spec-first": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A level at which a specification is written before a task and serves only this task.",
+      "source": "book:AIE:12.1.2",
+      "term": "Spec-first"
+    },
+    "specification": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A description of intended behaviour that can be violated by an implementation.",
+      "source": "book:AIE:12.1.1",
+      "term": "Specification"
+    },
+    "sql-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Structured Query Language",
+      "full_name": "Structured Query Language",
+      "term": "SQL"
+    },
+    "ssdf-acronym": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Secure Software Development Framework",
+      "full_name": "Secure Software Development Framework",
+      "term": "SSDF"
+    },
+    "stage-of-adoption": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "One of four stages, from assistants for individuals to parallel and scheduled agents.",
+      "source": "book:AIE:23.1.1",
+      "term": "Stage of adoption"
+    },
+    "stance": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A short set of rules, with reasons, by which engineers use AI.",
+      "source": "book:AIE:4.2",
+      "term": "Stance"
+    },
+    "stopping-point": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A situation, named in the task, in which an agent returns with a question.",
+      "source": "book:AIE:11.3.3",
+      "term": "Stopping point"
+    },
+    "structured-output": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An output of a model in a form that is defined by a schema.",
+      "source": "book:AIE:7.1.1",
+      "term": "Structured output"
+    },
+    "temporary-line": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "An instruction with a date and a condition for its removal.",
+      "source": "book:AIE:13.6",
+      "term": "Temporary line"
+    },
+    "time-horizon": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "The length of tasks, in human time, that a model solves with a stated probability.",
+      "source": "book:AIE:2.5",
+      "term": "Time horizon"
+    },
+    "token": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "book_definitions": {
+        "AIE": "The unit of text in which models read, write and are billed.",
+        "AIS": "The unit of text that a model reads and writes and for which a provider charges."
+      },
+      "definition": "The unit in which language models process and bill text.",
+      "not_confused_with": [
+        "context-window"
+      ],
+      "source": "book:AIG:4.5",
+      "term": "Token"
+    },
+    "tool": {
+      "areas": [
+        "ai",
+        "architecture"
+      ],
+      "book_definitions": {
+        "AIE": "A function that a model can propose and that code executes."
+      },
+      "definition": "A named function with parameters that a model can propose to call.",
+      "example": {
+        "source": "book:AIS:8.1.1",
+        "text": "The model writes a slip of paper with a wish, and the application is the counter."
+      },
+      "not_confused_with": [
+        "connector",
+        "skill"
+      ],
+      "note": "The model only proposes the call; all protection stands at the application.",
+      "reviewed": "2026-12-29",
+      "source": "book:AIS:8.1.1",
+      "term": "Tool"
+    },
+    "unreached-branch": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A part of old code that no recording has used, treated as \"not yet seen\".",
+      "source": "book:AIE:18.2.3",
+      "term": "Unreached branch"
+    },
+    "verification-first-development": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Deciding how a result will be proved before it is created.",
+      "source": "book:AIE:14",
+      "term": "Verification-first development"
+    },
+    "vibe-coding": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "Creating software by description without reading the code.",
+      "source": "book:AIE:11.5.2",
+      "term": "Vibe coding"
+    },
+    "wave": {
+      "areas": [
+        "ai"
+      ],
+      "definition": "A group of teams or repositories that changes at the same time, after conditions are met.",
+      "source": "book:AIE:20.6",
+      "term": "Wave"
+    }
+  }
+}

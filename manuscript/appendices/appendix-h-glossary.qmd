@@ -12,7 +12,8 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 
 ## H.1 Terms
 
-| Term | Meaning | See |
+<!-- library:glossary terms -->
+| Term | Meaning | Defined in |
 | :--- | :--- | :--- |
 | Adapter | The component that translates between a port and one supplier or technology. | 5.2.2 |
 | Agent Client Protocol | An open standard that connects coding agents of different providers with editors. | 20.2.6 |
@@ -122,8 +123,11 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 
 : Terms used in this handbook
 
+<!-- /library -->
+
 ## H.2 Acronyms
 
+<!-- library:glossary acronyms -->
 | Acronym | Meaning | See |
 | :--- | :--- | :--- |
 | ADR | Architecture decision record | 16.2 |
@@ -146,3 +150,5 @@ above all for agents, harnesses and skills. Ask for the meaning before you compa
 | SSDF | Secure Software Development Framework | 4.8 |
 
 : Acronyms used in this handbook
+
+<!-- /library -->

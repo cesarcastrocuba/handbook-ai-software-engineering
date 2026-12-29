@@ -684,6 +684,7 @@ there are more than two, the build is red.
 
 ## 9.8 Further Reading
 
+<!-- library:further-reading ch09 -->
 - Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley,
   2021.
 - Bass, L., Lu, Q., Weber, I. and Zhu, L. *Engineering AI Systems: Architecture and DevOps
@@ -693,9 +694,12 @@ there are more than two, the build is red.
 - Brooker, M. "Timeouts, Retries, and Backoff with Jitter". Amazon Builders' Library.
 - Chen, L., Zaharia, M. and Zou, J. "FrugalGPT: How to Use Large Language Models While Reducing Cost
   and Improving Performance". arXiv 2305.05176, 2023.
-- Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?" *Harvard Data
-  Science Review*, 2024.
-- OpenTelemetry. *Semantic Conventions for Generative AI*. Development status, 2026.
-- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly Media, 2026.
+- Chen, L., Zaharia, M. and Zou, J. "How Is ChatGPT's Behavior Changing over Time?". arXiv
+  2307.09009, 2023.
+- OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing
+  Foundation, in development.
+- Beyer, B. et al. *Site Reliability Engineering*, 2nd ed. O'Reilly, 2026.
 - Beyer, B. et al. *The Site Reliability Workbook*. O'Reilly Media, 2018.
-- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly Media, 2026.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
+
+<!-- /library -->
