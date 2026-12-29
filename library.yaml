@@ -322,7 +322,7 @@ glossary:
         evaluation-gate: 10.4.2
         facade: 18.4.1
         failing-closed: '19.6'
-        fitness-function: 14.3.1
+        architecture-fitness-function: 14.3.1
         flaky-test: 10.5.1
         formal-verification: 14.4.7
         fuzzing: 14.4.6
@@ -334,7 +334,7 @@ glossary:
         hook: 13.4.6
         idempotency-key: 8.4.2
         indirect-prompt-injection: 15.4.5, 19.4.3
-        judge: 10.3.3
+        model-judge: 10.3.3
         lead-time: '21.2'
         loop-scheduled: 20.4.7
         merge-queue: 20.3.2
@@ -361,7 +361,7 @@ glossary:
         runtime-of-an-agent: '8.1'
         sampling: 2.1.3
         sandbox: 8.3.2, 19.1.1
-        shadow: 5.5.4
+        shadow-operation: 5.5.4
         skill: '13.4'
         slice: 18.4.2
         software-factory: 20.4.8
