@@ -64,8 +64,9 @@ then not look after it. The nine missing people did not only type.
 **What it includes.** It works for new products without a history, with good checks and people who
 master the entire breadth. It becomes risky with old systems, high damage and rotating on-call
 service. A minimum remains: at least two people for every area, enough for holidays, illness and
-nights. In the checkout, no team was made smaller in the end (Section 3.6). They took over work that
-had been lying around for years.
+nights. In the checkout, seven of 38 positions were cut after a misread study (Section 3.6). All
+seven were restored later, but two people had already left. In the end no team was smaller, and the
+teams took over work that had been lying around for years.
 
 **Why it is needed.** The famous team of one person with 50 agents exists. It has no holidays, no
 contradiction and no successor.
@@ -188,11 +189,11 @@ against each other.
 
 **What it includes.** Boundaries, contracts, data flows, failure cases, trade-offs, as in Chapter
 16. It becomes important earlier in a career, because even beginners now commission larger parts. It
-    is trained by proposals of one's own before asking, by records and by looking back at decisions.
-    Books help, and consequences help more.
+is trained by proposals of one's own before asking, by records and by looking back at decisions.
+Books help, and consequences help more.
 
 **Why it is needed.** Whoever wrote ten classes a week used to feel bad design in their own fingers.
-Whoever has a hundred written feels nothing. The feedback must now be sought.
+Whoever has a hundred classes generated feels nothing. The feedback must now be sought.
 
 ### 22.2.4 Operating and Finding Causes
 
@@ -285,11 +286,13 @@ from reading a solution.
 experiment published in 2026. With AI help, they scored 50% on average in the subsequent test and
 67% without. Those who used the help for questions and explanations did well. Those who had the
 solution written did not. Prather and colleagues observed in 2024 that struggling students using
-such tools considered themselves better than they were. The conclusion is not a ban but an order:
-first yourself, then the help.
+such tools considered themselves better than they were. The opposite side is measured as well. In
+three field experiments, Cui and colleagues found the largest output gains among junior and recently
+hired developers. High output and low understanding can therefore arrive together in the same
+person. The conclusion is not a ban but an order: first yourself, then the help.
 
-**Why it is needed.** One does not become strong by watching a machine lift weights. The result,
-however, is that the weight is on top.
+**Why it is needed.** One does not become strong by watching a machine lift weights. The weight
+still ends up on top, so the result looks the same.
 
 ### 22.3.3 Suitable Tasks
 
@@ -440,7 +443,7 @@ One day per half-year on which everybody works without it. The findings are regu
 deployment that only the agent knows, or a query that nobody can write any more.
 
 **Why it is needed.** Failures come together. The incident that takes the shop down can also take
-down the access to the model. Then, 38 people sit in front of code that they own.
+down the access to the model. Then the 38 checkout engineers sit in front of code that they own.
 
 **Example.** The platform team held its first day without agents on a Wednesday in March. By ten
 o'clock, there was a list of nine things that nobody knew by heart. By noon, somebody had discovered
@@ -625,7 +628,7 @@ campaign, 10,000 had been reached for the first time. One line was changed. At a
 the orders were flowing again. 6,100 deliveries were late, at a cost of 38,000 euros.
 
 There was no error in the module in the narrower sense. It did what was written in it. In the
-review, the team did not ask why the agent had proposed four wrong causes. They asked why nobody had
+review, the team did not ask why the agent had made four wrong proposals. They asked why nobody had
 been able to see that they were wrong. Since then, a module goes into operation only when two people
 can explain it, and one of them must not have commissioned it. Within a month, there is an exercise
 with an artificial failure. The new colleague with the question about the number led the first one.

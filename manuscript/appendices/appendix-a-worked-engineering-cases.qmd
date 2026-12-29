@@ -12,8 +12,9 @@ All figures are illustrative. They describe a fictitious company and are not ben
 ## A.1 The Reference Organization
 
 **Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the
-companion trilogies. It sells through about 180 own stores, a web shop, a mobile app and a
-marketplace, and it works in nine countries. 320 engineers build and operate its software.
+companion trilogies. It sells through about 220 stores (180 own and 40 from an acquired chain), a
+web shop, a mobile app and a marketplace, and it works in nine countries. It has about 7,200
+employees, and 320 engineers build and operate its software.
 
 **The checkout.** Most cases take place here. 38 engineers in five teams look after 40 repositories.
 They deliver about 340 pull requests a week. The Order service publishes events that 31 repositories

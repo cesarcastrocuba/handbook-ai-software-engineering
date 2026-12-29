@@ -274,8 +274,8 @@ Examples, not recommendations; names and offers change, so check the provider's 
 The tools differ in how long the text lives. Spec Kit and Kiro mostly produce a specification for a
 change: it guides the work and loses value afterwards, the first level of Section 12.1.5. OpenSpec
 keeps the specifications of the system and merges each finished change into them, which is closer
-to a specification kept alongside the code. Tessl aims furthest and treats the specification as the
-source, with generated code that nobody edits. BMad Method sits above them and assigns the stages to
+to a specification kept alongside the code. Tessl aims furthest: it keeps specifications as the main
+artifact and is exploring spec-as-source, with generated code marked as derived. BMad Method sits above them and assigns the stages to
 agent roles such as analyst, architect and developer. Böckeler, who compared three of these tools,
 found that the term covers quite different practices. The choice follows the level the team has
 chosen, the agents it already uses and how much text it is willing to read at each gate (Section
@@ -644,7 +644,7 @@ Decide whether a feature is specified.
 
 ## 12.6 Worked Example — Specifying Click and Collect Changes {#sec-specifying-click-collect}
 
-**Context and constraints.** Customers can order online and collect in one of 180 stores. This was
+**Context and constraints.** Customers can order online and collect in one of 220 stores. This was
 to become possible on the same day, within two hours. The ordering, fulfilment and storefront teams
 were involved, together with the store organization. A first attempt a year earlier had failed:
 three teams had built three interpretations of "available". The feature was to be ready in eight
