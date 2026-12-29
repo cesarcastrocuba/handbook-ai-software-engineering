@@ -24,7 +24,7 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Write down what cannot be learned from the code and what differs from custom.
 
-Context engineering for codebases. Write down what cannot be learned from the code and what differs
+Context engineering for code bases. Write down what cannot be learned from the code and what differs
 from custom.
 
 ## 2. The chapter at a glance
@@ -67,8 +67,8 @@ chapter review has more questions, each naming the section that answers it.
 - screen: Worked example: an agents.md that works @example | Practice: flashcards, quiz, mind map,
   infographic @practice | *Study this chapter @study
 
-To see it applied, the worked example shrinks an instruction file of eleven hundred lines to seventy
-four, turning past mistakes into checks. Then practice the chapter with its flashcards, quiz, mind
+To see it applied, the worked example shrinks a very long instruction file to less than a hundred
+lines, turning past mistakes into checks. Then practice the chapter with its flashcards, quiz, mind
 map and infographic, in Study this chapter.
 
 ## 5. Closing

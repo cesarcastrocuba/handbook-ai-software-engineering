@@ -65,9 +65,9 @@ origin. The chapter review has more questions, each naming the section that answ
 - screen: Worked example: deciding the pricing cache @example | Practice: flashcards, quiz, mind
   map, infographic @practice | *Study this chapter @study
 
-To see it applied, the worked example decides on a shared pricing cache before the summer sale,
-recorded on one page. Then practice the chapter with its flashcards, quiz, mind map and infographic,
-in Study this chapter.
+To see it applied, the worked example decides, before the summer sale, on one shared memory layer
+for prices, recorded on one page. Then practice the chapter with its flashcards, quiz, mind map and
+infographic, in Study this chapter.
 
 ## 5. Closing
 
