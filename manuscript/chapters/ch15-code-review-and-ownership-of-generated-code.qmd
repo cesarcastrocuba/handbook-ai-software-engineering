@@ -32,7 +32,7 @@ can explain it, and when somebody answers for it afterwards.
 
 ## 15.1 Review at Agent Speed {#sec-review-agent-speed}
 
-More code arrives, and the day has remained the same length. This section deals with the quantity. Figure 15.1 shows that the queue shrinks at its entrance and not at its exit.
+More code arrives, and the day has remained the same length. This section deals with the quantity. Figure 15.1 shows that changes are limited at the entrance by size, evidence and machine checks, and then sorted by risk into three review paths.
 
 ![Figure 15.1 — The queue shrinks at its entrance and not at its exit](../../assets/diagrams/rendered/ch15-review-flow.png){#fig-15-1 width="100%"}
 
@@ -138,7 +138,7 @@ Choose the first measure against a growing queue.
 ## 15.2 What Reviewers Must Check {#sec-what-reviewers-check}
 
 A person's attention is the most expensive check. This section spends it on questions that only
-people answer well. Figure 15.2 shows that the person begins with the intention, and the lines come last.
+people answer well. Figure 15.2 shows the reviewer's four questions before the lines, and that style, types and known weaknesses are left to machines.
 
 ![Figure 15.2 — The person begins with the intention, and the lines come last](../../assets/diagrams/rendered/ch15-reviewers.png){#fig-15-2 width="100%"}
 
@@ -242,7 +242,7 @@ Decide how deeply a change is read.
 ## 15.3 Automated and AI-Assisted Review {#sec-automated-review}
 
 Machines can read before people do. This section describes what they are good at and when they
-become noise. Figure 15.3 shows the order of checks: machine first, person second, and the machine must earn its place.
+become noise. Figure 15.3 shows deterministic checks blocking first, an agent reviewer adding few findings with evidence, and the share of its findings that led to a change as its measure.
 
 ![Figure 15.3 — Machine first, person second, and the machine must earn its place](../../assets/diagrams/rendered/ch15-automated.png){#fig-15-3 width="100%"}
 
@@ -356,7 +356,7 @@ Generated code has typical weaknesses. {SSD:10} of the *Secure Software Delivery
 section selects what a reviewer must know.
 
 At system level, the *AI Systems Architecture Handbook* covers containing prompt injection by
-separating reading and acting in {AIS:16.2}. Figure 15.4 shows that the dangerous places are few, and they can be named.
+separating reading and acting in {AIS:16.2}. Figure 15.4 shows the four dangerous places in a generated change, where the scanner blocks and a person looks.
 
 ![Figure 15.4 — The dangerous places are few, and they can be named](../../assets/diagrams/rendered/ch15-security.png){#fig-15-4 width="100%"}
 
@@ -464,7 +464,7 @@ Decide about a new dependency that an agent proposes.
 ## 15.5 Ownership and Comprehension {#sec-ownership-comprehension}
 
 Code is not finished when it is merged. Somebody will have to understand it at three in the morning.
-This section asks who. Figure 15.5 shows that understanding is a stock that is used up and must be replenished.
+This section asks who. Figure 15.5 shows generated code using up the team's shared understanding, and the explaining, reading and small rewrites that replenish it.
 
 ![Figure 15.5 — Understanding is a stock that is used up and must be replenished](../../assets/diagrams/rendered/ch15-ownership.png){#fig-15-5 width="100%"}
 
@@ -600,7 +600,7 @@ request. Raising is always allowed, lowering only with a second person.
 
 : Risk classes of changes and their review
 
-Figure 15.6 shows that the rule was fulfilled at every step, and nobody had read the change.
+Figure 15.6 shows a change of 1,900 lines approved in four minutes with a nine-day-old package inside, and the correction that blocks both.
 
 ![Figure 15.6 — The rule was fulfilled at every step, and nobody had read the change](../../assets/diagrams/rendered/ch15-four-minutes.png){#fig-15-6 width="100%"}
 

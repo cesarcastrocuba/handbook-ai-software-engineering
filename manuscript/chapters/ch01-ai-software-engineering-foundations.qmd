@@ -34,7 +34,7 @@ clear boundaries, executable checks, small steps and a person who answers for th
 The word "AI" hides two kinds of work. This section separates them and shows where they meet.
 
 At system level, the *AI Systems Architecture Handbook* covers the system around the model and its
-five kinds of parts in {AIS:1.1}. Figure 1.1 shows that models in the product and agents in the process meet in one repository.
+five kinds of parts in {AIS:1.1}. Figure 1.1 shows that the two kinds of change meet in one repository, where models make behaviour vary and agents make the volume of code grow.
 
 ![Figure 1.1 — Models in the product and agents in the process meet in one repository](../../assets/diagrams/rendered/ch01-two-subjects.png){#fig-1-1 width="100%"}
 
@@ -158,7 +158,7 @@ Decide how to organize the rules for both subjects.
 ## 1.2 What Stays the Same {#sec-what-stays-the-same}
 
 Every new tool has been announced as the end of programming. This section names the parts of the
-craft that have survived so far, and why they will survive this one. Figure 1.2 shows that the essential work remains when writing becomes cheap.
+craft that have survived so far, and why they will survive this one. Figure 1.2 shows that writing code is now the cheap step, while understanding, design and the proof that the code works remain with the team.
 
 ![Figure 1.2 — The essential work remains when writing becomes cheap](../../assets/diagrams/rendered/ch01-constant.png){#fig-1-2 width="100%"}
 
@@ -272,7 +272,7 @@ Decide where to invest the time that agents save.
 ## 1.3 What Changes {#sec-what-changes}
 
 Much stays, and some things are truly different. This section names five shifts and what follows
-from each of them. Figure 1.3 shows five shifts and the practice that answers each of them.
+from each of them. Figure 1.3 shows each of the five shifts paired with the practice that answers it, such as a limit on size for cheap writing.
 
 ![Figure 1.3 — Five shifts and the practice that answers each of them](../../assets/diagrams/rendered/ch01-shifts.png){#fig-1-3 width="100%"}
 
@@ -384,7 +384,7 @@ Decide how to react to a new ability of a tool.
 ## 1.4 The AI Software Lifecycle {#sec-ai-software-lifecycle}
 
 A change passes through stages, from a wish to operation. This section shows what the two subjects
-add to each stage. Figure 1.4 shows one life cycle, with checks that do not come from the author.
+add to each stage. Figure 1.4 shows one life cycle for code, prompts and models, in which the checks are independent of the author and operation returns new cases.
 
 ![Figure 1.4 — One life cycle, with checks that do not come from the author](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-4 width="100%"}
 
@@ -546,7 +546,7 @@ Choose where to place the most effort in verification.
 ## 1.5 Roles of Engineer and Architect {#sec-roles-of-engineer-and-architect}
 
 When agents write, people do something else. This section describes what this is for the roles in a
-team. Figure 1.5 shows that people decide and answer, agents execute within limits.
+team. Figure 1.5 shows the people who decide and answer for the change, and the agent that only makes proposals within the limits they set.
 
 ![Figure 1.5 — People decide and answer, agents execute within limits](../../assets/diagrams/rendered/ch01-roles.png){#fig-1-5 width="100%"}
 
@@ -686,7 +686,7 @@ and invoices completed the picture.
 
 : Use of AI in the checkout teams: expected and found
 
-Figure 1.6 shows the map of the five teams, and the contributor that was not on it.
+Figure 1.6 shows that the map of the five teams listed every automatic contributor except the payment team's night job, which had made 214 commits in 17 repositories.
 
 ![Figure 1.6 — The map of the five teams, and the contributor that was not on it](../../assets/diagrams/rendered/ch01-retailer-map.png){#fig-1-6 width="100%"}
 

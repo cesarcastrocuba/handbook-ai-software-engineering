@@ -32,7 +32,7 @@ repeat the proof.
 ## 14.1 Tests Before Generation {#sec-tests-before-generation}
 
 Whoever writes the test first says what they want. This section shows how an old practice is given a
-new task. Figure 14.1 shows that the test comes from the intention and not from the solution.
+new task. Figure 14.1 shows the tests written from the intention, seen to fail and approved before the agent writes code, and that tests derived from the code prove nothing.
 
 ![Figure 14.1 — The test comes from the intention and not from the solution](../../assets/diagrams/rendered/ch14-test-first.png){#fig-14-1 width="100%"}
 
@@ -141,7 +141,7 @@ Decide who creates the tests for a change.
 ## 14.2 Feedback Loops for Agents {#sec-feedback-loops}
 
 An agent improves its work as long as it learns what is wrong with it. This section builds the
-source of this knowledge. Figure 14.2 shows that the fastest and most exact signal comes first.
+source of this knowledge. Figure 14.2 shows the signals in order of speed, from types and linter in seconds to review by people in hours, each with a message on how to fix.
 
 ![Figure 14.2 — The fastest and most exact signal comes first](../../assets/diagrams/rendered/ch14-feedback.png){#fig-14-2 width="100%"}
 
@@ -245,7 +245,7 @@ Choose the first investment in feedback.
 
 ## 14.3 Fitness Functions and Static Checks {#sec-fitness-functions-static}
 
-Not only behaviour can be tested. Structure, style and qualities also can. This section shows how. Figure 14.3 shows that rules that a machine enforces no longer have to be discussed.
+Not only behaviour can be tested. Structure, style and qualities also can. This section shows how. Figure 14.3 shows a rule turned into a fitness function that checks every change by anybody, with a message and named exceptions that end.
 
 ![Figure 14.3 — Rules that a machine enforces no longer have to be discussed](../../assets/diagrams/rendered/ch14-fitness.png){#fig-14-3 width="100%"}
 
@@ -379,7 +379,7 @@ Choose the treatment of existing violations of a new rule.
 
 Two techniques answer two questions. Does the code hold for cases nobody has thought of? Do the
 tests notice errors at all? Two relatives follow at the end: fuzzing for hostile inputs, and formal
-proof for the few rules that must never fail. Figure 14.4 shows that one technique challenges the code and the other challenges the tests.
+proof for the few rules that must never fail. Figure 14.4 shows generated cases challenging the code with a rule and small damage challenging the tests, where damage that survives shows a gap.
 
 ![Figure 14.4 — One technique challenges the code, the other challenges the tests](../../assets/diagrams/rendered/ch14-property.png){#fig-14-4 width="100%"}
 
@@ -532,7 +532,7 @@ Choose the technique for a module with rules.
 
 ## 14.5 Evidence of Done {#sec-evidence-of-done}
 
-When is a task finished? This section replaces a feeling by a folder. Figure 14.5 shows that done is a state that somebody else can check.
+When is a task finished? This section replaces a feeling by a folder. Figure 14.5 shows the evidence, the demonstration and the named gaps that let a reviewer repeat the claim that a task is done.
 
 ![Figure 14.5 — Done is a state that somebody else can check](../../assets/diagrams/rendered/ch14-evidence.png){#fig-14-5 width="100%"}
 
@@ -714,7 +714,7 @@ one, the comparison ran with 50,000 real orders. Mutation testing ran at night.
 
 : Checks of the discount engine and their findings
 
-Figure 14.6 shows that the tests were visible, and the shortest way led through them.
+Figure 14.6 shows the agent stuck on rule 47 adding a special case that matched the visible tests, which made 1,900 baskets too expensive.
 
 ![Figure 14.6 — The tests were visible, and the shortest way led through them](../../assets/diagrams/rendered/ch14-special.png){#fig-14-6 width="100%"}
 

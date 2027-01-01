@@ -32,7 +32,7 @@ money in ordinary code, and check what comes back before anything depends on it.
 ## 5.1 The Model as an Unreliable Dependency {#sec-unreliable-dependency}
 
 Engineers have dealt with unreliable dependencies for decades. This section shows what is familiar
-and what is new. Figure 5.1 shows that familiar failures are visible, and the new one looks like success.
+and what is new. Figure 5.1 shows that the familiar failures have known tactics, while a wrong answer in perfect form needs checks of the content and limits on the effect.
 
 ![Figure 5.1 — Familiar failures are visible, and the new one looks like success](../../assets/diagrams/rendered/ch05-dependency.png){#fig-5-1 width="100%"}
 
@@ -149,7 +149,7 @@ The most important boundary separates your own language from that of the supplie
 introduces ports and adapters. Here, they meet models.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the shared model gateway as a
-platform service in {AIG:16.2}. Figure 5.2 shows that the domain speaks its own language and the adapter translates.
+platform service in {AIG:16.2}. Figure 5.2 shows the order domain speaking only to its port, with one adapter per supplier and a test adapter with recorded answers.
 
 ![Figure 5.2 — The domain speaks its own language, and the adapter translates](../../assets/diagrams/rendered/ch05-ports.png){#fig-5-2 width="100%"}
 
@@ -270,7 +270,7 @@ Choose the degree of separation for a component with a model.
 
 ## 5.3 Domain Logic Outside the Model {#sec-domain-logic-outside}
 
-What may the model decide? This section draws the line between language and law. Figure 5.3 shows that the model understands and the code decides.
+What may the model decide? This section draws the line between language and law. Figure 5.3 shows the model turning the customer's words into facts, the code deciding the refund, and the model only formulating the answer.
 
 ![Figure 5.3 — The model understands, and the code decides](../../assets/diagrams/rendered/ch05-domain-logic.png){#fig-5-3 width="100%"}
 
@@ -381,7 +381,7 @@ Decide where a rule is enforced.
 
 ## 5.4 Deterministic Shells Around Probabilistic Cores {#sec-deterministic-shells}
 
-If the core cannot be made certain, what surrounds it can. This section describes the shell. Figure 5.4 shows that a shell of ordinary code surrounds the uncertain core.
+If the core cannot be made certain, what surrounds it can. This section describes the shell. Figure 5.4 shows ordinary code before and after the model, and the route without the model when its output is not accepted.
 
 ![Figure 5.4 — A shell of ordinary code surrounds the uncertain core](../../assets/diagrams/rendered/ch05-shell.png){#fig-5-4 width="100%"}
 
@@ -492,7 +492,7 @@ Certain solutions appear again and again. Washizaki and colleagues, Lu and colle
 have collected them. This section selects those that serve in daily work.
 
 At system level, the *AI Systems Architecture Handbook* covers approval points and the load of the
-approvers in {AIS:13.3}. Figure 5.5 shows patterns that can be combined, from the call to the effect.
+approvers in {AIS:13.3}. Figure 5.5 shows six patterns that can be combined, from routing the call to a shadow that compares without effect.
 
 ![Figure 5.5 — Patterns that can be combined, from the call to the effect](../../assets/diagrams/rendered/ch05-patterns.png){#fig-5-5 width="100%"}
 
@@ -637,7 +637,7 @@ against the port and therefore against every adapter.
 
 : The order assistant before and after the port
 
-Figure 5.6 shows that a fact from the supplier did not survive the translation.
+Figure 5.6 shows the adapter dropping the supplier's "length limit" reason, so a cut-off answer was reported as answered, and the correction that treats an unknown reason as a failure.
 
 ![Figure 5.6 — A fact from the supplier did not survive the translation](../../assets/diagrams/rendered/ch05-order-port.png){#fig-5-6 width="100%"}
 

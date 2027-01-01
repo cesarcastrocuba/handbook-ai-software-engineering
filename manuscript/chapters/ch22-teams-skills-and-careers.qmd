@@ -35,7 +35,7 @@ If building becomes cheaper, the reasons for the size of teams change. This sect
 remain.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the home of each AI capability
-and its skills in {AIG:3.5}. Figure 22.1 shows that agents raise what a team can build, not what it can carry.
+and its skills in {AIG:3.5}. Figure 22.1 shows building becoming much faster while understanding and operating hardly do, which limits the size of the area one team can carry.
 
 ![Figure 22.1 — Agents raise what a team can build, not what it can carry](../../assets/diagrams/rendered/ch22-teams.png){#fig-22-1 width="100%"}
 
@@ -146,7 +146,7 @@ Decide on the area of a team whose output has increased.
 If writing loses importance, something else gains it. This section names what counts.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers roles and competencies for AI
-across the enterprise in {AIG:8.1}. Figure 22.2 shows that the skills around the code gain weight while the foundation remains.
+across the enterprise in {AIG:8.1}. Figure 22.2 shows the foundation of programming, data and systems staying in place while the five skills around the code gain weight.
 
 ![Figure 22.2 — The skills around the code gain weight, and the foundation remains](../../assets/diagrams/rendered/ch22-skills.png){#fig-22-2 width="100%"}
 
@@ -253,7 +253,7 @@ Decide what is trained first.
 Beginners were taught through simple tasks. Agents now do these. This section finds a new way.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers AI literacy programmes by role
-in {AIG:8.2}. Figure 22.3 shows that learning needs effort first, then help, then an explanation.
+in {AIG:8.2}. Figure 22.3 shows the order of learning: an own attempt first, then the agent as tutor, then explaining to a person, then a little more responsibility.
 
 ![Figure 22.3 — Learning needs effort first, then help, then an explanation](../../assets/diagrams/rendered/ch22-juniors.png){#fig-22-3 width="100%"}
 
@@ -366,7 +366,7 @@ Decide on the use of agents while learning.
 Those who can do something can also forget it. This section keeps skills alive.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers task and job redesign and the
-protection of skills in {AIG:8.3}. Figure 22.4 shows that what is only needed rarely must be practised on purpose.
+protection of skills in {AIG:8.3}. Figure 22.4 shows the loop in which a reliable agent lets a rare skill fade unnoticed, and the scheduled exercise that keeps it alive.
 
 ![Figure 22.4 — What is only needed rarely must be practised on purpose](../../assets/diagrams/rendered/ch22-skill-loss.png){#fig-22-4 width="100%"}
 
@@ -469,7 +469,7 @@ Decide how a skill is preserved.
 
 ## 22.5 Hiring and Career Paths {#sec-hiring-careers}
 
-Job descriptions, interviews and career levels come from a different time. This section renews them. Figure 22.5 shows that what is tested should be what will be needed.
+Job descriptions, interviews and career levels come from a different time. This section renews them. Figure 22.5 shows interviews with and without an agent, and levels set by responsibility and judgement, both derived from the work of the next two years.
 
 ![Figure 22.5 — What is tested should be what will be needed](../../assets/diagrams/rendered/ch22-careers.png){#fig-22-5 width="100%"}
 
@@ -603,7 +603,7 @@ learning area. Accompanying counts in the appraisal.
 
 : Measures of growth before and after two quarters
 
-Figure 22.6 shows that the module had an owner in the list and nobody who had read it.
+Figure 22.6 shows a module that nobody had read, an agent that named three wrong causes at night, and the correction of two names and an exercise per module.
 
 ![Figure 22.6 — The module had an owner in the list and nobody who had read it](../../assets/diagrams/rendered/ch22-night-call.png){#fig-22-6 width="100%"}
 

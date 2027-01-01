@@ -31,7 +31,7 @@ finding, and somebody must learn of it.
 ## 7.1 Schemas for Model Output {#sec-schemas-output}
 
 A schema says which form an answer must have. It also says, less obviously, what the model may think
-of. Figure 7.1 shows that the schema fixes the form and the content remains to be checked.
+of. Figure 7.1 shows that a schema guarantees the fields, types and permitted values, while whether a value is true still has to be checked in code.
 
 ![Figure 7.1 — The schema fixes the form, and the content remains to be checked](../../assets/diagrams/rendered/ch07-schema.png){#fig-7-1 width="100%"}
 
@@ -153,7 +153,7 @@ Choose the way to structured data.
 
 ## 7.2 Validation and Repair {#sec-validation-repair}
 
-A valid object is not yet a correct one. This section describes the steps between them. Figure 7.2 shows four checks, of which only one kind of error may be repaired automatically.
+A valid object is not yet a correct one. This section describes the steps between them. Figure 7.2 shows the four checks in order, and that only an incomplete or invalid structure is sent back once, while wrong values or broken rules are rejected.
 
 ![Figure 7.2 — Four checks, and only one kind of error may be repaired automatically](../../assets/diagrams/rendered/ch07-validation.png){#fig-7-2 width="100%"}
 
@@ -266,7 +266,7 @@ A tool gives the model an ability. Its description is a user interface for a use
 complains.
 
 At system level, the *AI Systems Architecture Handbook* covers tools as system interfaces and their
-scope in {AIS:8.1}. Figure 7.3 shows that a good tool is cut to a task and tells the model what to do next.
+scope in {AIS:8.1}. Figure 7.3 shows a tool cut to one task, whose code checks rights, rules and idempotency and whose result tells the model the next step or explains the error.
 
 ![Figure 7.3 — A good tool is cut to a task and tells the model what to do next](../../assets/diagrams/rendered/ch07-tools.png){#fig-7-3 width="100%"}
 
@@ -384,7 +384,7 @@ with building a server for the [Model Context Protocol]{source=agentic-ai-founda
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the interoperability standards
 for agents in {AIG:19.4}. At system level, the *AI Systems Architecture Handbook* covers what the
-Model Context Protocol provides and when it is not needed in {AIS:8.2}. Figure 7.4 shows one server with many clients, and rights that are checked behind it.
+Model Context Protocol provides and when it is not needed in {AIS:8.2}. Figure 7.4 shows three clients of one server, and that identity, rights and limits are checked behind the server, with the coding agent only reading.
 
 ![Figure 7.4 — One server, many clients, and rights that are checked behind it](../../assets/diagrams/rendered/ch07-mcp.png){#fig-7-4 width="100%"}
 
@@ -496,7 +496,7 @@ Decide how tools are offered to an application.
 ## 7.5 Versioning Tool Contracts {#sec-versioning-tool-contracts}
 
 A tool has a caller that does not compile. Changes that are harmless elsewhere can alter its
-behaviour. Figure 7.5 shows that what counts as a change is wider than for ordinary interfaces.
+behaviour. Figure 7.5 shows that even a changed description or a new value counts as a change for a model, and what each kind of change requires.
 
 ![Figure 7.5 — What counts as a change is wider than for ordinary interfaces](../../assets/diagrams/rendered/ch07-versioning.png){#fig-7-5 width="100%"}
 
@@ -635,7 +635,7 @@ translated into sentences for the model. Changes carry a key against double exec
 
 : Order tools with their class and limit
 
-Figure 7.6 shows that a helpful function turned a new state into a false promise.
+Figure 7.6 shows the validation "repairing" the unknown state PARTIALLY_SHIPPED into SHIPPED, the false promise to the customer, and the correction that keeps unknown values unknown.
 
 ![Figure 7.6 — A helpful function turned a new state into a false promise](../../assets/diagrams/rendered/ch07-enum-repair.png){#fig-7-6 width="100%"}
 

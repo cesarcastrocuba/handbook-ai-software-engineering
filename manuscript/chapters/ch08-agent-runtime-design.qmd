@@ -33,7 +33,7 @@ next release.
 This section writes the loop down and gives each part a clear task.
 
 At system level, the *AI Systems Architecture Handbook* covers the agent control loop and how it
-ends in {AIS:10.2}. Figure 8.1 shows that the runtime owns the loop and calls the model within it.
+ends in {AIS:10.2}. Figure 8.1 shows the runtime owning the loop and checking every proposed step before a tool executes it, with three ways for the loop to end.
 
 ![Figure 8.1 — The runtime owns the loop, and the model is called within it](../../assets/diagrams/rendered/ch08-loop.png){#fig-8-1 width="100%"}
 
@@ -180,7 +180,7 @@ Choose the form of control.
 Processes are interrupted: by releases, failures, and by people who go to bed. This section ensures
 that they continue correctly.
 
-At system level, the *AI Systems Architecture Handbook* covers session and task state in {AIS:12.2}. Figure 8.2 shows that the history is stored, and the working state can be computed from it.
+At system level, the *AI Systems Architecture Handbook* covers session and task state in {AIS:12.2}. Figure 8.2 shows that the stored steps are the record, that the working state and the context are computed from them, and that a new process continues from a checkpoint.
 
 ![Figure 8.2 — The history is stored, and the working state can be computed from it](../../assets/diagrams/rendered/ch08-state.png){#fig-8-2 width="100%"}
 
@@ -293,7 +293,7 @@ What an agent cannot do does not have to be forbidden. This section reduces abil
 necessary.
 
 At system level, the *AI Systems Architecture Handbook* covers autonomy levels per action and limits
-outside the model in {AIS:10.4}. Figure 8.3 shows that permissions are the intersection of three sets.
+outside the model in {AIS:10.4}. Figure 8.3 shows that a step is permitted only inside the rights of the user, the rights of the agent and the tools allowed in the current state, and that it runs in a sandbox.
 
 ![Figure 8.3 — Permissions are the intersection of three sets](../../assets/diagrams/rendered/ch08-sandbox.png){#fig-8-3 width="100%"}
 
@@ -409,7 +409,7 @@ A step can fail in a way that leaves open whether it took place. This section de
 unpleasant middle.
 
 At system level, the *AI Systems Architecture Handbook* covers timeouts, idempotency and
-compensation between systems in {AIS:8.5}. Figure 8.4 shows that a key makes repetition harmless.
+compensation between systems in {AIS:8.5}. Figure 8.4 shows that the intention is stored with a key before the call, so a repetition after a lost answer still leads to one refund.
 
 ![Figure 8.4 — A key makes repetition harmless](../../assets/diagrams/rendered/ch08-idempotency.png){#fig-8-4 width="100%"}
 
@@ -524,7 +524,7 @@ Every loop needs an end that does not depend on the insight of its participant. 
 it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the mandate, limits and
-approvals of an agent in {AIG:19.3}. Figure 8.5 shows that several limits work together, and each has its own reaction.
+approvals of an agent in {AIG:19.3}. Figure 8.5 shows four limits watching one process, and that each ends it in order with a summary, the state and the next place to continue.
 
 ![Figure 8.5 — Several limits work together, and each has its own reaction](../../assets/diagrams/rendered/ch08-budget.png){#fig-8-5 width="100%"}
 
@@ -663,7 +663,7 @@ the warehouse, a small layer keeps the keys.
 
 : The order agent's runtime before and after
 
-Figure 8.6 shows that after a release, a renamed field looked like a missing confirmation.
+Figure 8.6 shows how the renamed field was read as missing and defaulted to false, asking 380 customers again and registering 41 returns twice.
 
 ![Figure 8.6 — After a release, a renamed field looked like a missing confirmation](../../assets/diagrams/rendered/ch08-resume.png){#fig-8-6 width="100%"}
 

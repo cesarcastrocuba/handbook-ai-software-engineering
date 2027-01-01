@@ -32,7 +32,7 @@ found out by measuring and by asking people.
 ## 18.1 Understanding Legacy Code with Agents {#sec-understanding-legacy-code}
 
 An old system is a document whose authors cannot be asked any more. This section uses agents as
-readers. Figure 18.1 shows that three sources together show what an old system really does.
+readers. Figure 18.1 shows code, operation and people each telling a different part of what an old system does, and that the rules keep their evidence.
 
 ![Figure 18.1 — Three sources together show what an old system really does](../../assets/diagrams/rendered/ch18-understanding.png){#fig-18-1 width="100%"}
 
@@ -138,7 +138,7 @@ Choose the depth of understanding before a change.
 
 ## 18.2 Characterization Tests and Safety Nets {#sec-characterization-tests}
 
-Old code rarely has tests. This section creates a net before anything is moved. Figure 18.2 shows that recorded behaviour becomes the reference for the new version.
+Old code rarely has tests. This section creates a net before anything is moved. Figure 18.2 shows masked real requests replayed against old and new versions, and each difference classed as an error, a wanted change or unknown.
 
 ![Figure 18.2 — Recorded behaviour becomes the reference for the new version](../../assets/diagrams/rendered/ch18-characterization.png){#fig-18-2 width="100%"}
 
@@ -241,7 +241,7 @@ Choose the source of the expected results.
 
 ## 18.3 Batch Migrations {#sec-batch-migrations}
 
-Many modernizations consist of the same small change at many places. This section organizes them. Figure 18.3 shows the order of work: a few by hand, then a rule, then many with checks.
+Many modernizations consist of the same small change at many places. This section organizes them. Figure 18.3 shows the order of a large migration: ten by hand, then an instruction and checks, then growing batches with a sample read by a person.
 
 ![Figure 18.3 — A few by hand, then a rule, then many with checks](../../assets/diagrams/rendered/ch18-batch.png){#fig-18-3 width="100%"}
 
@@ -346,7 +346,7 @@ Choose the means for a mass change.
 
 ## 18.4 Incremental Replacement {#sec-incremental-replacement}
 
-Large systems are not replaced on a single weekend. This section describes the path in steps. Figure 18.4 shows that the new grows beside the old until the old is empty.
+Large systems are not replaced on a single weekend. This section describes the path in steps. Figure 18.4 shows a facade with a switch sending callers to the old or the new module, with a comparison between them for a full year.
 
 ![Figure 18.4 — The new grows beside the old until the old is empty](../../assets/diagrams/rendered/ch18-incremental.png){#fig-18-4 width="100%"}
 
@@ -451,7 +451,7 @@ Choose the way for a part of the old system.
 
 ## 18.5 Economics and Limits {#sec-legacy-economics-limits}
 
-Agents shift the calculation. This section shows in which direction and how far. Figure 18.5 shows that writing becomes cheap, and knowing and proving become the main effort.
+Agents shift the calculation. This section shows in which direction and how far. Figure 18.5 shows the shift in effort, from writing more than half of it to less than a sixth, with people who know the business as the new bottleneck.
 
 ![Figure 18.5 — Writing becomes cheap, and knowing and proving become the main effort](../../assets/diagrams/rendered/ch18-economics.png){#fig-18-5 width="100%"}
 
@@ -575,7 +575,7 @@ and rejected. The peak season from November to January was not to be touched.
 **Outcome.** The two experts were released for half of their time. In six weeks, agents drew up a
 map and extracted 412 rules, of which the department confirmed 298, corrected 61 and deleted 53.
 Real requests were recorded for ten weeks, from January to March, and 14,000 cases were chosen. The
-eight slices went live between May and October. Figure 18.6 shows that code that was not reached in ten weeks was considered dead.
+eight slices went live between May and October. Figure 18.6 shows 19 branches never reached from January to March being left out as dead, and one of them, the limit per customer, being needed on the last Friday in November.
 
 ![Figure 18.6 — Code that was not reached in ten weeks was considered dead](../../assets/diagrams/rendered/ch18-black-friday.png){#fig-18-6 width="100%"}
 

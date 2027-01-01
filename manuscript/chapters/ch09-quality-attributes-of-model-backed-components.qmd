@@ -34,7 +34,7 @@ The time a user waits consists of parts, and the model is only one of them. This
 time apart.
 
 At system level, the *AI Systems Architecture Handbook* covers streaming, caching and batching in
-the system in {AIS:17.2}. Figure 9.1 shows that the waiting time is a sum, and each part has its own tactic.
+the system in {AIS:17.2}. Figure 9.1 shows the waiting time as a sum of parts, with the facts loaded in parallel and the first word shown before the remaining text.
 
 ![Figure 9.1 — The waiting time is a sum, and each part has its own tactic](../../assets/diagrams/rendered/ch09-latency.png){#fig-9-1 width="100%"}
 
@@ -146,7 +146,7 @@ Each call has a price, and it is decided in the code. This section shows where.
 At system level, the *AI Systems Architecture Handbook* covers the order of the levers for cost in
 {AIS:18.3}.
 
-Figure 9.2 shows that cost arises in the design and the bill only reports it.
+Figure 9.2 shows that the number of calls, the input and output per call and the price decide the cost per solved concern, which is then compared with its value.
 
 ![Figure 9.2 — Cost arises in the design, and the bill only reports it](../../assets/diagrams/rendered/ch09-cost.png){#fig-9-2 width="100%"}
 
@@ -258,7 +258,7 @@ At system level, the *AI Systems Architecture Handbook* covers the safe state, l
 and the stop switch in {AIS:15.4}. It also covers provider failure and the second model in
 {AIS:19.2} of the *AI Systems Architecture Handbook*.
 
-Figure 9.3 shows that one place decides on retries, and every way out ends in something useful.
+Figure 9.3 shows one guard that owns timeout, retry and circuit breaker, and the way out through a second model or no model at all.
 
 ![Figure 9.3 — One place decides on retries, and every way out ends in something useful](../../assets/diagrams/rendered/ch09-availability.png){#fig-9-3 width="100%"}
 
@@ -370,7 +370,7 @@ Models change faster than any other dependency. This section makes change a rout
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the multi-provider strategy of
 the platform in {AIG:16.4}. At system level, the *AI Systems Architecture Handbook* covers replacing
-the model of a running system in {AIS:23.1}. Figure 9.4 shows that a change of model is a release with its own evidence.
+the model of a running system in {AIS:23.1}. Figure 9.4 shows a change of model handled as a release: all cases evaluated, the prompt adjusted, a shadow and a small share, and the old bundle ready.
 
 ![Figure 9.4 — A change of model is a release with its own evidence](../../assets/diagrams/rendered/ch09-model-change.png){#fig-9-4 width="100%"}
 
@@ -482,7 +482,7 @@ What the code does not record cannot be asked later. This section defines what b
 call.
 
 At system level, the *AI Systems Architecture Handbook* covers traces, their fields and traces of
-agents in {AIS:21.1}. Figure 9.5 shows that one trace connects the user's question with every call and its version.
+agents in {AIS:21.1}. Figure 9.5 shows one trace identity joining the question, the loaded facts, the model call with its bundle and the reaction of the user.
 
 ![Figure 9.5 — One trace connects the user's question with every call and its version](../../assets/diagrams/rendered/ch09-observability.png){#fig-9-5 width="100%"}
 
@@ -619,7 +619,7 @@ tactics and one place in the code.
 
 : Quality goals of the order assistant with tactic and place
 
-Figure 9.6 shows that three careful layers turned one question into twenty-seven calls.
+Figure 9.6 shows how three layers with three attempts each turned one question into 27 calls that used up the quota, and the correction to one place with one retry.
 
 ![Figure 9.6 — Three careful layers turned one question into twenty-seven calls](../../assets/diagrams/rendered/ch09-retry-storm.png){#fig-9-6 width="100%"}
 

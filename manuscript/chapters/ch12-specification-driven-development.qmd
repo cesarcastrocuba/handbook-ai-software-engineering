@@ -31,7 +31,7 @@ method where misunderstanding is expensive.
 
 ## 12.1 The Specification as Source {#sec-specification-as-source}
 
-What role does the text play once the code exists? This section distinguishes three answers. Figure 12.1 shows that three levels differ in how long the text remains important.
+What role does the text play once the code exists? This section distinguishes three answers. Figure 12.1 shows the three levels of specification by how long the text stays important, from the merge to replacing the code.
 
 ![Figure 12.1 — Three levels differ in how long the text remains important](../../assets/diagrams/rendered/ch12-spec-levels.png){#fig-12-1 width="100%"}
 
@@ -156,7 +156,7 @@ Choose the level for a part of the system.
 ## 12.2 From Specification to Plan and Tasks {#sec-spec-to-plan}
 
 Between the desired behaviour and the first line of code, there are decisions. This section makes
-them visible. Figure 12.2 shows that each step has its own question, and a person answers at every gate.
+them visible. Figure 12.2 shows the three steps of specification, plan and tasks, each with its own question and a gate where a person approves.
 
 ![Figure 12.2 — Each step has its own question, and a person answers at every gate](../../assets/diagrams/rendered/ch12-spec-plan.png){#fig-12-2 width="100%"}
 
@@ -313,7 +313,7 @@ A good specification for agents is a good specification. The errors of a bad one
 faster. This section describes the craft.
 
 At system level, the *AI Systems Architecture Handbook* covers requirements for behaviour, quality
-scenarios and limits that must hold in {AIS:2.3}. Figure 12.3 shows that rules need examples, and gaps need a name.
+scenarios and limits that must hold in {AIS:2.3}. Figure 12.3 shows that each rule comes with examples and values, that what is not included is named, and that open questions have an owner.
 
 ![Figure 12.3 — Rules need examples, and gaps need a name](../../assets/diagrams/rendered/ch12-writing-spec.png){#fig-12-3 width="100%"}
 
@@ -429,7 +429,7 @@ Choose the form of the rules.
 ## 12.4 Keeping Specification and Code Aligned {#sec-spec-code-aligned}
 
 As soon as text and code exist side by side, they begin to drift apart. This section slows this
-down. Figure 12.4 shows that tests hold text and code together.
+down. Figure 12.4 shows the check that every rule has a test and every test a rule, which keeps text and code together.
 
 ![Figure 12.4 — Tests hold text and code together](../../assets/diagrams/rendered/ch12-aligned.png){#fig-12-4 width="100%"}
 
@@ -538,7 +538,7 @@ Decide how drift is found.
 ## 12.5 Limits of the Method {#sec-limits-of-method}
 
 Every method has areas in which it does harm. This section names them, so that it survives where it
-helps. Figure 12.5 shows that the method pays where misunderstanding is expensive.
+helps. Figure 12.5 shows the two questions that decide between a specification, a prototype first, or a ticket with tests.
 
 ![Figure 12.5 — The method pays where misunderstanding is expensive](../../assets/diagrams/rendered/ch12-limits.png){#fig-12-5 width="100%"}
 
@@ -677,7 +677,7 @@ were half a page each. The 17 tasks were connected with rules and tests.
 
 : Parts of the click and collect specification
 
-Figure 12.6 shows that the gap in the text was filled with a sensible-looking assumption.
+Figure 12.6 shows that the unmentioned regional holidays were filled by the assumption "no entry means regular hours", which led to 190 orders for 23 closed stores.
 
 ![Figure 12.6 — The gap in the text was filled with a sensible-looking assumption](../../assets/diagrams/rendered/ch12-silence.png){#fig-12-6 width="100%"}
 

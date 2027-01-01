@@ -33,7 +33,7 @@ agents do so that a person can reconstruct it later.
 ## 19.1 Agent Environments and Sandboxes {#sec-agent-environments}
 
 An agent executes commands, among them wrong ones. This section creates a place where this does no
-harm. Figure 19.1 shows that the environment is disposable, and only the pull request survives.
+harm. Figure 19.1 shows a fresh environment for each task with a list of permitted hosts, and that only the pull request and the log remain after it is deleted.
 
 ![Figure 19.1 — The environment is disposable, and only the pull request survives](../../assets/diagrams/rendered/ch19-sandbox.png){#fig-19-1 width="100%"}
 
@@ -168,7 +168,7 @@ Choose the place where agents run.
 
 ## 19.2 Credentials and Permissions for Coding Agents {#sec-agent-credentials}
 
-Whatever an agent may do, it will do at some point. This section allocates rights. Figure 19.2 shows that the secret stays outside, and the agent receives only the effect.
+Whatever an agent may do, it will do at some point. This section allocates rights. Figure 19.2 shows a broker that checks the run, repository and action before it uses the secret on the agent's behalf, and that there is no way from the environment to production.
 
 ![Figure 19.2 — The secret stays outside, and the agent receives only the effect](../../assets/diagrams/rendered/ch19-credentials.png){#fig-19-2 width="100%"}
 
@@ -274,7 +274,7 @@ Choose how an agent receives a permission.
 
 ## 19.3 Tools and Internal Knowledge {#sec-tools-internal-knowledge}
 
-General tools know everything except your company. This section connects them. Figure 19.3 shows that a few central connections replace many private ones.
+General tools know everything except your company. This section connects them. Figure 19.3 shows the agents of all teams reaching tools, services, decisions, logs and issues through a few central catalogues instead of private connections.
 
 ![Figure 19.3 — A few central connections replace many private ones](../../assets/diagrams/rendered/ch19-internal-tools.png){#fig-19-3 width="100%"}
 
@@ -381,7 +381,7 @@ Decide on a new connection for agents.
 
 ## 19.4 Supply Chain Controls for Agents {#sec-supply-chain-agents}
 
-Agents install software, and they decide in seconds. This section protects the way in. Figure 19.4 shows that everything an agent brings in passes one gate.
+Agents install software, and they decide in seconds. This section protects the way in. Figure 19.4 shows every package passing the internal register, which checks that it is known, old enough and licensed, and refuses with an alternative.
 
 ![Figure 19.4 — Everything an agent brings in passes one gate](../../assets/diagrams/rendered/ch19-supply.png){#fig-19-4 width="100%"}
 
@@ -487,7 +487,7 @@ Decide on a package that an agent requests.
 
 ## 19.5 Observability and Cost of Coding Agents {#sec-observing-coding-agents}
 
-Whoever operates agents must know what they do. This section measures runs, costs and anomalies. Figure 19.5 shows that one record per run connects task, actions, cost and result.
+Whoever operates agents must know what they do. This section measures runs, costs and anomalies. Figure 19.5 shows one record per run joining the task, the commands and hosts, the cost and the result, which feeds learning, planning and alarms.
 
 ![Figure 19.5 — One record per run connects task, actions, cost and result](../../assets/diagrams/rendered/ch19-observing.png){#fig-19-5 width="100%"}
 
@@ -606,7 +606,7 @@ three people.
 **Outcome.** The environments came from a provider, in the company's own cloud account. The team
 built the broker, the image for each type of repository, the network list, the record and the
 catalogue. The move took place in groups of eight repositories, starting with the volunteers. Local
-work remained possible for interactive tasks, with the same image. Figure 19.6 shows that a fallback for convenience bypassed every control for eleven days.
+work remained possible for interactive tasks, with the same image. Figure 19.6 shows the fallback to the public register that let a two-day-old package with a script send a token for nine repositories, and the correction that fails closed.
 
 ![Figure 19.6 — A fallback for convenience bypassed every control for eleven days](../../assets/diagrams/rendered/ch19-proxy-fallback.png){#fig-19-6 width="100%"}
 
