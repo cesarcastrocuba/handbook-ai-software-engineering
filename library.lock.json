@@ -1,5 +1,5 @@
 {
-  "commit": "e8ab29da9aa766bd7542722acb6bc158b6d56f29",
+  "commit": "292ee6563286f2dd514fc7897a277ad9c60f18ed",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
@@ -1186,7 +1186,8 @@
     },
     "configuration-synchronizers": {
       "citation": "Configuration synchronizers, from their documentation: Ruler, Rulesync, skills (Vercel Labs).",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "conventional-commits-conventional-commits-specification": {
       "citation": "Conventional Commits. *Conventional Commits Specification*, version 1.0.0.",
@@ -1276,7 +1277,8 @@
     },
     "editors": {
       "citation": "Editors, agents and cloud agents, from their documentation: Aider, Amp, Anthropic Claude Code (terminal and web), Cline, Codex CLI and Codex cloud (OpenAI), Continue, Cursor (editor, CLI, background agents), Devin (Cognition), Factory, Gemini CLI, Google Antigravity and Antigravity CLI, Google Jules, GitHub Copilot (editor extensions, CLI, cloud agent), Goose, Harness Cosmos, JetBrains AI Assistant and Junie, Kiro and Kiro CLI, Mastra Factory, OpenCode, OpenHands, Paperclip, Roo Code, Warp and Warp Factories, Windsurf, Zed.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "ericsson-1993-role-deliberate-practice": {
       "citation": "Ericsson, K. A., Krampe, R. T. and Tesch-Römer, C. \"The Role of Deliberate Practice in the Acquisition of Expert Performance\". *Psychological Review*, 1993.",
@@ -1338,8 +1340,9 @@
       "year": 2024
     },
     "evaluation-tools": {
-      "citation": "Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix, Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluation service, Inspect (UK AI Security Institute), LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights & Biases Weave.",
-      "kind": "documentation"
+      "citation": "Evaluation tools, from their documentation: Amazon Bedrock Evaluations, Arize Phoenix, Braintrust, DeepEval, Gemini Enterprise Agent Platform evaluations (formerly Gen AI evaluation service), Inspect (UK AI Security Institute), LangSmith, Langfuse, Microsoft Foundry evaluations, MLflow, OpenAI Evals, promptfoo, Ragas, Weights & Biases Weave.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "evans-2003-domain-driven-design": {
       "citation": "Evans, E. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley, 2003.",
@@ -1486,6 +1489,7 @@
     "herdr-herdr-documentation": {
       "citation": "Herdr. *Herdr Documentation*. herdr.dev.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Herdr Documentation"
     },
     "hong-2024-metagpt-meta-programming": {
@@ -1611,7 +1615,8 @@
     },
     "isolation": {
       "citation": "Isolation and terminals, from their documentation: Daytona, Development Containers specification, Docker and Docker Sandboxes, E2B, Firecracker, GitHub Codespaces, gVisor, Herdr, Kata Containers, Modal Sandboxes, Podman, tmux, Zellij.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "jia-2011-analysis-survey-development": {
       "citation": "Jia, Y. and Harman, M. \"An Analysis and Survey of the Development of Mutation Testing\". *IEEE Transactions on Software Engineering*, 2011.",
@@ -1773,15 +1778,18 @@
     },
     "market-agent-applications": {
       "citation": "Applications for agents of several makers, from their documentation: Conductor (conductor.build), Emdash (General Action), Orca (Stably AI), Paradev, formerly Superset.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-coding-agent-layers": {
       "citation": "Layers over coding agents, from their documentation: Agent OS (Builder Methods), ECC and AgentShield (ecc.tools), Gentle AI (Gentleman Programming), gstack, SuperClaude Framework, Superpowers.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-model-application-libraries": {
       "citation": "Libraries for applications with models, from their documentation: Haystack (deepset), LangChain and LangGraph, LangChain4j, LlamaIndex, Pydantic AI, smolagents (Hugging Face), Spring AI, Vercel AI SDK.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "martin-2017-clean-architecture": {
       "citation": "Martin, R. C. *Clean Architecture*. Prentice Hall, 2017.",
@@ -1792,6 +1800,7 @@
     "martin-2026-crap-metric-coding-agents": {
       "citation": "Martin, R. C. Short talk on the CRAP metric and coding agents. X, 24 April 2026. Transcript in the repository osolmaz/slophammer, GitHub.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "year": 2026
     },
     "martraire-2019-living-documentation": {
@@ -1850,7 +1859,8 @@
     },
     "model-interfaces": {
       "citation": "Model interfaces, from their documentation: Anthropic Claude API, Google Gemini API, OpenAI API.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "murphy-hill-2026-adoption-impact-command": {
       "citation": "Murphy-Hill, E., Butler, J. and Savelieva, A. \"Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft's Early 2026 Rollout\". arXiv 2607.01418, 2026.",
@@ -2038,6 +2048,7 @@
     "paperclip-paperclip-readme": {
       "citation": "Paperclip. *Paperclip README*. GitHub, paperclipai/paperclip.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Paperclip README"
     },
     "parasuraman-2010-complacency-bias-human": {
@@ -2157,7 +2168,8 @@
     },
     "repository-context": {
       "citation": "Repository context, diagrams and documentation, from their documentation: Aider (repository map), Archify, Code Wiki (Google), DeepWiki (Cognition), DeepWiki-Open, draw.io MCP server (JGraph), Fern, GitBook, Gitingest, Mintlify, ReadMe, Repomix.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "ribeiro-2020-beyond-accuracy-behavioral": {
       "citation": "Ribeiro, M. T. et al. \"Beyond Accuracy: Behavioral Testing of NLP Models with CheckList\". *ACL*, 2020.",
@@ -2210,6 +2222,7 @@
     "savoia-2007-crap-metric-crap4j": {
       "citation": "Savoia, A. and Evans, B. *CRAP metric and Crap4j*. 2007.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "CRAP metric and Crap4j",
       "year": 2007
     },
@@ -2289,7 +2302,8 @@
     },
     "specification-tools": {
       "citation": "Specification tools, from their documentation: BMad Method, Kiro (Amazon Web Services), OpenSpec (Fission AI), Spec Kit (GitHub), Tessl Framework and Spec Registry.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "spracklen-2025-we-have-package": {
       "citation": "Spracklen, J. et al. \"We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs\". *USENIX Security Symposium*, 2025.",
@@ -2338,6 +2352,7 @@
     "thoughtworks-2026-technology-radar": {
       "citation": "Thoughtworks. *Technology Radar*, Volume 34. April 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Technology Radar",
       "year": 2026
     },
