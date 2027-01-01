@@ -745,7 +745,8 @@ then, a judgement on business logic is made with the business, using one printed
   *NeurIPS*, 2024.
 - OpenAI. "Why We No Longer Evaluate SWE-bench Verified". February 2026.
 - OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on

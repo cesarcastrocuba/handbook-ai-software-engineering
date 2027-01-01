@@ -866,7 +866,7 @@ have 74.
 - Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
   Coding". 2025.
 - Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding
-  Agents?" arXiv, 2026.
+  Agents?" arXiv 2602.11988, 2026.
 - Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
 - Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.

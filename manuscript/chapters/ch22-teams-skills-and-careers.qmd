@@ -686,7 +686,7 @@ line. Everybody else had the agent summarize it.
 - Brynjolfsson, E., Chandar, B. and Chen, R. "Canaries in the Coal Mine? Six Facts about the Recent
   Employment Effects of Artificial Intelligence". Stanford Digital Economy Lab, revised 2026.
 - Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
-  working paper 24-013, 2023.
+  working paper 24-013, 2023; published in *Organization Science*, 37(2), 2026.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
   Revolution, 2018.

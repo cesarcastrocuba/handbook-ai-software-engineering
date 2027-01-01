@@ -736,7 +736,7 @@ has 24 hours to answer, and so far the answer has always come within the hour.
 - Agarwal, S., He, H. and Vasilescu, B. "AI IDEs or Autonomous Agents? Measuring the Impact of
   Coding Agents on Software Development". *MSR*, 2026.
 - Popescu, R. M. et al. "Investigating Autonomous Agent Contributions in the Wild: Activity Patterns
-  and Code Change over Time". 2026.
+  and Code Change over Time". *MSR*, 2026. arXiv 2604.00917.
 - Pearce, H. et al. "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code
   Contributions". *IEEE Symposium on Security and Privacy*, 2022.
 - Perry, N. et al. "Do Users Write More Insecure Code with AI Assistants?". *ACM CCS*, 2023.

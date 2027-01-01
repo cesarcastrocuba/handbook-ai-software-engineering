@@ -659,7 +659,8 @@ count this."
 - Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
   Productivity". METR, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
-  Agents: A Study of Microsoft's Early 2026 Rollout". arXiv 2607.01418, 2026.
+  Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI". arXiv
+  2607.01418, 2026.
 - GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.
 - Basili, V. R., Caldiera, G. and Rombach, H. D. "The Goal Question Metric Approach". *Encyclopedia
   of Software Engineering*. Wiley, 1994.
