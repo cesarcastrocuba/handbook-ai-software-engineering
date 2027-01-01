@@ -531,7 +531,7 @@ each night and deleted the summary in the morning. "I never read it," he said. "
 eleven times."
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"We only want to look." The dashboard is introduced for learning. Half a year later, it is attached
+Introducing a dashboard only to look. The dashboard is introduced for learning. Half a year later, it is attached
 to a bonus agreement, because it is there and looks objective. Determine at the beginning who may
 use it for what, and delete what no longer has a purpose.
 :::

@@ -284,7 +284,7 @@ error?" With such a test, 78% were accepted at the first attempt, and without on
 planning, there is now a small letter T beside some tasks. It means: test first.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"Too small for a check." Small tasks are delegated without thinking, and large ones are considered
+Calling a task too small for a check. Small tasks are delegated without thinking, and large ones are considered
 carefully. Yet a single changed word in a contract can reach 31 repositories. Look at the reach and
 not at the number of lines.
 :::

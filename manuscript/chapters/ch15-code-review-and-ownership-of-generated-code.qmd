@@ -446,7 +446,7 @@ four patterns into rules of the pipeline. For the missing checks of rights, it w
 questions, and it is printed on the back of the coffee card.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"The scanner is green, therefore it is secure." Scanners find patterns. They do not know that a
+Taking a green scanner as proof of security. Scanners find patterns. They do not know that a
 store manager may not see the salaries of another store. The most serious errors concern your rules,
 and only you know those.
 :::
