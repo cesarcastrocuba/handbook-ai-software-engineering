@@ -1,5 +1,5 @@
 {
-  "commit": "e650ef98aca455e7f12077bde2c1dece8632d70a",
+  "commit": "e8ab29da9aa766bd7542722acb6bc158b6d56f29",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
@@ -30,6 +30,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Amp",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://ampcode.com/"
     },
@@ -81,6 +82,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "Braintrust",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.braintrust.dev/"
     },
@@ -106,6 +108,7 @@
       "category": "agent-desktop-apps",
       "licence": "proprietary",
       "name": "Conductor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://conductor.build/"
     },
@@ -156,6 +159,7 @@
       "category": "desktop-operating-systems",
       "licence": "GPL-3.0 (desktop environment)",
       "name": "deepin",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.deepin.org/"
     },
@@ -163,6 +167,7 @@
       "category": "repository-context",
       "licence": "commercial service",
       "name": "DeepWiki",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://deepwiki.com/"
     },
@@ -193,8 +198,9 @@
       "category": "agent-sandbox",
       "licence": "proprietary",
       "name": "Docker Sandboxes",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://docs.docker.com/ai/sandboxes/"
+      "url": "https://docs.docker.com/sandboxes/"
     },
     "e2b": {
       "category": "agent-sandbox",
@@ -227,13 +233,15 @@
       "category": "software-factory",
       "licence": "commercial service",
       "name": "Factory",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://factory.ai/"
     },
     "fern": {
       "category": "documentation-platforms",
-      "licence": "commercial service",
+      "licence": "Apache-2.0 (CLI and generators); hosting is a commercial service",
       "name": "Fern",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://buildwithfern.com/"
     },
@@ -264,6 +272,7 @@
       "category": "documentation-platforms",
       "licence": "commercial service",
       "name": "GitBook",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.gitbook.com/"
     },
@@ -271,6 +280,7 @@
       "category": "development-environments",
       "licence": "proprietary service",
       "name": "GitHub Codespaces",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/features/codespaces"
     },
@@ -359,6 +369,7 @@
       "category": "software-factory",
       "licence": "commercial service",
       "name": "Harness Cosmos",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.harness.io/products/cosmos-software-factory-agent"
     },
@@ -393,6 +404,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Junie",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.jetbrains.com/junie/"
     },
@@ -411,6 +423,7 @@
       "category": "coding-agents",
       "licence": "proprietary",
       "name": "Kiro",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://kiro.dev/"
     },
@@ -450,6 +463,7 @@
       "category": "llm-observability",
       "licence": "commercial service",
       "name": "LangSmith",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langchain.com/langsmith"
     },
@@ -465,6 +479,7 @@
       "category": "desktop-operating-systems",
       "licence": "proprietary",
       "name": "macOS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.apple.com/macos/"
     },
@@ -502,6 +517,7 @@
       "category": "documentation-platforms",
       "licence": "commercial service",
       "name": "Mintlify",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mintlify.com/"
     },
@@ -517,6 +533,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary service",
       "name": "Modal Sandboxes",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
@@ -643,6 +660,7 @@
       "category": "documentation-platforms",
       "licence": "commercial service",
       "name": "ReadMe",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://readme.com/"
     },
@@ -736,6 +754,7 @@
       "category": "spec-driven-tools",
       "licence": "commercial service",
       "name": "Tessl",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://tessl.io/"
     },
@@ -781,6 +800,7 @@
       "category": "desktop-operating-systems",
       "licence": "proprietary",
       "name": "Windows 11",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/windows/"
     },
