@@ -787,7 +787,9 @@ each that refers to the common one.
 
 ## Read when needed
 - Adding a payment method: docs/how-to/payment-method.md
-``` Figure 13.6 shows that one line was true on the day it was written, and was followed longer than it was true.
+```
+
+Figure 13.6 shows that one line was true on the day it was written, and was followed longer than it was true.
 
 ![Figure 13.6 — One line was true on the day it was written, and was followed longer than it was true](../../assets/diagrams/rendered/ch13-stale.png){#fig-13-6 width="100%"}
 

@@ -637,7 +637,9 @@ jobs:
       - run: >-
           evaluate --suite pull-request --compare-with main --report comment
           --only-if-changed "prompts/**" "adapters/**" "context/**" "tools/**"
-``` Figure 10.6 shows that whoever repeats until it is green measures persistence.
+```
+
+Figure 10.6 shows that whoever repeats until it is green measures persistence.
 
 ![Figure 10.6 — Whoever repeats until it is green measures persistence](../../assets/diagrams/rendered/ch10-gate.png){#fig-10-6 width="100%"}
 
