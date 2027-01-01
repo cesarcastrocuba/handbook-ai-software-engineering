@@ -31,7 +31,7 @@ and must plan time to review.
 
 ## 11.1 Completion, Conversation and Delegation {#sec-three-modes}
 
-The three modes differ in who holds the thread. This section describes them.
+The three modes differ in who holds the thread. This section describes them. Figure 11.1 shows that from left to right, the person writes less and must check more.
 
 ![Figure 11.1 — From left to right, the person writes less and must check more](../../assets/diagrams/rendered/ch11-modes.png){#fig-11-1 width="100%"}
 
@@ -203,7 +203,7 @@ Choose the mode when you begin a task.
 
 ## 11.2 Choosing the Mode for the Task {#sec-choosing-mode}
 
-The size of a task is a poor guide. This section offers better ones.
+The size of a task is a poor guide. This section offers better ones. Figure 11.2 shows that two questions decide more than the size of the task.
 
 ![Figure 11.2 — Two questions decide more than the size of the task](../../assets/diagrams/rendered/ch11-choosing.png){#fig-11-2 width="100%"}
 
@@ -307,7 +307,7 @@ Decide on a task with high damage and expensive checking.
 
 ## 11.3 Sizing and Framing Tasks {#sec-sizing-framing}
 
-A good task is half of the result. This section shows how it is cut and described.
+A good task is half of the result. This section shows how it is cut and described. Figure 11.3 shows that a task has a goal, limits and a way to check itself.
 
 ![Figure 11.3 — A task has a goal, limits and a way to check itself](../../assets/diagrams/rendered/ch11-framing.png){#fig-11-3 width="100%"}
 
@@ -415,7 +415,7 @@ Choose how to divide a larger piece of work.
 ## 11.4 Supervising an Agent {#sec-supervising-agent}
 
 Whoever delegates and then watches has not delegated. Whoever does not look at all has not
-supervised. This section looks for the middle.
+supervised. This section looks for the middle. Figure 11.4 shows that attention goes to the beginning, to signals and to the end.
 
 ![Figure 11.4 — Attention goes to the beginning, to signals and to the end](../../assets/diagrams/rendered/ch11-supervising.png){#fig-11-4 width="100%"}
 
@@ -521,7 +521,7 @@ Choose how closely an agent is accompanied.
 
 ## 11.5 Prototyping and Throwaway Code {#sec-prototyping-throwaway}
 
-When code is cheap, one can build in order to think. This section describes how, and how it ends.
+When code is cheap, one can build in order to think. This section describes how, and how it ends. Figure 11.5 shows that a prototype answers a question and is then deleted.
 
 ![Figure 11.5 — A prototype answers a question and is then deleted](../../assets/diagrams/rendered/ch11-prototype.png){#fig-11-5 width="100%"}
 
@@ -657,6 +657,8 @@ say what they meant.
 | Back to the product owner | 3 | "Improve the order overview" | Not applicable |
 
 : Modes used in the sprint and their first-attempt acceptance
+
+Figure 11.6 shows that a small word hid a large reach.
 
 ![Figure 11.6 — A small word hid a large reach](../../assets/diagrams/rendered/ch11-rename.png){#fig-11-6 width="100%"}
 

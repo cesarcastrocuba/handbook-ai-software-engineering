@@ -32,7 +32,7 @@ each line as code: with an owner, a reason and an end.
 ## 13.1 Repository Instructions {#sec-repository-instructions}
 
 Many tools read a file at the beginning of each session, often `AGENTS.md`. This section describes
-what belongs in it.
+what belongs in it. Figure 13.1 shows that only a small part of what is worth knowing belongs in the file that is always read.
 
 ![Figure 13.1 — Only a small part of what is worth knowing belongs in the file that is always read](../../assets/diagrams/rendered/ch13-instructions.png){#fig-13-1 width="100%"}
 
@@ -143,7 +143,7 @@ Decide where a piece of knowledge belongs.
 ## 13.2 Documentation Agents Can Use {#sec-documentation-agents}
 
 Documentation for agents is mostly documentation for people, with fewer pictures of the past. This
-section names the differences.
+section names the differences. Figure 13.2 shows that a map leads from the task to the document that is needed.
 
 ![Figure 13.2 — A map leads from the task to the document that is needed](../../assets/diagrams/rendered/ch13-documentation.png){#fig-13-2 width="100%"}
 
@@ -251,7 +251,7 @@ Decide how knowledge from outside the repository is made available.
 ## 13.3 Codebase Structure and Discoverability {#sec-codebase-structure}
 
 The best context is code that explains itself. This section describes structures in which agents,
-and people, find their way.
+and people, find their way. Figure 13.3 shows that agents find the way through names, types and small neighbourhoods.
 
 ![Figure 13.3 — Agents find the way through names, types and small neighbourhoods](../../assets/diagrams/rendered/ch13-structure.png){#fig-13-3 width="100%"}
 
@@ -398,7 +398,7 @@ Choose where to begin with improving the structure.
 ## 13.4 Skills, Rules and Reusable Context {#sec-skills-reusable-context}
 
 Some knowledge is needed rarely, but then in detail. For this, there are packages that are loaded
-only on demand.
+only on demand. Figure 13.4 shows that a skill is found by its description and loaded only when needed.
 
 ![Figure 13.4 — A skill is found by its description and loaded only when needed](../../assets/diagrams/rendered/ch13-skills.png){#fig-13-4 width="100%"}
 
@@ -640,7 +640,7 @@ Choose the form for a recurring procedure.
 
 ## 13.5 Maintaining Context Files {#sec-maintaining-context}
 
-Context ages like code, but silently. This section keeps it alive.
+Context ages like code, but silently. This section keeps it alive. Figure 13.5 shows that each line needs evidence that it helps, and an end.
 
 ![Figure 13.5 — Each line needs evidence that it helps, and an end](../../assets/diagrams/rendered/ch13-maintenance.png){#fig-13-5 width="100%"}
 
@@ -787,7 +787,7 @@ each that refers to the common one.
 
 ## Read when needed
 - Adding a payment method: docs/how-to/payment-method.md
-```
+``` Figure 13.6 shows that one line was true on the day it was written, and was followed longer than it was true.
 
 ![Figure 13.6 — One line was true on the day it was written, and was followed longer than it was true](../../assets/diagrams/rendered/ch13-stale.png){#fig-13-6 width="100%"}
 

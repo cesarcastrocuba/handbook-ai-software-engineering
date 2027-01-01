@@ -31,7 +31,7 @@ because agents follow what is easy and what is already there.
 
 ## 17.1 How Generated Code Erodes Architecture {#sec-generated-code-erosion}
 
-Erosion through agents has recognizable patterns. This section names them.
+Erosion through agents has recognizable patterns. This section names them. Figure 17.1 shows that agents imitate what they find, so every short cut becomes a path.
 
 ![Figure 17.1 — Agents imitate what they find, so every short cut becomes a path](../../assets/diagrams/rendered/ch17-erosion.png){#fig-17-1 width="100%"}
 
@@ -135,7 +135,7 @@ Decide where to look first.
 ## 17.2 Executable Dependency Rules {#sec-executable-dependency-rules}
 
 The most effective guard rail is a rule about who may know whom. This section describes how it is
-built.
+built. Figure 17.2 shows that a rule consists of an intention, a check, a message and an exception.
 
 ![Figure 17.2 — A rule consists of an intention, a check, a message and an exception](../../assets/diagrams/rendered/ch17-dependency-rules.png){#fig-17-2 width="100%"}
 
@@ -246,6 +246,8 @@ What a rule does not prevent accumulates. This section treats the three most com
 At system level, the *AI Systems Architecture Handbook* covers technical debt in AI systems in
 {AIS:23.2}.
 
+Figure 17.3 shows that the dangerous copies are those that must change together.
+
 ![Figure 17.3 — Copies that must change together are the dangerous ones](../../assets/diagrams/rendered/ch17-duplication.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 Duplicated Knowledge
@@ -349,7 +351,7 @@ Decide on a duplicate that was found.
 Checks need a place in the daily routine. This section distributes them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers golden paths and guardrails as
-code in {AIG:20.3}.
+code in {AIG:20.3}. Figure 17.4 shows that quick checks block, slow ones observe, and people look at the trend.
 
 ![Figure 17.4 — Quick checks block, slow ones observe, and people look at the trend](../../assets/diagrams/rendered/ch17-checks.png){#fig-17-4 width="100%"}
 
@@ -455,7 +457,7 @@ Choose the reaction to a change that worsens the structure.
 ## 17.5 Guiding Agents Toward the Design {#sec-guiding-agents-design}
 
 Barriers stop what is wrong. It is better if the right thing is easier. This section arranges the
-terrain.
+terrain. Figure 17.5 shows that the intended way should be the shortest one.
 
 ![Figure 17.5 — The intended way should be the shortest one](../../assets/diagrams/rendered/ch17-guiding.png){#fig-17-5 width="100%"}
 
@@ -590,6 +592,8 @@ Templates for three frequent tasks made the correct way shorter.
 | Only `checkout` imports `pricing` | 38 | 4 |
 
 : Violations of the architecture rules at the start and after 12 weeks
+
+Figure 17.6 shows that the rule was satisfied, and the knowledge was multiplied.
 
 ![Figure 17.6 — The rule was satisfied, and the knowledge was multiplied](../../assets/diagrams/rendered/ch17-copied-class.png){#fig-17-6 width="100%"}
 

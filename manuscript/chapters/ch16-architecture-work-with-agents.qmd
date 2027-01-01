@@ -31,7 +31,7 @@ live with its consequences.
 
 ## 16.1 Exploring Options with Agents {#sec-exploring-options}
 
-Good decisions begin with more than one possibility. This section uses agents to extend the search.
+Good decisions begin with more than one possibility. This section uses agents to extend the search. Figure 16.1 shows that the agent widens, evidence narrows and a person decides.
 
 ![Figure 16.1 — The agent widens, evidence narrows, and a person decides](../../assets/diagrams/rendered/ch16-options.png){#fig-16-1 width="100%"}
 
@@ -137,7 +137,7 @@ Decide how thoroughly options are examined.
 ## 16.2 Decision Records and Agents {#sec-decision-records-agents}
 
 A record explains to a future colleague why something is as it is. This section keeps it honest when
-an agent writes along.
+an agent writes along. Figure 16.2 shows that the record separates what is known from what is assumed.
 
 ![Figure 16.2 — The record separates what is known from what is assumed](../../assets/diagrams/rendered/ch16-record.png){#fig-16-2 width="100%"}
 
@@ -243,7 +243,7 @@ Drawing used to be work, and therefore diagrams were old. This section takes adv
 that this has changed.
 
 At system level, the *AI Systems Architecture Handbook* covers technical documentation generated
-from the pipeline in {AIS:22.1}.
+from the pipeline in {AIS:22.1}. Figure 16.3 shows that the code says what is, the model says what should be.
 
 ![Figure 16.3 — The code says what is, the model says what should be](../../assets/diagrams/rendered/ch16-diagrams.png){#fig-16-3 width="100%"}
 
@@ -437,7 +437,7 @@ A review examines whether an architecture achieves its goals. This section uses 
 and people to conduct it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers when an architecture review of
-an AI system is needed in {AIG:20.2}.
+an AI system is needed in {AIG:20.2}. Figure 16.4 shows that preparation by agents leaves people time for the difficult questions.
 
 ![Figure 16.4 — Preparation by agents leaves the people time for the difficult questions](../../assets/diagrams/rendered/ch16-arch-review.png){#fig-16-4 width="100%"}
 
@@ -544,7 +544,7 @@ Some decisions could be made by a model, and quite well. This section explains w
 nevertheless not handed over.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers where AI helps architects and
-how their role changes in {AIG:20.5}.
+how their role changes in {AIG:20.5}. Figure 16.5 shows that a decision needs somebody who can carry its consequences.
 
 ![Figure 16.5 — A decision needs somebody who can carry its consequences](../../assets/diagrams/rendered/ch16-human.png){#fig-16-5 width="100%"}
 
@@ -664,7 +664,7 @@ architect was to make a decision with the team.
 
 **Outcome.** The team chose the shared cache with deletion on change. In a failure, the instances
 fall back on the database, with a limit on the number of requests. The record had one page and a
-table. An agent had drafted it from the notes of two meetings. The architect signed it.
+table. An agent had drafted it from the notes of two meetings. The architect signed it. Figure 16.6 shows that a precise number went from a draft to a contract without anybody measuring it.
 
 ![Figure 16.6 — A precise number went from a draft to a contract without anybody measuring it](../../assets/diagrams/rendered/ch16-invented-number.png){#fig-16-6 width="100%"}
 

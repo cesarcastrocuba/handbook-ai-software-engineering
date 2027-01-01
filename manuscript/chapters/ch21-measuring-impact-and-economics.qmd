@@ -31,7 +31,7 @@ use the figures to rate people, for from that day on, they measure something els
 
 ## 21.1 What to Measure and Why {#sec-what-to-measure}
 
-A measurement serves a decision. This section starts there.
+A measurement serves a decision. This section starts there. Figure 21.1 shows the way from the decision to the question to the figure, and not the other way round.
 
 ![Figure 21.1 — From the decision to the question to the figure, and not the other way round](../../assets/diagrams/rendered/ch21-gqm.png){#fig-21-1 width="100%"}
 
@@ -137,7 +137,7 @@ Two groups of figures belong together: how fast something arrives, and whether i
 section selects them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers value and adoption indicators
-for the portfolio in {AIG:22.2}.
+for the portfolio in {AIG:22.2}. Figure 21.2 shows that speed and stability are read as a pair.
 
 ![Figure 21.2 — Speed and stability are read as a pair](../../assets/diagrams/rendered/ch21-delivery-quality.png){#fig-21-2 width="100%"}
 
@@ -239,7 +239,7 @@ Choose the small set of figures for a team.
 
 ## 21.3 Developer Experience {#sec-developer-experience}
 
-Those who do the work see things that no system measures. This section asks them.
+Those who do the work see things that no system measures. This section asks them. Figure 21.3 shows that figures from systems and answers from people correct one another.
 
 ![Figure 21.3 — Figures from systems and answers from people correct one another](../../assets/diagrams/rendered/ch21-experience.png){#fig-21-3 width="100%"}
 
@@ -345,7 +345,7 @@ At the end of the day, what counts is what a change costs that remains in place.
 calculates it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the total cost of an AI use case
-in {AIG:4.2}.
+in {AIG:4.2}. Figure 21.4 shows that the model is the smallest item on the bill.
 
 ![Figure 21.4 — The model is the smallest item on the bill](../../assets/diagrams/rendered/ch21-cost.png){#fig-21-4 width="100%"}
 
@@ -447,7 +447,7 @@ Decide what a budget increase must be justified with.
 
 ## 21.5 Misuse of Metrics {#sec-misuse-metrics}
 
-Every figure can do harm when it is used wrongly. This section describes the most common ways.
+Every figure can do harm when it is used wrongly. This section describes the most common ways. Figure 21.5 shows that when a figure becomes a target, behaviour follows the figure.
 
 ![Figure 21.5 — When a figure becomes a target, behaviour follows the figure](../../assets/diagrams/rendered/ch21-misuse.png){#fig-21-5 width="100%"}
 
@@ -575,6 +575,8 @@ comparison with the previous year and one sentence by the team.
 | What does it cost? | Cost per lasting change | Share of dropped runs | 1,610 → 1,270 euros; – → 22% |
 
 : Dashboard for five teams: question, figure, counterpart and change in a year
+
+Figure 21.6 shows that a figure for learning became a target and was worthless in four weeks.
 
 ![Figure 21.6 — A figure for learning became a target, and in four weeks it was worthless](../../assets/diagrams/rendered/ch21-target.png){#fig-21-6 width="100%"}
 

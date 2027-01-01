@@ -33,7 +33,7 @@ changing it. Expect the tools to change, and build on what does not.
 An introduction has recognizable stages. This section describes them and the transitions.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers adoption and change management
-across the enterprise in {AIG:8.5}.
+across the enterprise in {AIG:8.5}. Figure 23.1 shows that each stage needs a foundation that the previous one supplies.
 
 ![Figure 23.1 — Each stage needs a foundation that the previous one supplies](../../assets/diagrams/rendered/ch23-stages.png){#fig-23-1 width="100%"}
 
@@ -135,7 +135,7 @@ Decide on the size of the next step.
 
 ## 23.2 Pilots and Communities {#sec-pilots-communities}
 
-Pilots show whether something works, and communities spread it. This section connects the two.
+Pilots show whether something works, and communities spread it. This section connects the two. Figure 23.2 shows that practices travel through people, and evidence opens the door.
 
 ![Figure 23.2 — Practices travel through people, and evidence opens the door](../../assets/diagrams/rendered/ch23-pilots.png){#fig-23-2 width="100%"}
 
@@ -234,7 +234,7 @@ Decide what follows from a pilot.
 
 ## 23.3 Policies and Guardrails That Evolve {#sec-evolving-policies}
 
-Rules from the beginning rarely fit the second year. This section lets them grow.
+Rules from the beginning rarely fit the second year. This section lets them grow. Figure 23.3 shows that rules are loosened and tightened by evidence and never only by mood.
 
 ![Figure 23.3 — Rules are loosened and tightened by evidence and never only by mood](../../assets/diagrams/rendered/ch23-policy.png){#fig-23-3 width="100%"}
 
@@ -338,7 +338,7 @@ Decide how a rule develops.
 
 ## 23.4 Managing Tool and Model Change {#sec-tool-model-change}
 
-Models and tools change, whether you want them to or not. This section makes the change routine.
+Models and tools change, whether you want them to or not. This section makes the change routine. Figure 23.4 shows that a change of model runs like a change of software.
 
 ![Figure 23.4 — A change of model runs like a change of software](../../assets/diagrams/rendered/ch23-model-change.png){#fig-23-4 width="100%"}
 
@@ -444,6 +444,8 @@ certainties.
 
 At system level, the *AI Systems Architecture Handbook* covers emerging directions for AI systems in
 {AIS:23.5}.
+
+Figure 23.5 shows that tools change quickly, principles slowly, and responsibility not at all.
 
 ![Figure 23.5 — Tools change quickly, principles slowly, and responsibility not at all](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
 
@@ -577,6 +579,8 @@ only dates. Six engineers from the checkout accompanied for four weeks at a time
 | 11–12 | Peak season: no changes; evaluation | Decision about the second year |
 
 : Twelve-month adoption plan with the condition for each step
+
+Figure 23.6 shows that nothing had been pinned, so the ground moved in month seven.
 
 ![Figure 23.6 — Nothing had been pinned, and so the ground moved in month seven](../../assets/diagrams/rendered/ch23-month-seven.png){#fig-23-6 width="100%"}
 

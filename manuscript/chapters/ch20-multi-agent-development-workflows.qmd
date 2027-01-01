@@ -32,7 +32,7 @@ limit is almost never the number of agents but the people who judge the results.
 ## 20.1 Running Agents in Parallel {#sec-agents-parallel}
 
 Parallel work begins with the question of what is independent. This section answers it and arranges
-the workspaces.
+the workspaces. Figure 20.1 shows that independence is examined before the start and not when merging.
 
 ![Figure 20.1 — Independence is examined before the start and not when merging](../../assets/diagrams/rendered/ch20-parallel.png){#fig-20-1 width="100%"}
 
@@ -243,7 +243,7 @@ Decide how a task is divided.
 Agents can be given roles, as in a team. This section examines when that helps.
 
 At system level, the *AI Systems Architecture Handbook* covers orchestration topologies for agents
-in a product in {AIS:11.2}.
+in a product in {AIS:11.2}. Figure 20.2 shows that a role is worthwhile when it brings a different view, right or context.
 
 ![Figure 20.2 — A role is worthwhile when it brings a different view, right or context](../../assets/diagrams/rendered/ch20-roles.png){#fig-20-2 width="100%"}
 
@@ -386,7 +386,7 @@ Decide whether an additional role is introduced.
 
 ## 20.3 Branches, Merges and Integration {#sec-branches-merges-integration}
 
-Parallel work has to come back together. This section describes the way back.
+Parallel work has to come back together. This section describes the way back. Figure 20.3 shows that changes are tested in the state in which they will run.
 
 ![Figure 20.3 — Changes are tested in the state in which they will run](../../assets/diagrams/rendered/ch20-integration.png){#fig-20-3 width="100%"}
 
@@ -596,7 +596,7 @@ Choose how changes are brought together.
 ## 20.4 Background and Scheduled Agents {#sec-background-agents}
 
 Some agents work without anybody asking them, at night or when something happens. This section sets
-their limits.
+their limits. Figure 20.4 shows that a background agent needs a trigger, a limit and somebody who reads.
 
 ![Figure 20.4 — A background agent needs a trigger, a limit and somebody who reads](../../assets/diagrams/rendered/ch20-background.png){#fig-20-4 width="100%"}
 
@@ -818,7 +818,7 @@ Decide how independently a background agent acts.
 
 ## 20.5 Practical Limits {#sec-practical-limits}
 
-More agents do not mean more results to the same extent. This section names the limits.
+More agents do not mean more results to the same extent. This section names the limits. Figure 20.5 shows that output rises until the first bottleneck and then only the queue does.
 
 ![Figure 20.5 — Output rises until the first bottleneck and then only the queue does](../../assets/diagrams/rendered/ch20-limits.png){#fig-20-5 width="100%"}
 
@@ -943,7 +943,7 @@ spare two people.
 and resulted in an instruction, a script and eleven checks. Then nine agents worked in parallel,
 each on one repository in its own environment. The script did 74% of the changes. The agents needed
 1.4 attempts on average. After six working days, 40 pull requests were open, all green. The owners
-reviewed theirs in 20 minutes on average.
+reviewed theirs in 20 minutes on average. Figure 20.6 shows forty green repositories and one combination that nobody tested.
 
 ![Figure 20.6 — Forty green repositories, and one combination that nobody tested](../../assets/diagrams/rendered/ch20-two-versions.png){#fig-20-6 width="100%"}
 
