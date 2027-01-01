@@ -122,9 +122,9 @@ The chapters are grouped in five parts, each answering one question.
   systems and the platform.
 - **Part V (Chapters 20–23)** covers parallel agents, measurement, teams and skills, and adoption.
 - **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the
-  canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H**
-  provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary.
-  **References** list the sources.
+  canonical facts, artifact templates, reference models and a review checklist. **Appendices E–I**
+  provide patterns and anti-patterns, a decision catalog, the standards cited, the glossary and the
+  answers to the review questions. **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its
 sections are made of units that say what a concept is, what it is for, what it includes and why it
@@ -160,6 +160,7 @@ Rows follow the reading sequence of the handbook.
 | Help beginners to learn, and others not to forget | Chapter 22 |
 | Plan the introduction for a whole company | Chapter 23 |
 | Review a component, a repository or a practice | Appendix D |
+| Check your answers to the review questions | Appendix I |
 
 : Reading routes by need
 
