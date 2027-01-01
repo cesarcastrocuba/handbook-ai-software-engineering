@@ -43,7 +43,7 @@ options are requested.
 **Purpose.** It prevents an answer to a question that nobody has.
 
 **What it includes.** What is the problem, with numbers? Which quality scenarios apply, see
-{SW:3.1} of the *Software Architecture Handbook*? Which limits are fixed: budget, skills, dates, existing systems? What has already been
+{SW:3.1}? Which limits are fixed: budget, skills, dates, existing systems? What has already been
 tried? The agent is asked to query the description before it proposes anything. Half of the benefit
 often arises here, because one notices that the load has never been measured.
 
@@ -105,7 +105,7 @@ properties.
 
 **What it includes.** Four to six scenarios: "On the busiest day, 4,000 price requests a second, 95%
 in under 50 milliseconds." "One node fails." "A price is wrong and must be corrected within a
-minute." For each option, it is described what happens. {SA:6} of the *Solutions Architecture Handbook* treats evaluation with scenarios. The
+minute." For each option, it is described what happens. {SA:6} treats evaluation with scenarios. The
 agent plays through the scenarios and marks where it had to assume something. The assumptions are
 the actual result.
 
@@ -209,7 +209,7 @@ wants to act. For the second, "Do not use X, because Y" is the most useful sente
 **What it includes.** The folder lies in the repository. An overview lists number, title and status,
 so that the relevant one can be found. The instructions refer to it. Superseded records are marked,
 with a reference to their successor. If a decision can be checked, a rule for the pipeline is
-created, and the record names it. {SW:22.3} of the *Software Architecture Handbook* treats records in the repository, and Chapter 17 treats
+created, and the record names it. {SW:22.3} treats records in the repository, and Chapter 17 treats
 rules.
 
 **Why it is needed.** Before, records were written for an audit and forgotten. Now there is a reader
@@ -254,7 +254,7 @@ created.
 
 **Purpose.** They can be versioned, compared, reviewed and changed by agents.
 
-**What it includes.** One model with several views, for example according to C4, see {SW:22.2} of the *Software Architecture Handbook*. The
+**What it includes.** One model with several views, for example according to C4, see {SW:22.2}. The
 text lies beside the code. A change to the architecture and one to the diagram stand in the same
 pull request. An agent can read, extend and check the text. Images that were drawn by hand remain
 possible for conversations and are photographed or thrown away.
@@ -333,7 +333,7 @@ other.
 
 **What it includes.** Named services, ports, owners and links are checked by a script. An agent
 reads for contradictions and reports the place in both sources. Examples are executed. Questions
-from the support channel show gaps. Once a quarter, half a day is spent on the findings. {SW:22.4} of the *Software Architecture Handbook*
+from the support channel show gaps. Once a quarter, half a day is spent on the findings. {SW:22.4}
 describes tested documentation.
 
 **Why it is needed.** The most dangerous document is the good one from last year. It convinces by
@@ -467,7 +467,7 @@ organization.
 **What it includes.** The guidelines exist as text with numbers. The agent examines each one and
 names the evidence or its absence. It distinguishes "fulfilled", "violated" and "not recognizable".
 The third is the most frequent one and must be permitted. Whatever can be checked in code belongs in
-the pipeline and not in a meeting. {SW:3.7} of the *Software Architecture Handbook* and {SA:4.7} of the *Solutions Architecture Handbook* describe fitness functions.
+the pipeline and not in a meeting. {SW:3.7} and {SA:4.7} describe fitness functions.
 
 **Why it is needed.** A person checks 60 guidelines conscientiously up to number 20. An agent
 examines all 60 equally. If it may not say "not recognizable", it finds evidence for each, some of
@@ -483,7 +483,7 @@ situations.
 **What it includes.** Participants: development, operations, security and the business. Four to six
 scenarios, prioritized together. For each one: how does the system react, what is sensitive, what is
 traded for what? Agents may take notes and research facts. The discussion is conducted by people,
-because the result is also a common understanding. {SA:6.2} of the *Solutions Architecture Handbook* describes methods.
+because the result is also a common understanding. {SA:6.2} describes methods.
 
 **Why it is needed.** The most important finding of a review is often a facial expression.
 Operations hear "restart takes 20 minutes" and look at each other. An agent notes down the sentence.
@@ -556,7 +556,7 @@ how their role changes in {AIG:20.5}. Figure 16.5 shows the three reasons a deci
 
 **What it includes.** Consistent or available? Cheap or independent? Early or complete? A model can
 describe the consequences of both sides. The weights come from people who know the business and
-answer for it. An honest record names what was given up. {SW:1.4} of the *Software Architecture Handbook* treats trade-off analysis.
+answer for it. An honest record names what was given up. {SW:1.4} treats trade-off analysis.
 
 **Why it is needed.** If one asks a model for a recommendation, it weighs silently, according to the
 average of what it has read. The recommendation contains values, and nobody has chosen them.
@@ -570,7 +570,7 @@ average of what it has read. The recommendation contains values, and nobody has 
 **What it includes.** Those who decide on a database are called when it fails. Those who choose a
 service see its bill. Whoever has once spent a night with their own decision decides differently
 afterwards. This memory is part of experience, and an agent does not have it. Therefore, the team
-that operates the system decides, with advice from others. {SW:24.5} of the *Software Architecture Handbook* describes decisions in teams.
+that operates the system decides, with advice from others. {SW:24.5} describes decisions in teams.
 
 **Why it is needed.** A recommendation without consequences is cheap, whether it is from a
 consultant or a model. Both can be brilliant. The question is who will be there in the third year.

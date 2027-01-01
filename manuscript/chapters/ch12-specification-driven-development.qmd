@@ -45,7 +45,7 @@ the conditions that apply to it.
 **What it includes.** Behaviour from the point of view of users and neighbouring systems. Rules with
 examples. Limits: what is not included. Qualities with numbers. Open questions. It does not contain
 which classes there are. This belongs in the design, which has other readers and changes for other
-reasons. A specification is short enough to be read completely. {SW:16.6} of the *Software Architecture Handbook* describes executable
+reasons. A specification is short enough to be read completely. {SW:16.6} describes executable
 specifications.
 
 **Why it is needed.** Without a common text, everybody has the correct picture in their head. The
@@ -187,7 +187,7 @@ which decisions are necessary for it.
 **What it includes.** Affected modules and contracts. Data that are added or changed. The existing
 solutions that are reused, by name. Decisions with alternatives, as a decision record if they are
 important. Migration and release. Risks. An agent is good at drafting it, if it can read the
-architecture. The architect reads the plan and not the 2,000 lines afterwards. {SW:22.3} of the *Software Architecture Handbook* describes
+architecture. The architect reads the plan and not the 2,000 lines afterwards. {SW:22.3} describes
 decision records.
 
 **Why it is needed.** An agent without a plan solves the task where it is standing. It writes a new
@@ -325,7 +325,7 @@ scenarios and limits that must hold in {AIS:2.3}. Figure 12.3 shows that each ru
 
 **What it includes.** "When the order contains only items that are available in the store, the
 customer can choose collection on the same day." One rule per sentence, with a number. The same
-words for the same things as in the domain model, see {SW:8.2} of the *Software Architecture Handbook*. Verbs with clear meaning: must, may,
+words for the same things as in the domain model, see {SW:8.2}. Verbs with clear meaning: must, may,
 must not. No "quickly", "usually" or "if appropriate" without a number. Forms such as EARS or
 Given-When-Then help. They are aids and not the goal.
 

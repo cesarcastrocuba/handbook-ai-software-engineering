@@ -46,7 +46,7 @@ delivery.
 do I understand the supplier and the tools correctly? They use recorded answers and, once a day,
 real ones. Evaluations: is the behaviour good enough? They use the real model and give rates. A few
 journeys through the whole system: does everything fit together? Observation: is it still true in
-the real world? {SW:16.8} of the *Software Architecture Handbook* describes the complete portfolio.
+the real world? {SW:16.8} describes the complete portfolio.
 
 **Why it is needed.** Without this division, there is one layer: somebody tries it out in the
 interface. It covers everything and nothing. In addition, it cannot be repeated on a Friday at five.
@@ -107,7 +107,7 @@ can.
 
 **What it includes.** Specialists write cases or approve them: question, facts, expected outcome,
 and what must not be said. Disagreement about a case is a disagreement about the product and is
-better settled before release. {SW:16.6} of the *Software Architecture Handbook* describes executable specifications. A coding agent can
+better settled before release. {SW:16.6} describes executable specifications. A coding agent can
 work with such cases, as they tell it when it has finished. Chapter 14 builds on this.
 
 **Why it is needed.** "The assistant should be helpful and correct" can be agreed on by everybody in
@@ -221,7 +221,7 @@ unexpected things.
 **What it includes.** Each tool has a stand-in that can be ordered to fail: before the effect, after
 it, by timeout, with an unknown value. The test counts effects and not calls. After every step, the
 process is terminated and resumed. The stand-ins are checked against the real contracts, as
-otherwise they describe a world that does not exist. {SW:16.5} of the *Software Architecture Handbook* describes contract tests.
+otherwise they describe a world that does not exist. {SW:16.5} describes contract tests.
 
 **Why it is needed.** In the simulation, the warehouse always answers within a millisecond and
 always correctly. The code is developed for this friendly warehouse. The real one has a night shift,
@@ -465,7 +465,7 @@ require.
 **What it includes.** The key for the model has a limit of its own and works only in the pipeline.
 Contributions from outside do not trigger evaluations with this key without approval. Cases contain
 invented or cleaned data. Tools are stand-ins, so that no evaluation creates a real return. Reports
-do not contain content that not everybody in the repository may see. {SSD:15} of the *Secure Software Delivery Handbook* describes the
+do not contain content that not everybody in the repository may see. {SSD:15} describes the
 protection of delivery systems.
 
 **Why it is needed.** An evaluation once registered 120 returns in the real test system of the
@@ -560,7 +560,7 @@ based.
 currencies, a name with an apostrophe, an address without a street. A small, named set that
 everybody knows: "Ms Novak has three open orders." Data are created by code in the test and are not
 shared. Generated data are helpful for quantity, and people check whether they are realistic. Real
-data are used only cleaned and for good reason. {SW:16.4} of the *Software Architecture Handbook* describes integration tests.
+data are used only cleaned and for good reason. {SW:16.4} describes integration tests.
 
 **Why it is needed.** Generated customers are friendly, write complete sentences and order kettles.
 If an agent invents test data, it invents a world without mistakes. The real world has a customer

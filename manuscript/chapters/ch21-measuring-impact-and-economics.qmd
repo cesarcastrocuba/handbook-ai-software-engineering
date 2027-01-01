@@ -89,7 +89,7 @@ first were gained dishonestly.
 
 **What it includes.** Delivery frequency with change failure rate. Time for the review with errors
 found later. Costs per run with accepted results. Share of agents with rework. Both appear side by
-side, on the same page. {SW:24.4} of the *Software Architecture Handbook* treats delivery performance and architecture.
+side, on the same page. {SW:24.4} treats delivery performance and architecture.
 
 **Why it is needed.** Any single figure can be improved by making something else worse. Usually,
 this happens without malice. One simply looks at where the light is.

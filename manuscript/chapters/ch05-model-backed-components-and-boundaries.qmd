@@ -82,7 +82,7 @@ of a web form.
 **What it includes.** Structure is validated, values are compared with permitted ranges, identifiers
 are looked up. Text is escaped before it appears on a page. Generated queries and commands are never
 executed directly. If the context contained foreign content, such as an e-mail, the output may
-contain the wishes of its author. {SEC:20} of the *Security Architecture Handbook* describes this threat and its defences, and {SEC:17} of the *Security Architecture Handbook*
+contain the wishes of its author. {SEC:20} describes this threat and its defences, and {SEC:17}
 covers applications in general.
 
 **Why it is needed.** "It comes from our own component" is true for the class and false for the
@@ -145,7 +145,7 @@ Decide how the component reacts when no usable answer arrives.
 
 ## 5.2 Ports, Adapters and Anti-Corruption Layers {#sec-ports-adapters-models}
 
-The most important boundary separates your own language from that of the supplier. {SW:5.2} of the *Software Architecture Handbook*
+The most important boundary separates your own language from that of the supplier. {SW:5.2}
 introduces ports and adapters. Here, they meet models.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the shared model gateway as a
@@ -203,7 +203,7 @@ into your own model.
 
 **What it includes.** Suppliers differ in roles, formats for tools, reasons for ending, units for
 cost. They introduce new concepts, such as levels of effort for thinking. The layer decides what of
-this matters to the domain, and usually it is little. {SW:9.6} of the *Software Architecture Handbook* describes this layer in general.
+this matters to the domain, and usually it is little. {SW:9.6} describes this layer in general.
 Common libraries that unify suppliers help with the transport. They do not replace the port, because
 their language is not that of your domain either.
 
@@ -221,7 +221,7 @@ customers.
 **What it includes.** The interface alone is not enough. Prompts are tuned to a model, and quality
 must be shown again. Exchangeable is therefore the package of adapter, prompt and evaluation cases.
 A second adapter that really runs, for instance with 3% of the traffic, proves it. The goal is a
-known effort and not zero effort. {SA:19} of the *Solutions Architecture Handbook* treats the choice of models and suppliers at the level of
+known effort and not zero effort. {SA:19} treats the choice of models and suppliers at the level of
 the solution.
 
 **Why it is needed.** "We can change the supplier at any time, we have an interface." The sentence

@@ -135,7 +135,7 @@ work well.
 | The rule in both places | To be safe, a limit stands in the code and in the prompt. | 5.3 |
 | The shell as a second model | The output of a model is checked by another model, and the output of the check decides alone. | 5.4 |
 | Collecting patterns | A component receives a router, two extractors, a shadow and a judge, because all of them are in the catalogue. | 5.5 |
-| The folder of versions by name. `prompt_v2_final_new.txt` lies beside `prompt_v2_final.txt`, and the code reads a third one | The repository already keeps the history. | 6.1 |
+| The folder of versions by name. `prompt-v2-final-new.txt` lies beside `prompt-v2-final.txt`, and the code reads a third one | The repository already keeps the history. | 6.1 |
 | The prompt as an apology | "Please try to be as accurate as possible, and do not make mistakes." | 6.2 |
 | Everything into the context | The window is large, therefore the whole customer history goes in. | 6.3 |
 | Optimizing on the evaluation set | The same 100 cases are used for improving and for proving. | 6.4 |

@@ -61,7 +61,7 @@ and its own branch.
 
 **What it includes.** A worktree or a clone, a container, own ports, own test database, own
 temporary folders. Named after the task. Created and removed automatically. What is shared is
-read-only, for example caches for packages. {SW:24.3} of the *Software Architecture Handbook* treats ownership and the organization of
+read-only, for example caches for packages. {SW:24.3} treats ownership and the organization of
 repositories.
 
 **Why it is needed.** Two agents in one folder correct each other's changes. Both report that
@@ -399,7 +399,7 @@ Parallel work has to come back together. This section describes the way back. Fi
 **What it includes.** One day as a guideline, two as the limit. Older ones are updated by the agent
 or started anew. Starting anew is a real option: with a good task, a new attempt on the current
 state is often cheaper than resolving conflicts. Unfinished work is protected by a flag, see
-{SW:21.5} of the *Software Architecture Handbook*. {SW:21.4} of the *Software Architecture Handbook* describes trunk-based development.
+{SW:21.5}. {SW:21.4} describes trunk-based development.
 
 **Why it is needed.** While an agent has been waiting for a review for five days, 100 changes have
 been merged. Its solution was right. It belongs to a different piece of software.
@@ -414,7 +414,7 @@ reaches the main branch.
 **What it includes.** Two changes, each of them green: one renames a function, and the other uses
 the old name in a new place. Without a queue, the main branch is red. The queue bundles changes,
 tests the combination and removes the culprit in the event of failure. It needs quick and stable
-tests, since every unreliable one now holds up everybody. {SSD:15.1} of the *Secure Software Delivery Handbook* considers the threats to a
+tests, since every unreliable one now holds up everybody. {SSD:15.1} considers the threats to a
 pipeline.
 
 **Why it is needed.** Green means: green on the state at which the branch was created. With three
@@ -442,7 +442,7 @@ of that side are green. The other side was a correction from yesterday.
 **Purpose.** Planning their order avoids a time at which nothing fits together.
 
 **What it includes.** First extend, then convert, then remove: the provider supports old and new,
-the users change over, the old one disappears. {SW:23.5} of the *Software Architecture Handbook* describes this for large changes. A plan
+the users change over, the old one disappears. {SW:23.5} describes this for large changes. A plan
 contains order, dependencies and the state of each repository. A test uses the combination of
 versions that will run together. No step requires that two repositories are delivered at the same
 moment.
@@ -496,7 +496,7 @@ The worst used instruction files from a change that nobody had merged. Such file
 loaded from the protected main branch and never from the change (Section 19.2.5). Runs for outsiders
 start only after a person has released them. The verdict of a reviewing agent on such a change does
 not count as an approval. An agent does not change the pipeline that checks it. The *Secure Software
-Delivery Handbook* shows an example with rights in {SSD:10.6} of the *Secure Software Delivery Handbook*.
+Delivery Handbook* shows an example with rights in {SSD:10.6}.
 
 **Why it is needed.** "Make the build green" is a goal that can be reached in two ways. One of them
 deletes the test. In the pipeline, nobody is watching which one is being taken.
@@ -702,7 +702,7 @@ it showed the model similar incidents from the past. Without either, the result 
 The agent of the coding environment stays away from production, as in Section 19.2.4. It sees only
 the masked, read-only view of Section 19.3.4. The one in operation has its own identity. After the
 incident, the correction takes the normal way: a test that fails, a change, a review. The *AI
-Systems Architecture Handbook* covers learning from incidents with AI systems in {AIS:21.5} of the *AI Systems Architecture Handbook*. The
+Systems Architecture Handbook* covers learning from incidents with AI systems in {AIS:21.5}. The
 *Detection and Incident Response Handbook* covers agents in the defence against attacks in
 {DIR:13.4}.
 

@@ -155,7 +155,7 @@ section names the differences. Figure 13.2 shows the agent file as a short map t
 
 **What it includes.** Plain text, in one folder, with an overview. Decision records, instructions
 for recurring changes, a glossary, a description of the architecture with diagrams as text.
-{SW:22.1} of the *Software Architecture Handbook* describes documentation close to the code. What lies outside, such as in a wiki, does not
+{SW:22.1} describes documentation close to the code. What lies outside, such as in a wiki, does not
 exist for most agents. Connections to such systems are possible and bring large amounts of text of
 uncertain age.
 
@@ -203,7 +203,7 @@ same way.
 
 **What it includes.** A glossary with 20 to 50 terms: definition, name in the code, and words that
 are not used. "Parcel, never shipment or package." Deviating names in old code are listed until they
-are replaced. {SW:8.2} of the *Software Architecture Handbook* introduces the ubiquitous language. The search by words is still one of the
+are replaced. {SW:8.2} introduces the ubiquitous language. The search by words is still one of the
 most important tools of an agent, and it finds what is called by its name.
 
 **Why it is needed.** In the ticket it says "voucher", in the code `coupon`, in the database
@@ -279,7 +279,7 @@ when somebody called a class `Manager`.
 
 **What it includes.** A module with an interface that can be understood without its inside.
 Dependencies that are visible and not hidden behind global state. Things that change together lie
-together. {SW:6.2} of the *Software Architecture Handbook* describes interfaces of modules. A test for this is the number of files one must
+together. {SW:6.2} describes interfaces of modules. A test for this is the number of files one must
 read in order to change one rule. Three is good, and 15 is a finding about the architecture and not
 about the agent.
 
@@ -443,7 +443,7 @@ responsible owner.
 **What it includes.** A catalogue in a repository, with reviews and versions. Each entry has a team
 that maintains it. Adoption is voluntary, except for a few that concern security. Teams see who uses
 what. New versions come as a pull request and not silently. The platform team looks after the
-catalogue and not after the contents. {SW:24.3} of the *Software Architecture Handbook* treats ownership.
+catalogue and not after the contents. {SW:24.3} treats ownership.
 
 **Why it is needed.** A catalogue without owners grows quickly and becomes a jumble sale. After a
 year, there are nine skills for tests. Everybody is afraid of the search, and writes a tenth.
@@ -458,7 +458,7 @@ executed.
 **What it includes.** Text in a skill influences an agent that has rights. Scripts in it are
 executed. Therefore: known source, fixed version, a person reads it completely, a scan. Changes are
 reviewed like code. Automatic installation at the wish of an agent is switched off. OpenSSF has
-published guidance on instructions for coding assistants. {SSD:10} of the *Secure Software Delivery Handbook* treats the protection in detail.
+published guidance on instructions for coding assistants. {SSD:10} treats the protection in detail.
 
 **Why it is needed.** "Here is a super-practical collection of 200 skills" is a sentence with which
 one once recommended toolbars for browsers. The text is readable, and this makes it less suspicious
@@ -564,7 +564,7 @@ it, pin a version, take the parts the team needs into its own catalogue and revi
 *Secure Software Delivery Handbook* treats extensions of agents in {SSD:10.3}. A configuration
 scanner such as AgentShield checks the agent's setup, not the application; its own page calls it a
 review aid and not a guarantee. Finding flaws in the application is the task of the security agents
-described in {SSD:6.3} of the *Secure Software Delivery Handbook* of the same handbook.
+described in {SSD:6.3} of the same handbook.
 
 **Why it is needed.** Layers spread from developer to developer because a single command installs
 them. A team where every engineer runs a different layer gets different plans, different reviews and

@@ -124,9 +124,9 @@ correction, customers become the evaluation.
 **What it includes.** Strategy, policy, risk tiers and platforms of the enterprise belong to the
 *Enterprise AI Governance Handbook* ({AIG:1.4}). Goals, patterns, retrieval, topologies, release and
 operation of a whole system belong to the *AI Systems Architecture Handbook* ({AIS:1.1}). The
-security of generated code in the delivery chain is described in {SSD:10} of the *Secure Software Delivery Handbook*, and a compact
+security of generated code in the delivery chain is described in {SSD:10}, and a compact
 introduction to the subject in
-{SW:25} of the *Software Architecture Handbook*. This book deals with the component, the repository and the team. It assumes that somebody
+{SW:25}. This book deals with the component, the repository and the team. It assumes that somebody
 has already decided to build.
 
 **Why it is needed.** A question such as "may we send this data to a model?" comes up in a code
@@ -190,7 +190,7 @@ separately.
 for each piece of data. The principles are old: information hiding dates from 1972. Their value has
 grown. A person can compensate for a bad boundary by asking a colleague. An agent has only its
 context, and this is limited (Chapter 2). A module whose rules fit on a few pages can be changed
-safely by both. {SW:6} of the *Software Architecture Handbook* describes how modules are formed.
+safely by both. {SW:6} describes how modules are formed.
 
 **Why it is needed.** Studies and experience point in the same direction. The DORA AI Capabilities
 Model of 2025 counts small batches and a good internal platform among the conditions under which AI
@@ -206,7 +206,7 @@ and completely.
 **Purpose.** It finds errors while their cause is still known.
 
 **What it includes.** Small commits, short-lived branches, automatic tests within minutes, frequent
-integration, early use by real people. {SW:21} of the *Software Architecture Handbook* describes the practices of delivery. With agents, the
+integration, early use by real people. {SW:21} describes the practices of delivery. With agents, the
 size of a change is no longer limited by the effort of writing. It must therefore be limited by a
 decision. The natural brake has disappeared, and a deliberate one takes its place.
 
@@ -236,7 +236,7 @@ within months, and nobody notices it until the first serious incident.
 
 **Purpose.** It makes it possible to notice that something correct is wrong.
 
-**What it includes.** The language of the business in names and models, as described in {SW:8} of the *Software Architecture Handbook*. The
+**What it includes.** The language of the business in names and models, as described in {SW:8}. The
 exceptions, and the reasons for them. The consequences of an error for real people. The history: why
 is there a second discount table? Conversations with those who do the work. Models know retail in
 general, from millions of texts. They do not know that this retailer accepts returned swimwear only
@@ -610,7 +610,7 @@ models and agents.
 **What it includes.** Approved models and tools behind one access. Prepared environments in which an
 agent can do no harm. Credentials that expire. Templates with evaluation and logging. Records of
 what agents have done. Advice in the first weeks. Security questions of the delivery chain are
-described in {SSD:10} of the *Secure Software Delivery Handbook*, and Chapter 19 covers the platform for agents. The team measures how long it
+described in {SSD:10}, and Chapter 19 covers the platform for agents. The team measures how long it
 takes until a new engineer can work with an agent safely.
 
 **Why it is needed.** If the official way takes three weeks, people use their own account on Monday

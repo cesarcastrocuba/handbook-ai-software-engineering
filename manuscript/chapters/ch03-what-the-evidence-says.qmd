@@ -316,7 +316,7 @@ through the way it is used.
 for security-relevant tasks. In an experiment with 47 people, those with an assistant wrote less
 secure code and rated it as more secure. A study from 2025 found that 21.7% of the packages
 recommended by open models did not exist, and 5.2% for commercial ones. The tools have improved
-since then, and the mechanisms remain. Attacks on the agents themselves have been added; {SSD:10} of the *Secure Software Delivery Handbook*
+since then, and the mechanisms remain. Attacks on the agents themselves have been added; {SSD:10}
 covers them.
 
 **Why it is needed.** The numbers from 2022 are quoted as if they were laws of nature. They describe

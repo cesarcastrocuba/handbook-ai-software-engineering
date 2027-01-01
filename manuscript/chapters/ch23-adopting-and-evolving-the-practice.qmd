@@ -294,7 +294,7 @@ one with an agent, we examine whether agents should be allowed. Both deserve the
 **What it includes.** "No customer data in prompts" becomes a filter. "Only approved packages"
 becomes a register. "Two people for payment" becomes an owner rule. What remains as text needs
 judgement. In the first year, the stance of the retailer shrank from eight sentences to five, since
-three had been taken over by technology. {SSD:17.1} of the *Secure Software Delivery Handbook* describes policy as code.
+three had been taken over by technology. {SSD:17.1} describes policy as code.
 
 **Why it is needed.** A guideline of 30 pages proves that one has thought about it. A filter proves
 that it does not happen. Auditors have started to notice the difference.
