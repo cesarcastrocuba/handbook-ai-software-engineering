@@ -1,11 +1,12 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "e650ef98aca455e7f12077bde2c1dece8632d70a",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "Agent OS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/buildermethods/agent-os"
     },
@@ -13,6 +14,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Aider",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/Aider-AI/aider"
     },
@@ -20,6 +22,7 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Amazon Bedrock Evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://aws.amazon.com/bedrock/evaluations/"
     },
@@ -46,6 +49,7 @@
       "category": "diagrams-as-code",
       "licence": "Apache-2.0",
       "name": "Archify",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/tt-a1i/archify"
     },
@@ -53,6 +57,7 @@
       "category": "llm-observability",
       "licence": "Elastic License 2.0",
       "name": "Arize Phoenix",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://phoenix.arize.com/"
     },
@@ -60,6 +65,7 @@
       "category": "desktop-operating-systems",
       "licence": "Apache-2.0",
       "name": "Bluefin",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/ublue-os/bluefin"
     },
@@ -67,6 +73,7 @@
       "category": "spec-driven-tools",
       "licence": "MIT",
       "name": "BMad Method",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/bmad-code-org/BMAD-METHOD"
     },
@@ -91,6 +98,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Cline",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/cline/cline"
     },
@@ -105,6 +113,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Continue",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/continuedev/continue"
     },
@@ -123,6 +132,7 @@
       "category": "diagrams-as-code",
       "licence": "MPL-2.0",
       "name": "D2",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://d2lang.com/"
     },
@@ -130,6 +140,7 @@
       "category": "agent-sandbox",
       "licence": "AGPL-3.0; hosted service commercial",
       "name": "Daytona",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.daytona.io/"
     },
@@ -137,6 +148,7 @@
       "category": "evaluation",
       "licence": "Apache-2.0",
       "name": "DeepEval",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/confident-ai/deepeval"
     },
@@ -158,6 +170,7 @@
       "category": "repository-context",
       "licence": "MIT",
       "name": "DeepWiki-Open",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/AsyncFuncAI/deepwiki-open"
     },
@@ -172,6 +185,7 @@
       "category": "container-runtime",
       "licence": "Apache-2.0 (Moby engine); Docker Desktop under its own terms",
       "name": "Docker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.docker.com/"
     },
@@ -186,6 +200,7 @@
       "category": "agent-sandbox",
       "licence": "Apache-2.0; hosted service commercial",
       "name": "E2B",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://e2b.dev/"
     },
@@ -193,6 +208,7 @@
       "category": "agent-desktop-apps",
       "licence": "Apache-2.0",
       "name": "Emdash",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/generalaction/emdash"
     },
@@ -203,6 +219,7 @@
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "ECC",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/affaan-m/everything-claude-code"
     },
@@ -224,6 +241,7 @@
       "category": "microvm",
       "licence": "Apache-2.0",
       "name": "Firecracker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
@@ -238,6 +256,7 @@
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "Gentle AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/Gentleman-Programming/gentle-ai"
     },
@@ -270,6 +289,7 @@
       "category": "repository-context",
       "licence": "MIT",
       "name": "Gitingest",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/coderamp-labs/gitingest"
     },
@@ -281,6 +301,7 @@
       "category": "coding-agents",
       "licence": "proprietary",
       "name": "Google Antigravity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://antigravity.google/"
     },
@@ -288,6 +309,7 @@
       "category": "repository-context",
       "licence": "commercial service",
       "name": "Code Wiki",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://codewiki.google/"
     },
@@ -313,6 +335,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Goose",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/block/goose"
     },
@@ -320,6 +343,7 @@
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "gstack",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/garrytan/gstack"
     },
@@ -327,6 +351,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "gVisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://gvisor.dev/"
     },
@@ -341,6 +366,7 @@
       "category": "llm-app-framework",
       "licence": "Apache-2.0",
       "name": "Haystack",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/deepset-ai/haystack"
     },
@@ -348,6 +374,7 @@
       "category": "terminals-for-agents",
       "licence": "Apache-2.0",
       "name": "Herdr",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/ogulcancelik/herdr"
     },
@@ -358,6 +385,7 @@
       "category": "evaluation",
       "licence": "MIT",
       "name": "Inspect",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai"
     },
@@ -372,6 +400,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "Kata Containers",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://katacontainers.io/"
     },
@@ -389,6 +418,7 @@
       "category": "llm-app-framework",
       "licence": "MIT",
       "name": "LangChain",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/langchain-ai/langchain"
     },
@@ -396,14 +426,15 @@
       "category": "llm-app-framework",
       "licence": "Apache-2.0",
       "name": "LangChain4j",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/langchain4j/langchain4j"
     },
     "langfuse": {
       "category": "llm-observability",
-      "except the enterprise directories": null,
-      "licence": "MIT",
+      "licence": "MIT, except the enterprise directories",
       "name": "Langfuse",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://langfuse.com/"
     },
@@ -411,6 +442,7 @@
       "category": "agent-framework",
       "licence": "MIT",
       "name": "LangGraph",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.langchain.com/langgraph"
     },
@@ -425,6 +457,7 @@
       "category": "llm-app-framework",
       "licence": "MIT",
       "name": "LlamaIndex",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/run-llama/llama_index"
     },
@@ -442,6 +475,7 @@
       "category": "software-factory",
       "licence": "Apache-2.0 core; ee/ directories under an enterprise licence",
       "name": "Mastra Factory",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/mastra-ai/mastra"
     },
@@ -449,6 +483,7 @@
       "category": "diagrams-as-code",
       "licence": "MIT",
       "name": "Mermaid",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/mermaid-js/mermaid"
     },
@@ -459,8 +494,9 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Foundry evaluations",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://learn.microsoft.com/azure/ai-foundry/concepts/observability"
+      "url": "https://learn.microsoft.com/azure/foundry/concepts/observability"
     },
     "mintlify": {
       "category": "documentation-platforms",
@@ -473,6 +509,7 @@
       "category": "llm-observability",
       "licence": "Apache-2.0",
       "name": "MLflow",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://mlflow.org/"
     },
@@ -487,6 +524,7 @@
       "category": "desktop-operating-systems",
       "licence": "MIT",
       "name": "Omarchy",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/basecamp/omarchy"
     },
@@ -514,6 +552,7 @@
       "category": "evaluation",
       "licence": "MIT",
       "name": "OpenAI Evals",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/openai/evals"
     },
@@ -521,6 +560,7 @@
       "category": "coding-agents",
       "licence": "MIT",
       "name": "OpenCode",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/sst/opencode"
     },
@@ -528,6 +568,7 @@
       "category": "coding-agents",
       "licence": "MIT",
       "name": "OpenHands",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/All-Hands-AI/OpenHands"
     },
@@ -535,6 +576,7 @@
       "category": "spec-driven-tools",
       "licence": "MIT",
       "name": "OpenSpec",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/Fission-AI/OpenSpec"
     },
@@ -542,6 +584,7 @@
       "category": "agent-desktop-apps",
       "licence": "MIT",
       "name": "Orca",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/stablyai/orca"
     },
@@ -549,6 +592,7 @@
       "category": "agent-coordination",
       "licence": "MIT",
       "name": "Paperclip",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/paperclipai/paperclip"
     },
@@ -559,6 +603,7 @@
       "category": "agent-desktop-apps",
       "licence": "MIT",
       "name": "Paradev",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/ParadevAI/Paradev"
     },
@@ -566,6 +611,7 @@
       "category": "diagrams-as-code",
       "licence": "GPL-3.0 (other licences available)",
       "name": "PlantUML",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://plantuml.com/"
     },
@@ -573,6 +619,7 @@
       "category": "evaluation",
       "licence": "MIT",
       "name": "promptfoo",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.promptfoo.dev/"
     },
@@ -580,6 +627,7 @@
       "category": "llm-app-framework",
       "licence": "MIT",
       "name": "Pydantic AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/pydantic/pydantic-ai"
     },
@@ -587,6 +635,7 @@
       "category": "evaluation",
       "licence": "Apache-2.0",
       "name": "Ragas",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/explodinggradients/ragas"
     },
@@ -601,6 +650,7 @@
       "category": "repository-context",
       "licence": "MIT",
       "name": "Repomix",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/yamadashy/repomix"
     },
@@ -608,6 +658,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Roo Code",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/RooCodeInc/Roo-Code"
     },
@@ -615,6 +666,7 @@
       "category": "agent-configuration",
       "licence": "MIT",
       "name": "Ruler",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/intellectronica/ruler"
     },
@@ -622,6 +674,7 @@
       "category": "agent-configuration",
       "licence": "MIT",
       "name": "Rulesync",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/dyoshikawa/rulesync"
     },
@@ -629,6 +682,7 @@
       "category": "llm-app-framework",
       "licence": "Apache-2.0",
       "name": "smolagents",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/huggingface/smolagents"
     },
@@ -636,6 +690,7 @@
       "category": "spec-driven-tools",
       "licence": "MIT",
       "name": "Spec Kit",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/github/spec-kit"
     },
@@ -643,6 +698,7 @@
       "category": "llm-app-framework",
       "licence": "Apache-2.0",
       "name": "Spring AI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/spring-projects/spring-ai"
     },
@@ -653,6 +709,7 @@
       "category": "diagrams-as-code",
       "licence": "Apache-2.0 tooling; hosted service is commercial",
       "name": "Structurizr",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://structurizr.com/"
     },
@@ -663,6 +720,7 @@
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "SuperClaude",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/SuperClaude-Org/SuperClaude_Framework"
     },
@@ -670,6 +728,7 @@
       "category": "coding-agent-layers",
       "licence": "MIT",
       "name": "Superpowers",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/obra/superpowers"
     },
@@ -684,6 +743,7 @@
       "category": "terminals-for-agents",
       "licence": "ISC",
       "name": "tmux",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/tmux/tmux"
     },
@@ -694,6 +754,7 @@
       "category": "llm-app-framework",
       "licence": "Apache-2.0",
       "name": "Vercel AI SDK",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/vercel/ai"
     },
@@ -704,6 +765,7 @@
       "category": "terminals-for-agents",
       "licence": "AGPL-3.0 client; MIT UI framework",
       "name": "Warp",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/warpdotdev/Warp"
     },
@@ -711,6 +773,7 @@
       "category": "llm-observability",
       "licence": "Apache-2.0 (SDK); hosted service is commercial",
       "name": "Weights & Biases Weave",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://wandb.ai/site/weave/"
     },
@@ -732,6 +795,7 @@
       "category": "coding-agents",
       "licence": "GPL-3.0, AGPL-3.0 and Apache-2.0 by component",
       "name": "Zed",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/zed-industries/zed"
     },
@@ -739,6 +803,7 @@
       "category": "terminals-for-agents",
       "licence": "MIT",
       "name": "Zellij",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/zellij-org/zellij"
     }
@@ -767,6 +832,7 @@
       "citation": "Agent Client Protocol. *Introduction and Specification*. agentclientprotocol.com, consulted December 2026.",
       "kind": "specification",
       "label": "Agent Client Protocol",
+      "reviewed": "2027-01-01",
       "title": "Introduction and Specification",
       "year": 2026
     },
@@ -774,6 +840,7 @@
       "citation": "Agent Skills. *Specification*. agentskills.io, consulted December 2026.",
       "kind": "specification",
       "label": "Agent Skills specification",
+      "reviewed": "2027-01-01",
       "title": "Specification",
       "year": 2026
     },
@@ -784,6 +851,7 @@
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
       "kind": "specification",
       "label": "Model Context Protocol",
+      "reviewed": "2027-01-01",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
@@ -791,12 +859,14 @@
       "citation": "Agentic AI Foundation. *AGENTS.md*, open format. agents.md.",
       "kind": "specification",
       "label": "AGENTS.md",
+      "reviewed": "2027-01-01",
       "title": "AGENTS.md"
     },
     "aics-1999-software-engineering-code": {
       "citation": "ACM and IEEE Computer Society. *Software Engineering Code of Ethics and Professional Practice*. 1999.",
       "kind": "guideline",
       "label": "Software Engineering Code of Ethics and Professional Practice",
+      "reviewed": "2027-01-01",
       "title": "Software Engineering Code of Ethics and Professional Practice",
       "year": 1999
     },
@@ -869,6 +939,7 @@
     "bainbridge-1983-ironies-automation": {
       "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Ironies of Automation",
       "year": 1983
     },
@@ -982,6 +1053,7 @@
     "brown-c4-model-visualising": {
       "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "The C4 Model for Visualising Software Architecture"
     },
     "brynjolfsson-2026-canaries-coal-mine": {
@@ -1100,6 +1172,7 @@
       "citation": "Conventional Commits. *Conventional Commits Specification*, version 1.0.0.",
       "kind": "specification",
       "label": "Conventional Commits",
+      "reviewed": "2027-01-01",
       "title": "Conventional Commits Specification"
     },
     "conway-1968-how-do-committees": {
@@ -1123,6 +1196,7 @@
     "cunningham-1992-wycash-portfolio-management": {
       "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The WyCash Portfolio Management System",
       "year": 1992
     },
@@ -1159,6 +1233,7 @@
     "dora-2024-accelerate-state-devops": {
       "citation": "DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Accelerate State of DevOps Report",
       "year": 2024
     },
@@ -1168,12 +1243,14 @@
       ],
       "citation": "DORA. *DORA AI Capabilities Model*. Google Cloud, 2025.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "DORA AI Capabilities Model",
       "year": 2025
     },
     "dora-2025-state-ai-assisted": {
       "citation": "DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "State of AI-assisted Software Development",
       "year": 2025
     },
@@ -1191,6 +1268,7 @@
       "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
       "kind": "law",
       "label": "Directive (EU) 2019/790",
+      "reviewed": "2027-01-01",
       "title": "Directive on Copyright and Related Rights in the Digital Single Market",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "year": 2019
@@ -1199,6 +1277,7 @@
       "citation": "Directive (EU) 2024/2853 on liability for defective products. 2024.",
       "kind": "law",
       "label": "Directive (EU) 2024/2853",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
       "year": 2024
     },
@@ -1209,6 +1288,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -1221,6 +1301,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -1232,6 +1313,7 @@
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
@@ -1272,18 +1354,21 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Evolutionary Architectures",
       "year": 2022
     },
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Accelerate: The Science of Lean Software and DevOps",
       "year": 2018
     },
     "forsgren-2021-space-developer-productivity": {
       "citation": "Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. \"The SPACE of Developer Productivity\". *ACM Queue*, 19(1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The SPACE of Developer Productivity",
       "year": 2021
     },
@@ -1344,6 +1429,7 @@
     "gitclear-2026-maintainability-gap-ai": {
       "citation": "GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "The Maintainability Gap: AI Code Quality in 2026",
       "year": 2026
     },
@@ -1415,6 +1501,7 @@
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
@@ -1443,6 +1530,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 25059:2023",
+      "reviewed": "2027-01-01",
       "title": "Software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Quality model for AI systems",
       "year": 2023
     },
@@ -1453,6 +1541,7 @@
       "citation": "ISO/IEC/IEEE 12207:2026. *Systems and software engineering: Software life cycle processes*. 2026.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 12207:2026",
+      "reviewed": "2027-01-01",
       "title": "Systems and software engineering: Software life cycle processes",
       "year": 2026
     },
@@ -1463,6 +1552,7 @@
       "citation": "ISO/IEC/IEEE 29119. *Software and systems engineering — Software testing*, several parts.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 29119",
+      "reviewed": "2027-01-01",
       "title": "Software and systems engineering — Software testing"
     },
     "iso-iec-ieee-29148-2018-2018-systems-software-engineering": {
@@ -1472,6 +1562,7 @@
       "citation": "ISO/IEC/IEEE 29148:2018. *Systems and software engineering — Life cycle processes — Requirements engineering*.",
       "kind": "standard",
       "label": "ISO/IEC/IEEE 29148:2018",
+      "reviewed": "2027-01-01",
       "title": "Systems and software engineering — Life cycle processes — Requirements engineering",
       "year": 2018
     },
@@ -1494,6 +1585,7 @@
       "edition": "2025",
       "kind": "standard",
       "label": "ISO/IEC TS 42119-2:2025",
+      "reviewed": "2027-01-01",
       "title": "Artificial intelligence — Testing of AI — Part 2 — Overview of testing AI systems",
       "year": 2025
     },
@@ -1618,6 +1710,7 @@
     "liu-2026-agent-skills-wild": {
       "citation": "Liu, Y. et al. \"Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale\". arXiv 2601.10338, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale",
       "year": 2026
     },
@@ -1630,6 +1723,7 @@
     "lu-2023-responsible-ai-best": {
       "citation": "Lu, Q., Zhu, L., Whittle, J. and Xu, X. *Responsible AI: Best Practices for Creating Trustworthy AI Systems*. Addison-Wesley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Responsible AI: Best Practices for Creating Trustworthy AI Systems",
       "year": 2023
     },
@@ -1648,6 +1742,7 @@
     "madr-contributors-markdown-architectural-decision": {
       "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Markdown Architectural Decision Records (MADR)"
     },
     "majors-2026-observability-engineering": {
@@ -1797,12 +1892,14 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Documenting Architecture Decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
       "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Release It! Design and Deploy Production-Ready Software",
       "year": 2018
     },
@@ -1819,6 +1916,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
@@ -1829,6 +1927,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -1857,11 +1956,13 @@
       "citation": "OpenAPI Initiative. *OpenAPI Specification*, version 3.1.",
       "kind": "specification",
       "label": "OpenAPI Specification",
+      "reviewed": "2027-01-01",
       "title": "OpenAPI Specification"
     },
     "openssf-2025-security-focused-ai": {
       "citation": "OpenSSF. *Security-Focused Guide for AI Code Assistant Instructions*. 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Security-Focused Guide for AI Code Assistant Instructions",
       "year": 2025
     },
@@ -1869,6 +1970,7 @@
       "citation": "OpenTelemetry. *Semantic Conventions for Generative AI Systems*. Cloud Native Computing Foundation, in development.",
       "kind": "specification",
       "label": "OpenTelemetry semantic conventions for generative AI",
+      "reviewed": "2027-01-01",
       "title": "Semantic Conventions for Generative AI Systems"
     },
     "osmani-2025-beyond-vibe-coding": {
@@ -1890,6 +1992,7 @@
       "citation": "OWASP. *Application Security Verification Standard*, version 5.0. 2025.",
       "kind": "standard",
       "label": "Application Security Verification Standard",
+      "reviewed": "2027-01-01",
       "title": "Application Security Verification Standard",
       "year": 2025
     },
@@ -1897,6 +2000,7 @@
       "citation": "OWASP Foundation. *CycloneDX Bill of Materials Specification*.",
       "kind": "specification",
       "label": "CycloneDX",
+      "reviewed": "2027-01-01",
       "title": "CycloneDX Bill of Materials Specification"
     },
     "ozkaya-2020-what-is-really": {
@@ -2027,6 +2131,7 @@
     "reinertsen-2009-principles-product-development": {
       "citation": "Reinertsen, D. G. *The Principles of Product Development Flow: Second Generation Lean Product Development*. Celeritas Publishing, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Principles of Product Development Flow: Second Generation Lean Product Development",
       "year": 2009
     },
@@ -2097,6 +2202,7 @@
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Hidden Technical Debt in Machine Learning Systems",
       "year": 2015
     },
@@ -2121,6 +2227,7 @@
     "skelton-2025-team-topologies-organizing": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
       "year": 2025
     },
@@ -2173,12 +2280,14 @@
     "stack-overflow-2026-developer-survey": {
       "citation": "Stack Overflow. *Developer Survey*, 2025 and 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Developer Survey",
       "year": 2026
     },
     "strathern-1997-improving-ratings-audit": {
       "citation": "Strathern, M. \"'Improving Ratings': Audit in the British University System\". *European Review*, 5(3), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "'Improving Ratings': Audit in the British University System",
       "year": 1997
     },
@@ -2249,6 +2358,7 @@
       "citation": "W3C. *Trace Context*. W3C Recommendation, 2021.",
       "kind": "standard",
       "label": "W3C Trace Context",
+      "reviewed": "2027-01-01",
       "title": "Trace Context",
       "year": 2021
     },
@@ -2496,6 +2606,7 @@
         "skill"
       ],
       "note": "An open format; the file is read by agents of several providers.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:13.1",
       "term": "AGENTS.md"
     },
@@ -2568,6 +2679,7 @@
         "specification"
       ],
       "note": "Makes visible what the agent decided where the task was silent, so a person can approve or correct it.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:12.6",
       "term": "Assumption list"
     },
@@ -2921,6 +3033,7 @@
       ],
       "definition": "The care for what agents find, read and are told in a repository.",
       "note": "Covers instruction files, skills, hooks and what agents can find in the repository.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:13",
       "term": "Context engineering for a codebase"
     },
@@ -2947,6 +3060,7 @@
         "unit-cost"
       ],
       "note": "Divides by the changes still in place later, so rework and dropped runs count against the result.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:21.4",
       "term": "Cost per lasting change"
     },
@@ -3066,6 +3180,7 @@
         "harness"
       ],
       "note": "Prepares input and checks output around the model; most of the code of a model-backed component lives here.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:5.4",
       "term": "Deterministic shell"
     },
@@ -3098,6 +3213,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -3124,6 +3240,7 @@
       ],
       "definition": "Easy Approach to Requirements Syntax",
       "full_name": "Easy Approach to Requirements Syntax",
+      "reviewed": "2027-01-01",
       "term": "EARS"
     },
     "erosion": {
@@ -3135,6 +3252,7 @@
         "configuration-drift"
       ],
       "note": "Each change is sensible on its own; fitness functions and metric gates make the loss visible.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:17.1",
       "term": "Erosion"
     },
@@ -3218,6 +3336,7 @@
       ],
       "definition": "Refusing the operation when a protection is not available.",
       "note": "When a protection such as a scanner or broker is not available, the operation is refused, not let through.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:19.6",
       "term": "Failing closed"
     },
@@ -3349,6 +3468,7 @@
       ],
       "definition": "Expectations that are applied to the result and not shown to the author.",
       "note": "The author, person or agent, cannot tune the result to cases it never sees.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:14.6",
       "term": "Hidden cases"
     },
@@ -3442,6 +3562,7 @@
       ],
       "definition": "Large language model",
       "full_name": "Large language model",
+      "reviewed": "2027-01-01",
       "term": "LLM"
     },
     "loop-scheduled": {
@@ -3454,6 +3575,7 @@
         "background-agent"
       ],
       "note": "Ends when it is stopped or expires; a goal ends when its condition holds.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:20.4.7",
       "term": "Loop (scheduled)"
     },
@@ -3463,6 +3585,7 @@
       ],
       "definition": "Markdown Architectural Decision Records",
       "full_name": "Markdown Architectural Decision Records",
+      "reviewed": "2027-01-01",
       "term": "MADR"
     },
     "mcp-acronym": {
@@ -3505,6 +3628,7 @@
       ],
       "definition": "An independent organization that evaluates AI systems",
       "full_name": "An independent organization that evaluates AI systems",
+      "reviewed": "2027-01-01",
       "term": "METR"
     },
     "metric-gate": {
@@ -3561,6 +3685,7 @@
       ],
       "definition": "The way in which a person and an agent share a task.",
       "note": "Completion, conversation and delegation; the person chooses per task.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:11.1",
       "term": "Mode of work"
     },
@@ -3634,6 +3759,7 @@
       },
       "definition": "National Institute of Standards and Technology, United States",
       "full_name": "National Institute of Standards and Technology",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.2.1",
       "term": "NIST"
     },
@@ -3663,6 +3789,7 @@
       },
       "definition": "Open Worldwide Application Security Project",
       "full_name": "Open Worldwide Application Security Project",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:19.4.5",
       "term": "OWASP"
     },
@@ -3722,6 +3849,7 @@
         "skill"
       ],
       "note": "Installs several extensions, such as skills, hooks and tool servers, together with one version.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:13.4.6",
       "term": "Plugin"
     },
@@ -3887,6 +4015,7 @@
         "agent-runtime"
       ],
       "note": "Runs the loop, stores the state and enforces limits; everything except the model's choice.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:8.1",
       "term": "Runtime of an agent"
     },
@@ -3989,6 +4118,7 @@
       },
       "definition": "Supply-chain Levels for Software Artifacts",
       "full_name": "Supply-chain Levels for Software Artifacts",
+      "reviewed": "2027-01-01",
       "term": "SLSA"
     },
     "software-factory": {
@@ -4010,6 +4140,7 @@
       ],
       "definition": "Satisfaction, performance, activity, communication and collaboration, efficiency",
       "full_name": "Satisfaction, performance, activity, communication and collaboration, efficiency",
+      "reviewed": "2027-01-01",
       "term": "SPACE"
     },
     "spec-anchored": {
@@ -4092,6 +4223,7 @@
       ],
       "definition": "Structured Query Language",
       "full_name": "Structured Query Language",
+      "reviewed": "2027-01-01",
       "term": "SQL"
     },
     "ssdf-acronym": {
@@ -4103,6 +4235,7 @@
       },
       "definition": "Secure Software Development Framework",
       "full_name": "Secure Software Development Framework",
+      "reviewed": "2027-01-01",
       "term": "SSDF"
     },
     "stage-of-adoption": {
@@ -4163,6 +4296,7 @@
       ],
       "definition": "An instruction with a date and a condition for its removal.",
       "note": "Carries a date and a condition, so the instruction leaves the file when it no longer helps.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:13.6",
       "term": "Temporary line"
     },
@@ -4192,6 +4326,7 @@
       "not_confused_with": [
         "context-window"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:AIG:4.5",
       "term": "Token"
     },
@@ -4236,6 +4371,7 @@
       ],
       "definition": "Deciding how a result will be proved before it is created.",
       "note": "How a result will be proved is decided before an agent creates it.",
+      "reviewed": "2027-01-01",
       "source": "book:AIE:14",
       "term": "Verification-first development"
     },
