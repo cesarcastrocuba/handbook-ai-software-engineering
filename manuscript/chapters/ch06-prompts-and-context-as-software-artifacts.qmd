@@ -82,7 +82,7 @@ of the whole application.
 
 **What it includes.** The bundle is loaded as configuration, with a signature or at least an exact
 version. The same steps apply as for code: review, evaluation, gradual release, switching back.
-{SW:21.5} describes flags and gradual delivery. A convenient editor in a web interface is allowed as
+{SW:21.5} of the *Software Architecture Handbook* describes flags and gradual delivery. A convenient editor in a web interface is allowed as
 long as it creates a pull request. An editor that writes directly into production is not.
 
 **Why it is needed.** Specialists want to correct texts without waiting for a release. This is
@@ -197,7 +197,7 @@ the brand or a safety notice.
 **What it includes.** A fragment has a name, an owner and a version. The using prompt names the
 version, like a dependency. A list shows who uses it. Changes are evaluated with the cases of all
 users. Reuse is worthwhile for rules that must be the same everywhere. For wording that merely
-happens to be similar, two copies are better. {SW:2.2} describes the coupling that arises otherwise.
+happens to be similar, two copies are better. {SW:2.2} of the *Software Architecture Handbook* describes the coupling that arises otherwise.
 
 **Why it is needed.** Between two functions, a shared part has an interface that hides the inside.
 Between two prompts, there is no interface. Every word of the fragment touches every other word in
@@ -275,7 +275,7 @@ step in {AIS:7.3}. Figure 6.3 shows that the context is the result of a program 
 
 **What it includes.** Each part has a type, a source, a priority and an estimated size. The builder
 arranges, shortens and renders. It has no access to the network. The data are loaded beforehand and
-passed in, so that it can be tested without anything else. {SW:5.5} describes this separation of a
+passed in, so that it can be tested without anything else. {SW:5.5} of the *Software Architecture Handbook* describes this separation of a
 functional core from its surroundings.
 
 ```python
@@ -334,7 +334,7 @@ note of where it came from.
 **What it includes.** Rights are examined when loading and not left to the prompt. Each part carries
 its origin and its degree of trust. Text from customers, suppliers and the web counts as foreign. If
 foreign parts are present, tools with an effect can be switched off for this call. The record names
-the parts used without copying their content. {SEC:20.2} covers the security of data and retrieval.
+the parts used without copying their content. {SEC:20.2} of the *Security Architecture Handbook* covers the security of data and retrieval.
 
 **Why it is needed.** "Do not mention the internal note" is an invitation. Everything in the context
 can appear in the output, by accident or on skilful request. The only internal note that is certain

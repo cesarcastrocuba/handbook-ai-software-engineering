@@ -109,7 +109,7 @@ framework.
 concepts of their own, prompts of their own and a quick rhythm of changes. Questions: can the full
 context be seen? Can steps be checked before their effect? Where is the state, and in which format?
 How large is the detour if the framework does not fit? Engines for durable workflows exist
-independently of AI and solve the hard part, which is resumption. {SW:15.2} describes orchestration.
+independently of AI and solve the hard part, which is resumption. {SW:15.2} of the *Software Architecture Handbook* describes orchestration.
 
 | Kind | Examples | What it gives |
 | :--- | :--- | :--- |
@@ -226,7 +226,7 @@ finds no refund and is helpful.
 **What it includes.** The process is stored and ended. An event wakes it. Every wait has a time
 limit and a defined behaviour afterwards. After waking up, the facts are loaded again: is the order
 still open, does the price still apply, does the approval still fit? Approvals refer to an exact
-proposal and expire. {SW:15.2} treats long transactions with sagas.
+proposal and expire. {SW:15.2} of the *Software Architecture Handbook* treats long transactions with sagas.
 
 **Why it is needed.** Between Friday evening and Monday morning, the world changes. An agent that
 continues exactly where it stopped acts on Friday's knowledge. People ask, "Is that still current?"
@@ -242,7 +242,7 @@ The runtime needs this question as a step.
 old states, let old processes finish with the old code, or end them in an orderly way with a message
 to a person. The choice depends on duration and number. A test loads real states of the past
 versions with the new code. The model's version belongs here too. A process begun with one bundle is
-best finished with it. {SW:10.7} describes the evolution of schemas.
+best finished with it. {SW:10.7} of the *Software Architecture Handbook* describes the evolution of schemas.
 
 **Why it is needed.** For a web request that lasts 200 milliseconds, a release is a clear boundary.
 For a process of three days, there is always somebody in the middle. A release then meets states
@@ -306,7 +306,7 @@ outside the model in {AIS:10.4}. Figure 8.3 shows that permissions are the inter
 **What it includes.** The permitted step is the intersection: what the user may do, what this agent
 may do, and what is planned in this state. In the state "clarifying", there are only reading tools.
 The refund appears after a successful check. Credentials are issued for this duration and this step.
-{SEC:9.5} describes identities of agents, and {SEC:20.3} describes isolation and guardrails.
+{SEC:9.5} of the *Security Architecture Handbook* describes identities of agents, and {SEC:20.3} of the *Security Architecture Handbook* describes isolation and guardrails.
 
 **Why it is needed.** A tool that is not offered cannot be called wrongly. It also cannot be called
 because a sentence in a customer's photo asked for it. Leaving out is the only rule that every model
@@ -439,7 +439,7 @@ once.
 **What it includes.** The runtime creates the key when it stores the intention. It results from the
 process and the step and not from the time or from the model's text. The receiving service stores
 key and result. A second call returns the first result. If the content differs with the same key,
-this is an error. {SW:12.3} describes the design of such interfaces. Services without support
+this is an error. {SW:12.3} of the *Software Architecture Handbook* describes the design of such interfaces. Services without support
 receive a small layer in front of them that keeps the keys.
 
 **Why it is needed.** A model formulates the same intention a little differently the second time.
@@ -456,7 +456,7 @@ maximum number and a common budget.
 **What it includes.** Only for errors that are declared as temporary. Waiting times that grow and
 contain chance, as Brooker describes for services at Amazon. Two or three attempts. Repetition takes
 place at a single level. If the library, the tool and the agent each try three times, there are 27
-calls. The model does not decide on repetition, because it does not know the load. {SW:15.4} treats
+calls. The model does not decide on repetition, because it does not know the load. {SW:15.4} of the *Software Architecture Handbook* treats
 timeouts, retries and circuit breakers.
 
 **Why it is needed.** Agents are repeaters by nature. If a tool does not work, they try it
@@ -473,7 +473,7 @@ terms.
 **What it includes.** For each changing tool, the counterpart is defined: cancel the return, block
 the label, release the reservation. The runtime knows the completed steps and executes the
 compensations in reverse order. They are repeatable themselves and can fail, so there is a place for
-people at the end. Steps without a counterpart come as late as possible in the sequence. {SW:15.2}
+people at the end. Steps without a counterpart come as late as possible in the sequence. {SW:15.2} of the *Software Architecture Handbook*
 explains sagas.
 
 **Why it is needed.** "Undo it" sounds like a task for a clever agent. In a half-finished state,

@@ -46,7 +46,7 @@ current edition before you rely on a field name, a clause or a date.
 
 : References on secure development
 
-The *Secure Software Delivery Handbook* treats these references in depth. {SSD:10} covers
+The *Secure Software Delivery Handbook* treats these references in depth. {SSD:10} of the *Secure Software Delivery Handbook* covers
 development with AI.
 
 ## G.3 Quality, Requirements and Architecture

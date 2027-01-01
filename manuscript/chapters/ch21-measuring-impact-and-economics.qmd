@@ -89,7 +89,7 @@ first were gained dishonestly.
 
 **What it includes.** Delivery frequency with change failure rate. Time for the review with errors
 found later. Costs per run with accepted results. Share of agents with rework. Both appear side by
-side, on the same page. {SW:24.4} treats delivery performance and architecture.
+side, on the same page. {SW:24.4} of the *Software Architecture Handbook* treats delivery performance and architecture.
 
 **Why it is needed.** Any single figure can be improved by making something else worse. Usually,
 this happens without malice. One simply looks at where the light is.
@@ -417,7 +417,7 @@ maintaining twice as many unused ones. Efficiency then accelerates the growth of
 **What it includes.** Forecast by kinds of work and quantity, not by head. Prices per token fall,
 and consumption per task rises, usually faster. Warnings at 70 and 90%. No hard stop in the middle
 of the month for people who are working. Expensive kinds of work are examined and not expensive
-persons. Contracts with a short term, since the market changes quickly.
+people. Contracts with a short term, since the market changes quickly.
 
 **Why it is needed.** The price per token has been falling for years. The bill has been rising for
 years. Both are true because we have found something to do with it.

@@ -175,7 +175,7 @@ costs, limits that cannot be enforced and rules that nobody can follow.
 
 General software architecture is described in the *Software Architecture Handbook*, with {SW:25} as
 the bridge to this book. The *Secure Software Delivery Handbook* deepens the protection of delivery,
-with {SSD:10} on development with AI. {SEC:20} treats the security of AI systems and {DIR:21} the
+with {SSD:10} on development with AI. {SEC:20} of the *Security Architecture Handbook* treats the security of AI systems and {DIR:21} of the *Detection and Incident Response Handbook* the
 response to incidents.
 
 ## C.11 Viewpoints

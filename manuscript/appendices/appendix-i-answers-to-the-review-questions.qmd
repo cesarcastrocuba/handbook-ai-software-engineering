@@ -419,7 +419,7 @@ decision table and the worked example. Try each question before reading its answ
 4. Foreign content that an agent reads and follows as a task, a secret within its reach, and a way
    out to send it. An instruction in an issue need only work once in a thousand, and agents read a
    thousand issues a week, so runs that read foreign content get no secret and no way out, and
-   commissions come only from authorized persons (Section 19.4).
+   commissions come only from authorized people (Section 19.4).
 5. The damage was limited by having no permanent secret in the environment, a short-lived token, a
    network list that blocked the attacker's address, a record rule that raised the alarm and a stop
    for all runs. It was caused by the team's own fallback to the public register, kept in the image

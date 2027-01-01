@@ -9,7 +9,7 @@ A component with a model can be correct and still be useless. It answers after e
 costs more than the process it was meant to relieve. It fails when the supplier has a bad afternoon.
 It cannot be changed, because nobody knows what would then change with it. These properties are not
 created by the model. They are created by the code around it, and for each of them there are
-tactics: small, named design decisions with a known effect and a known price. {SW:3} introduces
+tactics: small, named design decisions with a known effect and a known price. {SW:3} of the *Software Architecture Handbook* introduces
 tactics in general. This chapter shows what becomes of them when the dependency behind them is slow,
 expensive and talkative. It ends with an assistant that had been protected against failures so
 carefully that the protection caused the greatest one of all.
@@ -48,7 +48,7 @@ the usable answer.
 **What it includes.** Loading of facts. Network and queue at the supplier. Time to the first word,
 which grows with the length of the context. Time per further word, which grows with the length of
 the answer. Checks afterwards. Several rounds with tools multiply everything. Values are given as
-percentiles, such as the 50th and the 95th. An average hides the customers who gave up. {SW:19.1}
+percentiles, such as the 50th and the 95th. An average hides the customers who gave up. {SW:19.1} of the *Software Architecture Handbook*
 describes latency and its distribution.
 
 **Why it is needed.** Teams change the model because the answer takes six seconds. The breakdown
@@ -190,7 +190,7 @@ so nobody complained but finance.
 **What it includes.** Classification, extraction and rewording are often solved by small models.
 Difficult reasoning is not. A router distributes, or the small model begins and the large one takes
 over in cases of doubt. The second way is worthwhile only if doubt is recognized reliably. The
-comparison refers to cost per correct result, including the repeated attempts. {SA:19.7} treats the
+comparison refers to cost per correct result, including the repeated attempts. {SA:19.7} of the *Solutions Architecture Handbook* treats the
 economics.
 
 **Why it is needed.** Development begins with the largest model, for good reasons: it shows whether
@@ -207,7 +207,7 @@ in the plan helps.
 question about another order is a different one. Similar questions are delicate, since "Can I return
 it?" and "Can I return it opened?" are very similar. Permitted for general information, never for
 personal answers. Expiry follows the source. The *AI Systems Architecture Handbook* tells of a cache
-on Christmas Eve in {AIS:17.6}. {SW:10.6} describes caching in general.
+on Christmas Eve in {AIS:17.6}. {SW:10.6} of the *Software Architecture Handbook* describes caching in general.
 
 **Why it is needed.** A hit rate of 30% sounds like 30% less cost. The hits are the short and cheap
 questions. The saving in money was 6%, and in return, there was a new class of errors. Calculate
@@ -256,7 +256,7 @@ The supplier will fail. It is only unknown when. This section describes what the
 
 At system level, the *AI Systems Architecture Handbook* covers the safe state, levels of operation
 and the stop switch in {AIS:15.4}. It also covers provider failure and the second model in
-{AIS:19.2}.
+{AIS:19.2} of the *AI Systems Architecture Handbook*.
 
 Figure 9.3 shows that one place decides on retries, and every way out ends in something useful.
 
@@ -272,7 +272,7 @@ on to all calls.
 **What it includes.** The deadline applies to the whole operation, for instance eight seconds where
 the goal is four. Every part receives what remains. A retry takes place only if enough time is left.
 With streaming, there are two limits: until the first word and between two words. Calls whose
-deadline has passed are ended at the supplier as well. {SW:15.4} describes the basis.
+deadline has passed are ended at the supplier as well. {SW:15.4} of the *Software Architecture Handbook* describes the basis.
 
 **Why it is needed.** Each layer has a timeout of ten seconds, and each considers this moderate.
 Three layers in sequence make thirty. The user left after eight, and the system is still working on
@@ -383,7 +383,7 @@ the model of a running system in {AIS:23.1}. Figure 9.4 shows that a change of m
 **What it includes.** Name and version, parameters, prompt, limits for length, prices, peculiarities
 of the format. All of this is in the bundle and the adapter. Assumptions outside it are searched
 for: a test expects a certain wording, a report counts words, a timeout was set for the old model.
-{SW:3.2} describes tactics for modifiability. The list of places is created at the first change and
+{SW:3.2} of the *Software Architecture Handbook* describes tactics for modifiability. The list of places is created at the first change and
 becomes shorter with each further one.
 
 **Why it is needed.** Hidden dependencies do not have the name of the model in them. They look like
@@ -497,7 +497,7 @@ model.
 word and in total. The reason for the end. Number of attempts. Outcome in terms of the domain.
 Results of the checks. The identity of the trace. OpenTelemetry defines names for this in its
 conventions for generative AI. These were still marked as in development in 2026, so the mapping
-lies in one place. {SW:20.1} describes instrumentation.
+lies in one place. {SW:20.1} of the *Software Architecture Handbook* describes instrumentation.
 
 **Why it is needed.** The data are created in one place, the adapter, or in twenty. In the second
 case, the reason for the end is missing in three of them. These three are where the disturbance is.
@@ -529,7 +529,7 @@ useful.
 **What it includes.** Renewed contact within three days. Transfer to a person. Abandonment.
 Corrections by the user. Rate of rejected outputs. Distribution of topics and languages. A daily
 sample that people or a checked judge evaluate. Thumbs up and down are weak, because few people
-press them, and mostly when they are annoyed. {DIR:21} treats the detection of attacks against such
+press them, and mostly when they are annoyed. {DIR:21} of the *Detection and Incident Response Handbook* treats the detection of attacks against such
 systems.
 
 **Why it is needed.** All technical curves are green: quick, available, inexpensive. The assistant
@@ -561,7 +561,7 @@ begins.
 fallback active for more than an hour. Others are unknown values in a contract and a collapse in the
 rate of reuse. Each has a short instruction. Fluctuations in quality are not a matter for the night.
 They belong in the daily overview, because nobody corrects a prompt sensibly at three in the
-morning. {SW:20.3} describes goals for components.
+morning. {SW:20.3} of the *Software Architecture Handbook* describes goals for components.
 
 **Why it is needed.** A model produces variation, and every naive alert reacts to it. After three
 weeks, everybody has muted the channel. The one important message then arrives in good company.

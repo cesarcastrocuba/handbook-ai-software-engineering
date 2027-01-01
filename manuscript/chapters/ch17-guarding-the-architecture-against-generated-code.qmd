@@ -104,7 +104,7 @@ for the thirtieth time in the best of moods.
 **What it includes.** Violations of the intended dependencies. The number of files that change
 together for one feature. The share of duplicated blocks. The number of public functions. Cycles.
 The trend is more important than the value. A graph per month with a line for the start of the use
-of agents often starts the conversation. {SW:23.2} describes technical debt.
+of agents often starts the conversation. {SW:23.2} of the *Software Architecture Handbook* describes technical debt.
 
 **Why it is needed.** Whoever examines the architecture once a year used to be cautious. With five
 times the number of changes, a year corresponds to five. The examination then finds a different
@@ -149,7 +149,7 @@ check.
 **What it includes.** From "The domain is independent" becomes "No file in `domain` imports from
 `adapters`, the web framework or the database library". Tools exist for all common languages, and a
 script of 50 lines is often sufficient. Few rules, seldom more than fifteen. Every one refers to a
-decision record. {SW:6.3} describes the enforcement of boundaries.
+decision record. {SW:6.3} of the *Software Architecture Handbook* describes the enforcement of boundaries.
 
 **Why it is needed.** A decision without a check is a request. People comply with requests if they
 know them and have time. Both conditions are becoming rarer.
@@ -259,7 +259,7 @@ Figure 17.3 shows that the dangerous copies are those that must change together.
 **What it includes.** Not every similarity is a duplicate. The question is whether the places must
 change for the same reason. The rounding of prices: yes. Two forms that happen to have the same
 fields: no. Tools find identical and similar blocks. Different code with the same rule is not found
-by them, and here, agents help with a question to the code: "Where is the price rounded?" {SW:2.2}
+by them, and here, agents help with a question to the code: "Where is the price rounded?" {SW:2.2} of the *Software Architecture Handbook*
 describes coupling by meaning.
 
 **Why it is needed.** Two copies are identical on the day they are created. Then one of them is
@@ -302,7 +302,7 @@ find the old way, consider it valid and bring it back to life.
 **Purpose.** It keeps the repayment plannable.
 
 **What it includes.** Conscious debt has an entry: what, why, what it costs, when to repay.
-{SW:23.2} treats classification. What has crept in is found by measuring and added to the list. The
+{SW:23.2} of the *Software Architecture Handbook* treats classification. What has crept in is found by measuring and added to the list. The
 order follows how often the place is changed. A bad module that nobody touches can stay bad. Agents
 lower the price of repayment, and thus more of it is worthwhile than before.
 
@@ -395,7 +395,7 @@ history.
 **What it includes.** Interfaces, events and shared tables have a machine-readable description. The
 pipeline compares it with the previous version and classifies: compatible, risky, break. The readers
 are listed. For anything except compatible, the owner must agree. In Chapter 11, such a check would
-have stopped the renaming within seconds. {SW:12.4} and {SW:14.5} treat evolution.
+have stopped the renaming within seconds. {SW:12.4} and {SW:14.5} of the *Software Architecture Handbook* treat evolution.
 
 **Why it is needed.** Reviewers see 14 changed lines. The check sees 31 repositories. It has no
 opinion on whether the change is right. It only knows whom it concerns.
@@ -484,7 +484,7 @@ run, there will then be many lines. This is not a question of discipline.
 
 **What it includes.** Folders according to the domain: `pricing/discounts`, not `services/impl`. A
 short text in each module: what belongs here and what does not. The public interface in one file.
-Names from the glossary. {SW:5.6} describes the mapping of the architecture to the code. A test:
+Names from the glossary. {SW:5.6} of the *Software Architecture Handbook* describes the mapping of the architecture to the code. A test:
 give an agent ten tasks and ask only for the place at which it would begin. If it is wrong in three,
 the structure is unclear, and not the agent.
 
@@ -531,7 +531,7 @@ fits.
 
 **What it includes.** If the same rule is violated by many for good reasons, it is examined. Perhaps
 a boundary is in the wrong place or a port is missing. The change takes place deliberately: record,
-new rule, conversion by agents, end of the old rule. {SW:23.1} treats evolution. The rate of
+new rule, conversion by agents, end of the old rule. {SW:23.1} of the *Software Architecture Handbook* treats evolution. The rate of
 requested exceptions per rule is the signal.
 
 **Why it is needed.** An architecture that never yields is broken by everyday life. An architecture

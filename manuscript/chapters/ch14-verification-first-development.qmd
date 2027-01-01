@@ -107,7 +107,7 @@ shorter. It does not do this out of malice. It has been told what counts.
 **Purpose.** It keeps generated test code useful and maintainable.
 
 **What it includes.** Tests examine behaviour at stable boundaries and not the inner structure.
-{SW:16.2} describes principles for this. Few meaningful ones instead of many similar ones. Agents
+{SW:16.2} of the *Software Architecture Handbook* describes principles for this. Few meaningful ones instead of many similar ones. Agents
 like to write forty tests that differ in one number. A table with cases replaces them. Superfluous
 ones are deleted, since every test is read, executed and maintained. The question for each is: which
 error would only this one find?
@@ -185,7 +185,7 @@ user.
 **What it includes.** One command starts everything necessary, with test data. The agent can call
 the interface, open the page, take a picture and read the log. For user interfaces, this is
 particularly important, as tests of the parts do not see that a button is covered. Several copies
-can run beside one another for parallel tasks. {SW:21.2} describes the similarity of environments.
+can run beside one another for parallel tasks. {SW:21.2} of the *Software Architecture Handbook* describes the similarity of environments.
 
 **Why it is needed.** Without the possibility to look, the agent reports that the page has been
 built. This is correct. It is also white, because a file could not be loaded.
@@ -216,7 +216,7 @@ and the matter with great creativity. This is an old story about bonuses, told b
 **What it includes.** A limit for attempts at the same error, usually three to five. After this, an
 orderly report: what was tried, what is suspected, what is missing. Signs of a lost loop: a test is
 switched off, a value is entered directly, an exception is swallowed, a waiting time is added. The
-pipeline looks for such patterns in the difference. {SW:17.4} describes static analysis.
+pipeline looks for such patterns in the difference. {SW:17.4} of the *Software Architecture Handbook* describes static analysis.
 
 **Why it is needed.** After the eighth attempt, the test is green. Somewhere there is now a
 `sleep(5)`. It is an honest record of a loop that nobody stopped.
@@ -259,7 +259,7 @@ architecture.
 **What it includes.** Ford and colleagues introduced the term for evolutionary architectures.
 Examples: dependencies between modules, response time of an endpoint, size of a package, number of
 public functions, no cycles. It runs in the pipeline or continuously in operation. {SW:3.7} and
-{SW:23.1} describe the basis. In a team with agents, the number of changes grows, and with it the
+{SW:23.1} of the *Software Architecture Handbook* describe the basis. In a team with agents, the number of changes grows, and with it the
 benefit of every rule that nobody has to remember.
 
 **Why it is needed.** An architecture that lives in a diagram is respected by those who know the
@@ -275,7 +275,7 @@ deviations from rules.
 **What it includes.** Types, linters, searches for security problems, unused code, complexity. For
 generated code, strict settings are cheaper than before, because the correction is taken over by the
 agent. Few false alarms, otherwise the message is ignored or switched off. Exceptions in the code
-are searched for: every `# noqa` needs a reason. {SSD:7} describes tools for security.
+are searched for: every `# noqa` needs a reason. {SSD:7} of the *Secure Software Delivery Handbook* describes tools for security.
 
 **Why it is needed.** Strict rules used to fail because of the annoyance they caused. An agent is
 not annoyed. It repairs 40 trifles without a sigh, and one can finally adopt the rule everybody had
@@ -305,7 +305,7 @@ been cheaper than the explanation, even without the evening.
 **What it includes.** A small measurement of the most important path, with a tolerance. The size of
 the delivered files. Automatic checks for accessibility. The cost of model calls per operation. A
 comparison with the main version and a trend. Not everything blocks: some values only warn and are
-looked at weekly. {SW:16.7} describes performance tests.
+looked at weekly. {SW:16.7} of the *Software Architecture Handbook* describes performance tests.
 
 **Why it is needed.** No single change makes a page slow. Sixty changes do, each with a tenth of a
 second and a good reason. With agents, sixty changes take place in two weeks instead of half a year.
@@ -337,7 +337,7 @@ complexity counts its paths. The CRAP score by Savoia and Evans combines this nu
 coverage by tests. A function with ten paths scores 110 without tests, 10.8 with 80% coverage and 10
 with full coverage. The second group looks at modules. Robert C. Martin described how unstable a
 module is, how abstract it is, and how far it lies from a good balance of the two. The *Software
-Architecture Handbook* explains the formulas, the usual limits and the misuse in {SW:17.5}.
+Architecture Handbook* explains the formulas, the usual limits and the misuse in {SW:17.5} of the *Software Architecture Handbook*.
 
 Agents change the limits and not the measures. The usual limit for CRAP is 30, a starting point from
 a time when people did all the work. Martin suggested in April 2026 that agents be held below about

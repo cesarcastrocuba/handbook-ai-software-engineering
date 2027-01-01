@@ -112,7 +112,7 @@ elsewhere. Its courage comes from its infrastructure.
 and the checks. Marking of automatic contributors. Honest answers to customers and auditors. No
 obligation to report every completed line, since this would only produce noise. Openness also
 applies to failures: a shared list of what did not work is more useful than ten success stories.
-{SSD:10} describes traces in the delivery chain.
+{SSD:10} of the *Secure Software Delivery Handbook* describes traces in the delivery chain.
 
 **Why it is needed.** If use must be hidden, people learn it alone, make the same errors and warn
 nobody. Where a colleague may say "the agent wrote this and I do not fully understand line 40", the
@@ -301,7 +301,7 @@ the help of the tool.
 **What it includes.** Explaining means: purpose, way of working, alternatives, behaviour in the
 event of an error. Not every line, and certainly the surprising ones. The depth follows the risk. A
 script for one evening needs less than a payment. A reviewer may ask at any time, "explain this to
-me". If the answer is "I would have to ask the agent", the change is not ready. {SW:17.3} describes
+me". If the answer is "I would have to ask the agent", the change is not ready. {SW:17.3} of the *Software Architecture Handbook* describes
 code review as a practice.
 
 **Why it is needed.** Code that nobody understood on the day it was created will not be better

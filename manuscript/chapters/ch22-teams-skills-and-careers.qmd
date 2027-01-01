@@ -50,7 +50,7 @@ responsible for its area.
 of the load that comes from syntax, tools and searching. They raise another part: more code, more
 changes, more decisions. The question for each team is, "Could you repair every part of your area at
 night?" If the answer is no in two places, the area is too large, regardless of how quickly it was
-built. {SW:24.2} describes the approach.
+built. {SW:24.2} of the *Software Architecture Handbook* describes the approach.
 
 **Why it is needed.** A team of three can now generate a system that used to need twelve. It can
 then not look after it. The nine missing people did not only type.
@@ -410,7 +410,7 @@ with feedback.
 
 **What it includes.** Once a month, two hours: an artificial failure, a puzzle from an old incident,
 a small conversion by hand. Once a quarter, an on-call exercise without AI. Rotating leadership.
-Pilots fly by hand regularly for this reason. {DIR:20} describes exercises for incidents. The
+Pilots fly by hand regularly for this reason. {DIR:20} of the *Detection and Incident Response Handbook* describes exercises for incidents. The
 results reveal gaps in the system as well as in the people.
 
 **Why it is needed.** "We have no time for exercises" is what everybody says who has never had an

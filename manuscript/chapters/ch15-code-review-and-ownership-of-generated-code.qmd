@@ -77,7 +77,7 @@ team.
 **What it includes.** For example, a maximum of two open pull requests per engineer, agents
 included. Whoever has reached the limit reviews. Open reviews come before new tasks. An agent does
 not begin anything new while its last result is waiting. The age of the oldest pull request is
-visible on the board. {SW:24.4} describes the connection with delivery performance.
+visible on the board. {SW:24.4} of the *Software Architecture Handbook* describes the connection with delivery performance.
 
 **Why it is needed.** Starting is pleasant and finishing is not. If starting costs nothing,
 everybody starts. After two weeks, there are 19 open changes, each of which collides with three
@@ -352,7 +352,7 @@ Decide on the role of a reviewing agent.
 
 ## 15.4 Security Risks of Generated Code {#sec-security-risks-generated}
 
-Generated code has typical weaknesses. {SSD:10} treats the secure handling of assistants. This
+Generated code has typical weaknesses. {SSD:10} of the *Secure Software Delivery Handbook* treats the secure handling of assistants. This
 section selects what a reviewer must know.
 
 At system level, the *AI Systems Architecture Handbook* covers containing prompt injection by
@@ -369,7 +369,7 @@ separating reading and acting in {AIS:16.2}. Figure 15.4 shows that the dangerou
 **What it includes.** Pearce and colleagues found weaknesses in around 40% of programs in 2021, in
 scenarios chosen to be delicate. Perry and colleagues observed that participants with an assistant
 wrote less secure code and were more convinced of its security. Models have improved since then. The
-second finding concerns people and remains relevant. {SEC:20} and {SSD:5} describe threats and
+second finding concerns people and remains relevant. {SEC:20} of the *Security Architecture Handbook* and {SSD:5} of the *Secure Software Delivery Handbook* describe threats and
 coding practices.
 
 **Why it is needed.** The number is less important than the mechanism. Models learned from public
@@ -386,7 +386,7 @@ somebody registered under this name.
 packages named by open models, 21.7% did not exist, and 5.2% for commercial ones. Many inventions
 were repeated in every run. An attacker can register such a name. Therefore: new dependencies only
 from an approved source, a separate check in the pipeline, a person agrees. The age, the number of
-users and the owner are displayed. {SSD:12} describes the management of dependencies.
+users and the owner are displayed. {SSD:12} of the *Secure Software Delivery Handbook* describes the management of dependencies.
 
 **Why it is needed.** An invented name is always plausible. This is its nature. `retry-helper`
 sounds like a package that somebody must have written. By now, somebody has.
@@ -401,7 +401,7 @@ this user may do so.
 **What it includes.** The code works, all tests are green, and every customer can see every order.
 Scanners rarely recognize it, since they do not know who may do what. For each new access to data,
 the reviewer asks: whose is it, and where is this checked? A test with a second user belongs to
-every such endpoint. {SW:18.4} treats authorization in applications.
+every such endpoint. {SW:18.4} of the *Software Architecture Handbook* treats authorization in applications.
 
 **Why it is needed.** What is missing cannot be read. One must know that it should be there. A list
 of three questions for changes to endpoints helps more than experience at half past five.
@@ -478,7 +478,7 @@ developing a part of the system.
 **What it includes.** The owner approves changes to their part, carries the on-call duty and decides
 about its future. The origin of the code plays no part. An agent cannot own anything, since it is
 not there tomorrow. A file in the repository assigns folders to teams. Areas without an owner are
-visible and are assigned or retired. {SW:24.3} describes models.
+visible and are assigned or retired. {SW:24.3} of the *Software Architecture Handbook* describes models.
 
 **Why it is needed.** "The agent wrote it" answers who typed. The question at night is who repairs
 it. If the two answers were allowed to be the same, somebody would have to be called who has no
@@ -629,7 +629,7 @@ carts, quite well. In addition, it sent the session data of each login to an add
 After six days, the security team noticed the unknown connection. 41,000 sessions were affected.
 Passwords and payment data were not, because these were handled elsewhere. The sessions were ended,
 the customers informed and the authority notified. The scanner had not known the package, as nobody
-had reported it yet. {DIR:18} treats such notifications.
+had reported it yet. {DIR:18} of the *Detection and Incident Response Handbook* treats such notifications.
 
 The reviewer had offered to answer for it, and the lead of the checkout had declined. "You approved
 something that nobody could have read in this time," she said, "and the system let you." The policy
