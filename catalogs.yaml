@@ -1,0 +1,141 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: 'This catalogue collects the patterns and anti-patterns that the chapters describe. A pattern is a
+
+    solution to a recurring problem that has worked in a known context, with known consequences. An
+
+    anti-pattern looks reasonable at the beginning and leads to the same trouble again and again. The
+
+    entries are short on purpose. The cited section gives the reasons and the conditions.
+
+
+    **Using the catalogue.** Start from the problem and not from the name. Each pattern has a price,
+
+    often in time or in an additional part to maintain. Use the anti-patterns as questions in a
+
+    retrospective: "Are we doing this?" Almost every team does several of them, including those that
+
+    work well.'
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - Problem it solves
+    - Solution in brief
+    - Section
+    caption: Patterns for {group}
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Foundations
+      chapters:
+      - 1
+      - 4
+    - title: Part II — Designing Model-Backed Software
+      chapters:
+      - 5
+      - 10
+    - title: Part III — Agentic Development Methods
+      chapters:
+      - 11
+      - 15
+    - title: Part IV — Guarding the Architecture
+      chapters:
+      - 16
+      - 19
+    - title: Part V — Teams, Measurement and Evolution
+      chapters:
+      - 20
+      - 23
+  outro: '## {next} Using the Catalogue in Practice
+
+
+    **Choose by failure.** Take the last ten corrections of generated code, or the last five incidents.
+
+    Look for the pattern that would have prevented each of them. Two or three will appear several times,
+
+    and these are the ones to introduce.
+
+
+    **Prefer enforcement.** Many patterns say the same thing in different words. A condition is moved
+
+    from a text to a place where it takes effect. If a pattern seems not to work, check whether it was
+
+    introduced as a sentence.
+
+
+    **Introduce them one at a time.** Three new patterns in the same month cannot be evaluated. After
+
+    six weeks, ask what has become better and what the pattern costs.
+
+
+    **Ask how it could be satisfied without its purpose.** Several failures of the reference scenario
+
+    arose from good patterns that were followed to the letter (Section 17.6). The question takes five
+
+    minutes, and an agent likes to help with it.
+
+
+    **Remove what is no longer needed.** Some patterns compensate for weaknesses of today''s tools.
+
+    Examine them after each larger change of model (Section 23.4.4). Those that make thinking and
+
+    checking easier will remain.
+
+
+    **Extend it.** A team that keeps its own list with its own examples will use it. A list from a book
+
+    is only the beginning.
+
+    '
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: 'This catalogue lists the recurring decisions from the Decision & Trade-off callouts of each chapter,
+
+    with the options that the chapter compares. It is a starting point for a decision record. Find the
+
+    decision, and read the options and their consequences in the cited section. Then record the choice
+
+    with its reasons, the origin of its numbers and the event that would reopen it (Appendix B.10).
+
+
+    **Using the catalogue.** Go through one part of the book per meeting. Mark the decisions that your
+
+    team has already taken without noticing. These are the interesting ones. The default setting of a
+
+    tool is a decision as well, taken by somebody who did not know your code (Section 23.6).
+
+
+    **Which decisions are hard to reverse.** Most choices in this catalogue can be changed within days,
+
+    provided that ports, bundles and checks exist. A few cannot. They concern published contracts,
+
+    stored states and data, the hiring and training of people, and what users have been told. Spend the
+
+    time on these.
+
+
+    **Which decisions expire.** Choices of models, tools and modes of work are valid for months.
+
+    Decisions on boundaries, evidence and answerability are valid for years. Write the expiry into the
+
+    record (Sections 16.2 and 23.3.1).'
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}
