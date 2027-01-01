@@ -54,6 +54,8 @@ attached. The table arranges them.
 | Repository study | Large numbers | Causes unclear | Agents in open source, 2026 |
 | Survey | Breadth, attitudes | Self-assessment | DORA, Stack Overflow |
 
+: Kinds of studies on AI in software development
+
 **Why it is needed.** "A study with 5,000 participants" impresses more than "an experiment with 16".
 For the question whether a tool makes people faster, the small one is stronger. The large one tells
 how fast 5,000 people feel. Both are useful, and they answer different questions.
@@ -358,6 +360,8 @@ investment is rarely the tool. The table links findings with practices of this b
 | Invented packages | Approved sources | 19 |
 | Reviews become the bottleneck | Small changes, review by risk | 15 |
 
+: Findings that protect quality and the practices of this book
+
 **Why it is needed.** It is tempting to consider quality a matter of the next model. Perhaps it is.
 The practices help with every model, including the present one, and they help on the day when the
 model is not available.
@@ -540,6 +544,8 @@ counted, because they carry information.
 | Before and after | Low | Very low | First impression |
 | Same tasks twice, two people | High for few tasks | High | Special questions |
 
+: Designs for an internal comparison
+
 **Why it is needed.** Volunteers are enthusiastic and capable. If they receive the tool first and
 are compared with the rest, the tool appears wonderful. The measurement has shown that capable
 enthusiasts are capable and enthusiastic.
@@ -630,6 +636,8 @@ delay any date, and the works council demanded that no person be identifiable.
 | Two teams with, two without | Easy to explain | Rejected: teams and systems differ too much |
 | Chance per task, 24 volunteers | Each person compared with themselves | Chosen: 212 tasks in eight weeks |
 
+: Designs compared for the experiment on pull requests
+
 **Outcome.** The question, the main measure and the threshold were written down before the start. A
 coin in the ticket system decided. The main measure was total time from start to production. A gain
 of 10% or more was to lead to the use of agents for all suitable tasks.
@@ -641,6 +649,8 @@ of 10% or more was to lead to the use of agents for all suitable tasks.
 | Time for review | +31% | +12% to +53% |
 | Defects within 30 days | 11 and 9 | No clear difference |
 | Own estimate of the gain | −30% | — |
+
+: Results of the experiment on pull requests
 
 ![Figure 3.6 — One experiment and the two numbers that left the building](../../assets/diagrams/rendered/ch03-retailer-experiment.png){#fig-3-6 width="100%"}
 

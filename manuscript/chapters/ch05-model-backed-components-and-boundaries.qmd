@@ -619,6 +619,8 @@ three weeks and had caused two incidents. New functions were to continue in the 
 | Move to a common framework for all suppliers | Much is ready | Rejected: its types would replace those of the supplier in 14 files |
 | Own port, adapter per model, prompts moved beside the adapter | Exchange in one place | Chosen, for six weeks |
 
+: Ways compared to build a port for the order assistant
+
 **Outcome.** The port `OrderAnswers` has one operation and four outcomes. The adapter contains the
 prompt, the parameters and the translation. Rules moved into the domain. A dependency rule in the
 pipeline forbids importing the supplier's library outside the folder `adapters`. A second adapter
@@ -632,6 +634,8 @@ against the port and therefore against every adapter.
 | Outcomes known to the code | Answer, error | Answered, needs person, not understood, unavailable |
 | Change of model | 3 weeks | 2 days, plus evaluation |
 | Tests without a model | 12 | 210, in 9 seconds |
+
+: The order assistant before and after the port
 
 ![Figure 5.6 — A fact from the supplier did not survive the translation](../../assets/diagrams/rendered/ch05-order-port.png){#fig-5-6 width="100%"}
 

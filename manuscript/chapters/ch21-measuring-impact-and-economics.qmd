@@ -562,6 +562,8 @@ proposals.
 | Large study with a control group | Best evidence | Rejected: ten weeks are too short, nobody without agents left |
 | Eight figures in four pairs, with a survey, per team | Balanced, from existing data | Chosen |
 
+: Dashboard proposals compared
+
 **Outcome.** One page per team and quarter came into being. Every figure had its counterpart, a
 comparison with the previous year and one sentence by the team.
 
@@ -571,6 +573,8 @@ comparison with the previous year and one sentence by the team.
 | Is the work lasting? | Rework within 30 days | Files per feature | 9 → 12%; 6 → 8 |
 | How is it for us? | Satisfaction with tools | Understanding of own code | 3.4 → 4.3; 4.1 → 3.8 |
 | What does it cost? | Cost per lasting change | Share of dropped runs | 1,610 → 1,270 euros; – → 22% |
+
+: Dashboard for five teams: question, figure, counterpart and change in a year
 
 ![Figure 21.6 — A figure for learning became a target, and in four weeks it was worthless](../../assets/diagrams/rendered/ch21-target.png){#fig-21-6 width="100%"}
 

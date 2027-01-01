@@ -570,6 +570,8 @@ and rejected. The peak season from November to January was not to be touched.
 | Rebuild according to new requirements | 2 million euros, 2 years | Rejected: too late, and too much of the old unknown |
 | Facade, recorded behaviour, eight slices | 1.1 million euros, 12 months | Chosen |
 
+: Ways compared to migrate the pricing module
+
 **Outcome.** The two experts were released for half of their time. In six weeks, agents drew up a
 map and extracted 412 rules, of which the department confirmed 298, corrected 61 and deleted 53.
 Real requests were recorded for ten weeks, from January to March, and 14,000 cases were chosen. The

@@ -563,6 +563,8 @@ undisturbed. The head of engineering wanted a plan that could be changed without
 | Every team by itself | Freedom | Rejected: 34 times the same errors |
 | Waves with conditions, accompanied by people from the checkout | Learning between the waves | Chosen |
 
+: Adoption plans compared
+
 **Outcome.** The plan had a preparation, three waves and an evaluation, with conditions instead of
 only dates. Six engineers from the checkout accompanied for four weeks at a time.
 
@@ -573,6 +575,8 @@ only dates. Six engineers from the checkout accompanied for four weeks at a time
 | 6–8 | Wave 2: 14 teams; rules in the pipeline | Platform bears the load, community is active |
 | 9–10 | Wave 3: twelve teams, among them the hesitant ones | Each team has a multiplier |
 | 11–12 | Peak season: no changes; evaluation | Decision about the second year |
+
+: Twelve-month adoption plan with the condition for each step
 
 ![Figure 23.6 — Nothing had been pinned, and so the ground moved in month seven](../../assets/diagrams/rendered/ch23-month-seven.png){#fig-23-6 width="100%"}
 

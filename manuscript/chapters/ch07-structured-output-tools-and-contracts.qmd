@@ -617,6 +617,8 @@ real parcels.
 | One tool per service with an operation as parameter | Few names | Rejected: reading and changing would be mixed in one class |
 | Seven tools by task, offered by a server of the Order team | Clear classes, two clients | Chosen |
 
+: Designs compared for the order tools
+
 **Outcome.** The seven tools were divided into three classes. All parameters and results are typed.
 The customer's identity comes from the session. Each result is validated on the way back and
 translated into sentences for the model. Changes carry a key against double execution.
@@ -630,6 +632,8 @@ translated into sentences for the model. Changes carry a key against double exec
 | Change address | Changing, until dispatch | 1 per order, confirmation by the customer |
 | Refund up to 20 euros | Irreversible | Per case and customer in 30 days |
 | Hand over | Changing | None |
+
+: Order tools with their class and limit
 
 ![Figure 7.6 — A helpful function turned a new state into a false promise](../../assets/diagrams/rendered/ch07-enum-repair.png){#fig-7-6 width="100%"}
 

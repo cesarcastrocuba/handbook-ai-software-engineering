@@ -587,6 +587,8 @@ and 5% of the working time.
 | Training catalogue with certificates | Easy to organize | Rejected: knowledge about tools, not about our system |
 | Practice in everyday work: learning order, exercises, map, accompanying | Concerns everybody | Chosen |
 
+: Directions compared for growing engineers in the checkout teams
+
 **Outcome.** Four habits were agreed. Everybody has two hours of practice a month. Each module has
 two names of people who can explain it. Beginners write a first version themselves in their own
 learning area. Accompanying counts in the appraisal.
@@ -598,6 +600,8 @@ learning area. Accompanying counts in the appraisal.
 | People able to take an on-call shift on their own | 9 | 21 |
 | Time to the cause in exercises, median | 47 minutes | 19 minutes |
 | Beginners who want to stay | 3 of 5 | 5 of 5 |
+
+: Measures of growth before and after two quarters
 
 ![Figure 22.6 — The module had an owner in the list and nobody who had read it](../../assets/diagrams/rendered/ch22-night-call.png){#fig-22-6 width="100%"}
 

@@ -65,13 +65,15 @@ result is often knowledge and not code. The answers are checked by looking at th
 trying things out. Good questions ask for objections and for evidence. A long conversation is begun
 anew when it goes round in circles, with a summary of what has been learned.
 
-**Market examples (as of December 2026).** Editors and development environments with built-in agents:
+Editors and development environments with built-in agents:
 
 | Kind | Examples |
 | :--- | :--- |
 | Editors built around agents | [Cursor]{product=cursor}, [Google Antigravity]{product=google-antigravity}, [Kiro]{product=kiro}, [Windsurf]{product=windsurf}, [Zed]{product=zed} |
 | Agents added to existing environments | GitHub Copilot in Visual Studio Code, Visual Studio and JetBrains IDEs; JetBrains AI Assistant and [Junie]{product=junie} |
 | Open-source extensions | [Cline]{product=cline}, [Continue]{product=continue-dev}, [Roo Code]{product=roo-code} |
+
+: Market examples of editors with built-in agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -101,12 +103,14 @@ request. The mode demands the most preparation: a clear goal, working tests, a p
 Interventions are possible and are a sign that something was missing in the task. Hassan and
 colleagues describe this as a change of the engineer's role towards directing and judging.
 
-**Market examples (as of December 2026).** Agents that run in the terminal:
+Agents that run in the terminal:
 
 | Kind | Examples |
 | :--- | :--- |
 | Open source | [Aider]{product=aider}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli}, [Goose]{product=goose}, [OpenCode]{product=opencode} |
 | Commercial, from model or tool makers | [Amp]{product=amp}, [Antigravity CLI]{product=google-antigravity}, [Claude Code]{product=claude-code}, [Cursor CLI]{product=cursor}, [GitHub Copilot CLI]{product=github-copilot}, [Kiro CLI]{product=kiro} |
+
+: Market examples of agents in the terminal (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -135,13 +139,15 @@ broken build. Each such agent has an owner, a narrow task, a limit for the numbe
 and an end date. The results go through the same review. It is measured how many of them are
 accepted. Below half, the agent is improved or switched off. Chapter 20 describes the organization.
 
-**Market examples (as of December 2026).** Agents that work in the cloud and deliver pull requests:
+Agents that work in the cloud and deliver pull requests:
 
 | Kind | Examples |
 | :--- | :--- |
 | Offered by model and tool makers | [Claude Code on the web]{product=claude-code}, [Codex cloud]{product=openai-codex}, [Cursor background agents]{product=cursor}, [Google Jules]{product=google-jules} |
 | Built into code hosting | [GitHub Copilot cloud agent]{product=github-copilot}, which runs in GitHub Actions |
 | Independent and open-source platforms | [Devin]{product=devin}, [OpenHands]{product=openhands} |
+
+: Market examples of background agents that deliver pull requests (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -636,6 +642,8 @@ minutes.
 | Delegate everything below three points | Simple rule | Rejected: size had predicted success badly |
 | Four questions per task, answered by show of hands | Quick, produces discussion | Chosen |
 
+: Ways compared to choose modes for a sprint
+
 **Outcome.** The questions concerned the clarity of the goal, the cost of checking, the damage of an
 error and learning. If the hands differed, the team talked about it. Nine tasks were delegated and
 six worked on in conversation. Five were done by hand, and three were sent back because nobody could
@@ -647,6 +655,8 @@ say what they meant.
 | Conversation | 6 | Search for a rare duplicate booking | 5 |
 | By hand | 5 | New rule for partial refunds | 5 |
 | Back to the product owner | 3 | "Improve the order overview" | Not applicable |
+
+: Modes used in the sprint and their first-attempt acceptance
 
 ![Figure 11.6 — A small word hid a large reach](../../assets/diagrams/rendered/ch11-rename.png){#fig-11-6 width="100%"}
 

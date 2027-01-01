@@ -259,8 +259,6 @@ discipline.
 works with; whether it suits existing code or only new projects; how much text it produces for a
 small change; and which level of Section 12.1.5 it supports.
 
-**Market examples (as of December 2026).**
-
 | Tool | Kind | How the stages are kept |
 | :--- | :--- | :--- |
 | [BMad Method]{product=bmad-method} | Open-source method with agent roles, installed as skills in coding tools | Briefs, specifications, architecture and tickets; a fast lane for small changes |
@@ -268,6 +266,8 @@ small change; and which level of Section 12.1.5 it supports.
 | [OpenSpec]{product=openspec} | Open-source toolkit for many coding agents | One folder per change with proposal, specifications, design and tasks; archived changes update the specifications |
 | [Spec Kit]{product=spec-kit} (GitHub) | Open-source toolkit with a command-line installer | A constitution of principles, then specify, plan, tasks and implement; a branch per specification in its default flow |
 | [Tessl]{product=tessl} | Framework and registry of specifications for libraries | Specifications kept as the main artifact; generated code marked as derived from them |
+
+: Market examples of tools that carry the specification sequence (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -349,6 +349,8 @@ mentioned. Agents follow examples more strictly than text, therefore they must b
 | 14:00 | 20:00 | Yes | Today from 16:00 |
 | 18:30 | 20:00 | Yes | Tomorrow from 10:00 |
 | 18:00 | 20:00 | Yes | Today from 20:00: not possible, so tomorrow from 10:00 |
+
+: Examples that specify readiness for collection
 
 **Why it is needed.** The third line cost the retailer's team a quarter of an hour. The rule said
 "two hours". The store said, "Nobody will open the door at eight." A rule without an example would
@@ -658,6 +660,8 @@ weeks. Agents were to do most of the implementation.
 | Complete specification with all technical details | Everything decided | Rejected: 40 pages in the draft, read by nobody |
 | Four pages on behaviour, plan per team, 17 tasks | Readable, common basis | Chosen |
 
+: Approaches compared to specify the click and collect changes
+
 **Outcome.** The specification contained 22 rules, three tables with examples, a list of what was
 not included and nine open questions. Seven of these were answered within a week. It was written by
 the product owner and two engineers, and a store manager read it aloud. The plans of the three teams
@@ -670,6 +674,8 @@ were half a page each. The 17 tasks were connected with rules and tests.
 | Not included | Furniture, chilled food, payment in the store |
 | Quality | Availability shown in under 300 ms for 95% of requests |
 | Open | Who pays if the item is missing on the shelf? Owner: store organization |
+
+: Parts of the click and collect specification
 
 ![Figure 12.6 — The gap in the text was filled with a sensible-looking assumption](../../assets/diagrams/rendered/ch12-silence.png){#fig-12-6 width="100%"}
 

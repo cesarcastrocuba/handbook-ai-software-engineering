@@ -587,6 +587,8 @@ asked to propose a policy that would fit on one page and be accepted by all five
 | Automatic approval by an agent, people take samples | Quick | Rejected for now: too little experience, no responsible person |
 | Three classes by risk, assigned automatically | Attention where it is needed | Chosen |
 
+: Review policy proposals compared
+
 **Outcome.** The class is determined by folders, kind and reach. The pipeline enters it in the pull
 request. Raising is always allowed, lowering only with a second person.
 
@@ -595,6 +597,8 @@ request. Raising is always allowed, lowering only with a second person.
 | Green | Texts, internal tools, patch-level updates of dependencies | All checks, max. 400 lines | No person; 10% sample each week |
 | Yellow | Normal features | In addition evidence and agent review | One person, intention first, 4 hours |
 | Red | Money, rights, personal data, contracts, migration, new packages | In addition hidden cases, plan approved | Owner and second person, conversation |
+
+: Risk classes of changes and their review
 
 ![Figure 15.6 — The rule was fulfilled at every step, and nobody had read the change](../../assets/diagrams/rendered/ch15-four-minutes.png){#fig-15-6 width="100%"}
 

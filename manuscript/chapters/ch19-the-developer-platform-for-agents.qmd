@@ -51,7 +51,7 @@ or additional shielding for foreign code. Several levels exist: on the computer 
 in a local container, on a remote platform. {SSD:15.2} describes ephemeral builders, and the same
 reasons apply here.
 
-**Market examples (as of December 2026).** Ways to isolate agent runs:
+Ways to isolate agent runs:
 
 | Level | Examples |
 | :--- | :--- |
@@ -60,6 +60,8 @@ reasons apply here.
 | Local micro virtual machine | [Docker Sandboxes]{product=docker-sandboxes}, one micro virtual machine with its own kernel per agent session, since April 2026 |
 | Remote sandbox platforms | [Daytona]{product=daytona}, [E2B]{product=e2b}, [GitHub Codespaces]{product=github-codespaces}, [Modal Sandboxes]{product=modal-sandboxes} |
 | Isolation technology underneath | [Firecracker]{product=firecracker}, [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers} |
+
+: Market examples of ways to isolate agent runs (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -599,6 +601,8 @@ three people.
 | Buy a complete service from a provider | Quickly complete | Partly: environments bought, control of rights kept |
 | Build everything | Exactly suitable | Rejected: three people, one quarter |
 
+: Directions compared for a platform for forty repositories
+
 **Outcome.** The environments came from a provider, in the company's own cloud account. The team
 built the broker, the image for each type of repository, the network list, the record and the
 catalogue. The move took place in groups of eight repositories, starting with the volunteers. Local
@@ -615,6 +619,8 @@ work remained possible for interactive tasks, with the same image.
 | Valid secrets reachable for agents | 61 on ten computers | 0 permanent, tokens of one hour |
 | Share of runs on the platform | – | 87% |
 | Cost of environments per month | Unknown | 3,900 euros |
+
+: Measures of the platform before and after three months
 
 **Failure scenario.** In the seventh week, the internal register was slow, and builds broke off. An
 engineer in the platform team added a setting: if the register does not answer within five seconds,

@@ -355,12 +355,12 @@ files. A map lists files, classes and signatures and ranks them by how often the
 the model sees the outline before it reads details. What goes in is chosen by the task: a question
 about one module needs that module and its contracts, not the whole repository.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it produces |
 | :--- | :--- | :--- |
 | Repository packers | [Gitingest]{product=gitingest}, [Repomix]{product=repomix} | One text file with the tree, the selected files and their token count, with patterns to leave files out and checks for secrets |
 | Repository maps inside agents | Aider's repository map | A short outline of the most used classes and functions within a fixed budget of tokens, renewed as the work proceeds |
+
+: Market examples of tools that give a repository as context (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -498,6 +498,8 @@ starts them and who decides.
 | MCP server | The model, as a tool | Access to other systems |
 | Plugin | An installation | Distributing the others together, with a version |
 
+: Extensions of an agent harness: who starts them and what they suit
+
 A hook is usually a program and not a request to the model. It starts at each matching event, and it
 can refuse a step before it happens. This suits formatting, recording and early warnings. For "never
 write to this folder", the rights of the environment come first (Section 19.2). In some tools, a
@@ -538,12 +540,12 @@ examine that method as one large extension.
 roles it plays and which events trigger hooks. Choosing one means asking which parts the team
 needs, which harnesses it supports, how updates arrive and who reviews them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
 | Workflow layers and configurators | [ECC]{product=everything-claude-code}, [Gentle AI]{product=gentle-ai}, [SuperClaude]{product=superclaude} | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections; Gentle AI adds memory across sessions, a flow sized by the risk of the change, review at the end and a list of denied commands |
 | Method and role packs | [Agent OS]{product=agent-os}, [gstack]{product=gstack}, [Superpowers]{product=superpowers} | Agent OS: the codebase's standards written down and injected into specifications; gstack: specialist roles such as product, engineering, design, quality, security and release; Superpowers: a sequence of design, plan, isolated branch, test first and review |
+
+: Market examples of layers over the agent harness (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -590,12 +592,12 @@ it brings no method of its own: it carries the team's content. Choosing one mean
 agents and which kinds of setting it covers, whether the generated files are committed and how the
 pipeline detects a file edited by hand.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it carries |
 | :--- | :--- | :--- |
 | Configuration synchronizers | [Ruler]{product=ruler}, [Rulesync]{product=rulesync} | Ruler: rules, tool server settings and, as experiments, skills and subagents for about thirty agents; Rulesync: rules, commands, subagents, skills, tool servers, ignore files, permissions and hooks for a longer list of tools |
 | Skill installers | skills (Vercel Labs) | Skills from a repository or a public directory, installed, updated and removed in the folders of many agents |
+
+: Market examples of configuration synchronizers across agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -759,6 +761,8 @@ in use, each with its own file.
 | Existing file with 1,100 lines | 19 of 40 | 1.90 euros |
 | No file | 21 of 40 | 1.20 euros |
 | New file with 74 lines | 29 of 40 | 1.05 euros |
+
+: Options for the AGENTS.md file compared on 40 past tasks
 
 **Outcome.** The new file came about by a simple procedure. The team collected 60 mistakes from past
 sessions and asked where each was best prevented. 22 became checks, nine became scripts, and seven

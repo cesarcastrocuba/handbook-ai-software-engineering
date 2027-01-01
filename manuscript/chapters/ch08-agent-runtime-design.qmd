@@ -111,12 +111,12 @@ context be seen? Can steps be checked before their effect? Where is the state, a
 How large is the detour if the framework does not fit? Engines for durable workflows exist
 independently of AI and solve the hard part, which is resumption. {SW:15.2} describes orchestration.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it gives |
 | :--- | :--- | :--- |
 | Software development kits of model providers | SDKs of Anthropic, Google, OpenAI and other providers | Direct calls, tool definitions and streaming for one provider, with the least in between |
 | Libraries for applications with models | [Haystack]{product=haystack}, [LangChain]{product=langchain} and [LangGraph]{product=langgraph}, [LangChain4j]{product=langchain4j}, [LlamaIndex]{product=llamaindex}, [Pydantic AI]{product=pydantic-ai}, [smolagents]{product=smolagents}, [Spring AI]{product=spring-ai}, [Vercel AI SDK]{product=vercel-ai-sdk} | One interface to many providers, typed outputs, tools, retrieval and, in most of them, a simple agent loop |
+
+: Market examples of foundations for an agent runtime (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -646,6 +646,8 @@ engineers had ten weeks.
 | Engine for durable workflows | Resumption solved, proven | Rejected for now: a new system for one use, to be examined at the third agent |
 | Own loop with stored steps in the existing database | Small, understandable, testable | Chosen |
 
+: Foundations compared for the order agent's runtime
+
 **Outcome.** The runtime has 900 lines. Each process is a row with a version, and each step is an
 entry that is only added. Intentions are stored before the effect. The policy is a table of state
 and permitted tools. Waiting processes are woken by events. Keys result from process and step. For
@@ -658,6 +660,8 @@ the warehouse, a small layer keeps the keys.
 | Longest process | 40 minutes | 11 days |
 | Tests of the runtime without a model | 0 | 164, in 12 seconds |
 | Time to stop one tool | A release | 8 seconds |
+
+: The order agent's runtime before and after
 
 ![Figure 8.6 — After a release, a renamed field looked like a missing confirmation](../../assets/diagrams/rendered/ch08-resume.png){#fig-8-6 width="100%"}
 

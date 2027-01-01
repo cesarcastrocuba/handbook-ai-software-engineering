@@ -134,8 +134,6 @@ which split the screen and keep sessions alive. Desktop applications of agent ma
 several agents in one window. Independent desktop applications that start agents of several makers,
 each in its own worktree and branch (Section 20.1.2), and show their changes side by side.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples |
 | :--- | :--- |
 | Terminals with built-in agents | [Warp]{product=warp}, open source since April 2026 |
@@ -143,6 +141,8 @@ each in its own worktree and branch (Section 20.1.2), and show their changes sid
 | Terminal multiplexers | [tmux]{product=tmux}, [Zellij]{product=zellij} |
 | Desktop applications of agent makers | Google Antigravity's desktop application, with several agents side by side |
 | Independent applications for agents of several makers | [Conductor]{product=conductor-build}, [Emdash]{product=emdash}, [Orca]{product=orca-stably}, [Paradev]{product=paradev} (formerly Superset), each with a worktree per task, diffs to review and the team's own agent subscriptions |
+
+: Market examples of terminals for many agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -188,12 +188,12 @@ and containers are a third kind; they belong to infrastructure and are not treat
 system means asking which agents it supports, what an agent can reach by default, how a session is
 isolated and undone, and whether the organization can manage the machine.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
 | Desktops built for coding agents | [Bluefin]{product=bluefin}, [Omarchy]{product=omarchy} | Bluefin: an AI menu with about fifteen agent command-line tools and a read-only tool server on the state of the system; Omarchy: a default agent chosen and signed in at first start, skills for the desktop and local models |
 | General desktops with an integrated assistant | [deepin]{product=deepin}, [macOS]{product=macos}, [Windows 11]{product=windows-11} | deepin: the UOS AI assistant with cloud models and an agent store; macOS: Apple Intelligence with local models and server models; Windows 11: Copilot and experimental agentic features, off by default, with an account and a separate workspace per agent |
+
+: Market examples of operating systems prepared for agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -336,6 +336,8 @@ one.
 | Editor with a common protocol | Runs agents of different providers in one window | Coordination remains with the person |
 | Local console for parallel sessions | One workspace per agent, overview, comparison | Rights, costs and record depend on each computer |
 | Repository platform | Assigns tasks to agents of several providers; result is a pull request | Little influence on the steps before it |
+
+: Kinds of tools for agents from several providers
 
 The editor and the agent can be connected by the [Agent Client Protocol]{source=agent-client-protocol-2026-introduction-specification}, an open standard. Do not
 confuse it with the protocols between agent and tool or between two agents.
@@ -551,6 +553,8 @@ state that no file describes.
 | Upper limits of the account | Whatever nobody may ever do, whoever asks |
 | Person before production | Deletions, rights, networks, data |
 
+: Levels of protection for infrastructure written by agents
+
 The guidance of a large cloud provider from July 2026 places controls at two points, when writing
 and in the pipeline. In December, it added checks that look at recent use before a change. Some only
 warn by default, and a parameter lets an authorized person pass a block. Agents and pipelines do not
@@ -729,6 +733,8 @@ A good goal has six parts. The table combines the guidance of two providers.
 | Limit | 20 rounds or a fixed amount of money |
 | If blocked | Stop, name the cause and the open points |
 
+: Six parts of a good goal for an agent loop
+
 The limit in the text is only a request, since a model judges it. The hard limit for rounds, time
 and money is set in the tool or the platform (Section 8.5.1). The third line prevents the cheapest
 solution. "All tests pass" can also be achieved by deleting tests, as Chapter 14 shows. The evidence
@@ -764,14 +770,14 @@ go through the normal review and pipeline. A budget per item and per team. A rec
 merged change. Some tools go further and organize agents like a company, with roles, an
 organization chart, budgets and approvals for each agent.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples |
 | :--- | :--- |
 | Hosted factories | [Devin]{product=devin}, [Factory]{product=factory-ai}, [Harness Cosmos]{product=harness-cosmos}, [Warp Factories]{product=warp} (early access) |
 | Built into code hosting | [GitHub Copilot cloud agent]{product=github-copilot} |
 | Open source, self-hosted | [Mastra Factory]{product=mastra} (Apache 2.0 core), [OpenHands]{product=openhands} (MIT) |
 | Coordinators of agent teams | [Paperclip]{product=paperclip} (MIT), with an organization chart, budgets and approvals |
+
+: Market examples of software factories (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -930,6 +936,8 @@ spare two people.
 | Every team upgrades its own repositories | Knowledge of the code | Rejected: experience says seven months |
 | A script for everything | Repeatable | Partly: handles the new names, not the errors |
 | Script, then nine agents in parallel, two people | Quick, with judgement | Chosen |
+
+: Ways compared for a parallel dependency upgrade
 
 **Outcome.** The two engineers upgraded three different repositories by hand. This took four days
 and resulted in an instruction, a script and eleven checks. Then nine agents worked in parallel,

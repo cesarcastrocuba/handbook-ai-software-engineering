@@ -305,13 +305,15 @@ cases, separately for correct and wrong answers. Shankar and colleagues show tha
 while people are judging, so the comparison is repeated. The judge does not see which version it
 judges. A change of the judge breaks the comparison with earlier values, and this is noted.
 
-**Market examples (as of December 2026).** Tools for running cases, checks and judges:
+Tools for running cases, checks and judges:
 
 | Kind | Open source | Hosted or commercial |
 | :--- | :--- | :--- |
 | Evaluation frameworks in code | [DeepEval]{product=deepeval}, [Inspect]{product=inspect-ai} (UK AI Security Institute), [OpenAI Evals]{product=openai-evals}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} | Hosted editions of some of them |
 | Evaluation and tracing platforms | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow} | [Braintrust]{product=braintrust}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} |
 | Evaluation services of cloud platforms | — | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations}, the evaluation service of Gemini Enterprise Agent Platform, [Microsoft Foundry evaluations]{product=microsoft-foundry-evaluations} |
+
+: Market examples of tools for cases, checks and judges (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -617,6 +619,8 @@ found by it. The gate was to run at each pull request without slowing down the w
 | All 620 cases for each pull request | Complete | Rejected: 35 minutes, and engineers would have combined changes |
 | 20 selected cases | One minute | Rejected: even a decline of ten points would have been invisible |
 | 120 cases in the pull request, all at night | 6 minutes, 3.70 euros | Chosen |
+
+: Variants compared for an evaluation gate on pull requests
 
 **Outcome.** The 120 cases contain all 44 critical ones and a sample from each group. Critical cases
 block individually. The other groups are compared with the main version. The report shows the

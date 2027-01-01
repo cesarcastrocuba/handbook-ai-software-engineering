@@ -187,6 +187,8 @@ named.
 | Generated tests | For business rules: cases by people | Merging without a responsible person |
 | Drafts of documents and decisions | Statements with numbers: with source | Unapproved tools with internal code |
 
+: What the stance allows, allows with a condition and forbids
+
 **Why it is needed.** Policies consist mostly of prohibitions, because these are easy to write. An
 engineer who finds nothing about their case assumes the worst. The uncertainty costs more than some
 of the errors that were to be prevented.
@@ -623,6 +625,8 @@ the freeze of the peak season, in nine weeks.
 | Central working group writes, teams comment | Coherent | Rejected: the first four-page draft had shown the result |
 | Start from real questions, eight engineers write, all may change | Answers daily cases | Chosen |
 
+: Ways of writing the engineering AI stance compared
+
 **Outcome.** The stance has eight sentences, each with a reason and an example. A table with three
 columns shows what is allowed. An address for questions promises an answer within two working days.
 
@@ -636,6 +640,8 @@ columns shows what is allowed. An address for questions promises an answer withi
 | Rules of the business get tests from people | Marked test folders |
 | Say so if an agent wrote a substantial part | Line in the commit |
 | Payment code is written by people | Check on the folder `payment/` |
+
+: Sentences of the retailer's stance and how each is supported
 
 ![Figure 4.6 — A rule about knowledge became a rule about a folder](../../assets/diagrams/rendered/ch04-retailer-stance.png){#fig-4-6 width="100%"}
 

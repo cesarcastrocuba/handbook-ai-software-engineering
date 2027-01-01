@@ -600,6 +600,8 @@ quota at the supplier was limited. Six weeks were left until changes were frozen
 | Protect every layer as well as possible | Everybody can begin at once | Chosen at first, and later regretted |
 | Few tactics, each in one place, with an exercise | Effects can be explained | Chosen after the incident |
 
+: Strategies compared for the order assistant's qualities
+
 **Outcome.** The table shows the state after the revision. Each quality has one number, one or two
 tactics and one place in the code.
 
@@ -610,6 +612,8 @@ tactics and one place in the code.
 | Availability | 99.5% useful outcomes | One retry, circuit breaker, facts without model | Guard in the adapter |
 | Modifiability | Change in 3 days | Bundle, cases against the port | Adapter, pipeline |
 | Observability | Trace in a minute | Basic data, common identity | Adapter |
+
+: Quality goals of the order assistant with tactic and place
 
 ![Figure 9.6 — Three careful layers turned one question into twenty-seven calls](../../assets/diagrams/rendered/ch09-retry-storm.png){#fig-9-6 width="100%"}
 

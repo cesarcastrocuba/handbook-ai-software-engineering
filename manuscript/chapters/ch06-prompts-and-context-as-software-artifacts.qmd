@@ -617,6 +617,8 @@ one place regularly altered another one. The assistant could not be switched off
 | Let a model shorten it | Done in an hour | Rejected as the whole answer: rules disappeared without notice; used for drafts |
 | Refactor step by step with evaluation cases | Always working, each step reversible | Chosen |
 
+: Ways compared to refactor the long prompt
+
 **Outcome.** The team proceeded as with old code. First came a safety net: 380 real questions with
 approved answers, plus the 320 existing cases. Then every line was given a mark for its purpose.
 Lines without an identifiable purpose were removed one by one, and the evaluation decided. Rules
@@ -630,6 +632,8 @@ receives only what it needs.
 | Correct answers in 700 cases | 90% | 94% |
 | Time to first word | 1.9 s | 1.1 s |
 | Lines nobody could explain | 140 | 0 |
+
+: The prompt before and after the refactoring
 
 ![Figure 6.6 — One friendly sentence travelled into a component that needed none](../../assets/diagrams/rendered/ch06-shared-tone.png){#fig-6-6 width="100%"}
 

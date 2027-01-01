@@ -109,6 +109,8 @@ more often than people think.
 | Written by people, with model | Order assistant | Varying behaviour | Evaluation, validation at the boundary |
 | Written by agents, with model | Summary of store notes | Same error in product and check | Independent cases, human judgement |
 
+: Four kinds of code, their main risk and the most effective check
+
 **Why it is needed.** One process for all four is either too strict or too loose. If a typing
 correction needs an evaluation run, people avoid it. If a generated prompt is merged like a typing
 correction, customers become the evaluation.
@@ -439,6 +441,8 @@ from the code. The table shows what each means finds and what it misses.
 | Architecture rules | Forbidden dependencies | Bad design within the rules |
 | Human review | Wrong problem, poor fit | Details in large changes |
 
+: Means of verification: what each finds and misses
+
 **Why it is needed.** Verification used to be the last stage and is now the longest. A team that
 saves two days of writing and then waits six days for a review has moved its queue. Planning must
 start from the capacity to verify.
@@ -502,6 +506,8 @@ each stage, and how much of it arrives at the next one.
 | Release | Draft notes, estimate risk, compare versions | Limits for errors and time | The limits, the time and every exception | 20.3.7 |
 | Operate | Diagnose, propose a correction | Rights, trial run, stop | Every action without a tested way back | 20.4.6 |
 | Maintain | Update packages, convert old code | Comparison of old and new behaviour | What is switched off | Chapter 18, 20.4.1 and 20.6 |
+
+: The whole delivery cycle with agents, stage by stage
 
 The third column names what can block. Section 14.5.6 says in which way of working it does.
 
@@ -665,6 +671,8 @@ from the platform team were given the task.
 | Automatic search of repositories and invoices | Objective | Rejected as the only source: sees no private tools |
 | Conversation per team with a map on the wall, plus search | Complete, creates understanding | Chosen: 90 minutes per team |
 
+: Ways compared to obtain a true picture of AI in the checkout teams
+
 **Outcome.** Each team placed cards in the four fields of Section 1.1. The search in repositories
 and invoices completed the picture.
 
@@ -675,6 +683,8 @@ and invoices completed the picture.
 | Tools in use | 1 approved | 1 approved, 3 others |
 | Repositories with instructions for agents | 0 | 11, all different |
 | Evaluation cases for models | Unknown | For one component of four |
+
+: Use of AI in the checkout teams: expected and found
 
 ![Figure 1.6 — The map of the five teams, and the contributor that was not on it](../../assets/diagrams/rendered/ch01-retailer-map.png){#fig-1-6 width="100%"}
 

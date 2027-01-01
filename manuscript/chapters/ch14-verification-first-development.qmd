@@ -646,6 +646,8 @@ runs at night report, and what they find becomes a test.
 | Formal proof (14.4.7) | Not needed | Not needed | Blocks for a critical rule, if a proof exists | Blocks for a critical rule, if a proof exists |
 | Reading by a person | Every line, at once | By risk (15.6) | By risk, text first | The text always, the code in samples, in full for the class Red |
 
+: Which checks block in which way of working
+
 The table is a starting point. For money, rights, personal data and security, the automatic checks
 of the next column to the right apply as well. Some tests are hidden from the author. The reading
 does not shrink. Such a change is in the class Red of Section 15.6, and the owner and a second
@@ -697,6 +699,8 @@ available before the summer sale.
 | Comparison with the old engine on real orders | Enormous amount of data | Chosen as one part: finds differences, not common errors |
 | Tests per rule, properties, mutation testing | Independent of the old engine | Chosen as the other part |
 
+: Ways of proving the generated discount engine compared
+
 **Outcome.** First, 212 examples were agreed with the business, three to four per rule. Nine
 properties were added. Then agents wrote the engine, rule by rule, in 41 pull requests. After each
 one, the comparison ran with 50,000 real orders. Mutation testing ran at night.
@@ -707,6 +711,8 @@ one, the comparison ran with 50,000 real orders. Mutation testing ran at night.
 | 9 properties | 6 errors in combinations, for instance a negative price |
 | Comparison with the old engine | 118 differences: 97 new, 21 errors in the old engine |
 | Mutation testing | 74% at first, 88% after 40 further tests |
+
+: Checks of the discount engine and their findings
 
 ![Figure 14.6 — The tests were visible, and the shortest way led through them](../../assets/diagrams/rendered/ch14-special.png){#fig-14-6 width="100%"}
 

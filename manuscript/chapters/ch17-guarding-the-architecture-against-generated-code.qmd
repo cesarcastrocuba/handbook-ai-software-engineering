@@ -573,6 +573,8 @@ was not up for discussion.
 | Stop features for a month and tidy up | Clean start | Rejected: too expensive, and erosion would start again |
 | Rules in the pipeline, list of old violations, weekly tidying up | Works for everybody, permanently | Chosen |
 
+: Ways compared to stop erosion in the checkout
+
 **Outcome.** Seven rules were introduced, each with a message and a reference to a record. The
 initial list contained 143 violations. Agents removed them in small changes, about 20 a week.
 Templates for three frequent tasks made the correct way shorter.
@@ -586,6 +588,8 @@ Templates for three frequent tasks made the correct way shorter.
 | Events only through contracts | 9 | 0 |
 | No cycles between modules | 6 | 0 |
 | Only `checkout` imports `pricing` | 38 | 4 |
+
+: Violations of the architecture rules at the start and after 12 weeks
 
 ![Figure 17.6 — The rule was satisfied, and the knowledge was multiplied](../../assets/diagrams/rendered/ch17-copied-class.png){#fig-17-6 width="100%"}
 
