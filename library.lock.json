@@ -1,5 +1,5 @@
 {
-  "commit": "292ee6563286f2dd514fc7897a277ad9c60f18ed",
+  "commit": "618ea5cc6d7e0cbd1aee91d8d86ff14b0ed3a2fa",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
@@ -1085,6 +1085,7 @@
     "bursuc-2025-benchmark-vericoding-formally": {
       "citation": "Bursuc, S. et al. \"A benchmark for vericoding: formally verified program synthesis\". arXiv 2509.22908, 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A benchmark for vericoding: formally verified program synthesis",
       "year": 2025
     },
@@ -1127,12 +1128,14 @@
     "chen-2023-frugalgpt-how-use": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance\". arXiv 2305.05176, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
       "year": 2023
     },
     "chen-2023-how-is-chatgpt": {
       "citation": "Chen, L., Zaharia, M. and Zou, J. \"How Is ChatGPT's Behavior Changing over Time?\". arXiv 2307.09009, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "How Is ChatGPT's Behavior Changing over Time?",
       "year": 2023
     },
@@ -1729,6 +1732,7 @@
     "liu-2025-large-language-model": {
       "citation": "Liu, J. et al. \"Large Language Model-Based Agents for Software Engineering: A Survey\". arXiv 2409.02977, 2024, revised 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
       "year": 2025
     },
@@ -2090,6 +2094,7 @@
     "peng-2023-impact-ai-developer": {
       "citation": "Peng, S. et al. \"The Impact of AI on Developer Productivity: Evidence from GitHub Copilot\". arXiv 2302.06590, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
       "year": 2023
     },
@@ -2114,6 +2119,7 @@
     "piskala-2026-spec-driven-development": {
       "citation": "Piskala, D. B. \"Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants\". arXiv 2602.00180, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants",
       "year": 2026
     },
@@ -2287,6 +2293,7 @@
     "soualhi-2026-co-modifying-application": {
       "citation": "Soualhi, M. W. and Suleiman, B. \"Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull Requests\". arXiv 2610.12849, 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Co-Modifying Application Code and Deployment Infrastructure: A Causal Study of AI Agent Pull Requests",
       "year": 2026
     },
@@ -2418,6 +2425,7 @@
     "white-2023-prompt-pattern-catalog": {
       "citation": "White, J. et al. \"A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT\". arXiv 2302.11382, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT",
       "year": 2023
     },
