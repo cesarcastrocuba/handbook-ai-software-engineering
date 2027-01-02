@@ -456,8 +456,7 @@ version of the model.
 
 **What it includes.** One manifest that names all versions: code, prompt, model, index, tool
 contracts. A step-by-step release, with a comparison to the previous version. A way back for all
-parts together. The system view is described in {AIS:20.2} of the *AI Systems Architecture
-Handbook*. In the repository, the consequence is simple: a change of the prompt is a commit, and a
+parts together. The system view is described in {AIS:20.2}. In the repository, the consequence is simple: a change of the prompt is a commit, and a
 change of the model is one as well.
 
 **Why it is needed.** "We have changed nothing" is a frequent sentence during incidents. The code is
