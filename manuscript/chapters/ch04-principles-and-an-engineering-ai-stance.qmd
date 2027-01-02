@@ -668,7 +668,8 @@ The agent had introduced a parameter for the number of decimal places and set a 
 refunds with three or more items, the remainder was now distributed differently. For eleven days,
 one in 40 partial refunds was wrong by up to four cents. The daily reconciliation with the bank
 failed. It was the payment team that noticed it. They found nothing in their own folder, and for two
-days they searched there.
+days they searched there. This was a different fault from the repaired test that had made 2,300
+refunds one cent too low (Section 1.6).
 
 "Our rule worked perfectly," said the payment lead in the review. "It protected a folder." The
 intention had been different. Money should be calculated by people who understand money. The check

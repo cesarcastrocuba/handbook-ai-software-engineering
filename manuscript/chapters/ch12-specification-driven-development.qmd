@@ -31,7 +31,7 @@ method where misunderstanding is expensive.
 
 ## 12.1 The Specification as Source {#sec-specification-as-source}
 
-What role does the text play once the code exists? This section distinguishes three answers. Figure 12.1 shows the three levels of specification by how long the text stays important, from the merge to replacing the code.
+What role does the text play once the code exists? This section distinguishes three answers. Figure 12.1 places the three levels on one time axis: the text of spec-first work matters until the merge, spec-anchored text while the module lives, and spec-as-source text still generates the code that replaces the old.
 
 ![Figure 12.1 — Three levels differ in how long the text remains important](../../assets/diagrams/rendered/ch12-spec-levels.png){#fig-12-1 width="100%"}
 
@@ -327,7 +327,9 @@ scenarios and limits that must hold in {AIS:2.3}. Figure 12.3 shows that each ru
 customer can choose collection on the same day." One rule per sentence, with a number. The same
 words for the same things as in the domain model, see {SW:8.2}. Verbs with clear meaning: must, may,
 must not. No "quickly", "usually" or "if appropriate" without a number. Forms such as EARS or
-Given-When-Then help. They are aids and not the goal.
+Given-When-Then help. Rule 4 of Section 12.6 as a scenario: given a store that closes at 20:00, when
+an order is placed at 18:00, then collection is offered tomorrow from 10:00. They are aids and not
+the goal.
 
 **Why it is needed.** "The customer is informed in good time" is agreed on by everybody. The agent
 chooses 24 hours. The business had thought of two, and the store of "as soon as it is on the shelf".
