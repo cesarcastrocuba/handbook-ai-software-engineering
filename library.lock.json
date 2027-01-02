@@ -1,5 +1,5 @@
 {
-  "commit": "3ffd638968296512f5606442f08ad69ef3313661",
+  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "agent-os": {
@@ -93,8 +93,9 @@
       "category": "coding-agents",
       "licence": "Commercial",
       "name": "Claude Code",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.anthropic.com/claude-code"
+      "url": "https://claude.com/product/claude-code"
     },
     "cline": {
       "category": "coding-agents",
@@ -128,6 +129,8 @@
       "category": "coding-agents",
       "licence": "proprietary",
       "name": "Cursor",
+      "notes": "SpaceX completed its acquisition of Anysphere, the maker of Cursor, in August 2026.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cursor.com/"
     },
@@ -143,9 +146,9 @@
       "category": "agent-sandbox",
       "licence": "AGPL-3.0; hosted service commercial",
       "name": "Daytona",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.daytona.io/"
+      "url": "https://www.daytona.com/"
     },
     "deepeval": {
       "category": "evaluation",
@@ -183,6 +186,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Devin",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://devin.ai/"
     },
@@ -198,7 +202,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary",
       "name": "Docker Sandboxes",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.docker.com/sandboxes/"
     },
@@ -206,7 +210,7 @@
       "category": "agent-sandbox",
       "licence": "Apache-2.0; hosted service commercial",
       "name": "E2B",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://e2b.dev/"
     },
@@ -257,6 +261,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Gemini CLI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/google-gemini/gemini-cli"
     },
@@ -280,7 +285,7 @@
       "category": "development-environments",
       "licence": "proprietary service",
       "name": "GitHub Codespaces",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/features/codespaces"
     },
@@ -292,6 +297,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "GitHub Copilot",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/features/copilot"
     },
@@ -338,6 +344,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Google Jules",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://jules.google/"
     },
@@ -509,7 +516,7 @@
       "category": "evaluation",
       "licence": "commercial service",
       "name": "Foundry evaluations",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/foundry/concepts/observability"
     },
@@ -533,7 +540,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary service",
       "name": "Modal Sandboxes",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
@@ -562,6 +569,7 @@
       "category": "coding-agents",
       "licence": "Commercial; CLI Apache-2.0",
       "name": "OpenAI Codex",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://openai.com/codex/"
     },
@@ -628,7 +636,7 @@
       "category": "diagrams-as-code",
       "licence": "GPL-3.0 (other licences available)",
       "name": "PlantUML",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://plantuml.com/"
     },
@@ -805,11 +813,16 @@
       "url": "https://www.microsoft.com/windows/"
     },
     "windsurf": {
+      "aliases": [
+        "Windsurf"
+      ],
       "category": "coding-agents",
       "licence": "proprietary",
-      "name": "Windsurf",
+      "name": "Devin Desktop",
+      "notes": "Windsurf was renamed Devin Desktop (Cognition).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://windsurf.com/"
+      "url": "https://devin.ai/desktop"
     },
     "zed": {
       "category": "coding-agents",
@@ -874,7 +887,7 @@
       "citation": "Agentic AI Foundation. *Model Context Protocol Specification*, version 2026-07-28.",
       "kind": "specification",
       "label": "Model Context Protocol",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Model Context Protocol Specification",
       "year": 2026
     },
@@ -968,6 +981,7 @@
       "kind": "article",
       "reviewed": "2027-01-01",
       "title": "Expectations, Outcomes, and Challenges of Modern Code Review",
+      "url": "https://doi.org/10.1109/ICSE.2013.6606617",
       "year": 2013
     },
     "bainbridge-1983-ironies-automation": {
@@ -994,8 +1008,9 @@
     "bass-2021-software-architecture-practice": {
       "citation": "Bass, L., Clements, P. and Kazman, R. *Software Architecture in Practice*, 4th ed. Addison-Wesley, 2021.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Software Architecture in Practice",
+      "url": "https://www.sei.cmu.edu/library/software-architecture-in-practice-fourth-edition/",
       "year": 2021
     },
     "bass-2025-engineering-ai-systems": {
@@ -1008,8 +1023,9 @@
     "beck-2002-test-driven-development": {
       "citation": "Beck, K. *Test-Driven Development: By Example*. Addison-Wesley, 2002.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Test-Driven Development: By Example",
+      "url": "https://www.oreilly.com/library/view/test-driven-development/0321146530/",
       "year": 2002
     },
     "becker-2025-measuring-impact-early": {
@@ -1078,8 +1094,9 @@
     "brooker-timeouts-retries-backoff": {
       "citation": "Brooker, M. \"Timeouts, Retries, and Backoff with Jitter\". Amazon Builders' Library.",
       "kind": "article",
-      "reviewed": "2027-01-01",
-      "title": "Timeouts, Retries, and Backoff with Jitter"
+      "reviewed": "2027-01-02",
+      "title": "Timeouts, Retries, and Backoff with Jitter",
+      "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/"
     },
     "brooks-1995-mythical-man-month": {
       "citation": "Brooks, F. P. *The Mythical Man-Month*, anniversary ed. Addison-Wesley, 1995.",
@@ -1270,7 +1287,7 @@
     "cunningham-1992-wycash-portfolio-management": {
       "citation": "Cunningham, W. \"The WyCash Portfolio Management System\". *OOPSLA '92 Experience Report*, 1992.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "The WyCash Portfolio Management System",
       "year": 1992
     },
@@ -1349,7 +1366,7 @@
       "citation": "Directive (EU) 2019/790. *Directive on Copyright and Related Rights in the Digital Single Market*. 2019.",
       "kind": "law",
       "label": "Directive (EU) 2019/790",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Directive on Copyright and Related Rights in the Digital Single Market",
       "url": "https://eur-lex.europa.eu/eli/dir/2019/790/oj",
       "year": 2019
@@ -1427,7 +1444,7 @@
     "feathers-2004-working-effectively-legacy": {
       "citation": "Feathers, M. *Working Effectively with Legacy Code*. Prentice Hall, 2004.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Working Effectively with Legacy Code",
       "year": 2004
     },
@@ -1441,15 +1458,17 @@
     "ford-2022-building-evolutionary-architectures": {
       "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Building Evolutionary Architectures",
+      "url": "https://www.oreilly.com/library/view/building-evolutionary-architectures-2nd/9781492097532/",
       "year": 2022
     },
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Accelerate: The Science of Lean Software and DevOps",
+      "url": "https://www.oreilly.com/library/view/accelerate/9781457191435/",
       "year": 2018
     },
     "forsgren-2021-space-developer-productivity": {
@@ -1476,8 +1495,9 @@
     "fowler-2024-strangler-fig-application": {
       "citation": "Fowler, M. \"Strangler Fig Application\". martinfowler.com, 2004, revised 2024.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Strangler Fig Application",
+      "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
       "year": 2024
     },
     "freeman-2009-growing-object-oriented": {
@@ -1490,7 +1510,7 @@
     "garcia-molina-1987-sagas": {
       "citation": "Garcia-Molina, H. and Salem, K. \"Sagas\". *ACM SIGMOD*, 1987.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Sagas",
       "year": 1987
     },
@@ -1553,8 +1573,9 @@
     "greshake-2023-not-what-you": {
       "citation": "Greshake, K. et al. \"Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection\". *AISec*, 2023.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "url": "https://arxiv.org/abs/2302.12173",
       "year": 2023
     },
     "hassan-2025-agentic-software-engineering": {
@@ -1601,8 +1622,9 @@
     "humble-2010-continuous-delivery": {
       "citation": "Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Continuous Delivery",
+      "url": "https://martinfowler.com/books/continuousDelivery.html",
       "year": 2010
     },
     "huyen-2025-ai-engineering-building": {
@@ -1770,7 +1792,7 @@
     "kleppmann-2026-designing-data-intensive": {
       "citation": "Kleppmann, M. and Riccomini, C. *Designing Data-Intensive Applications*, 2nd ed. O'Reilly Media, 2026.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Designing Data-Intensive Applications",
       "year": 2026
     },
@@ -1883,6 +1905,7 @@
       "kind": "book",
       "reviewed": "2027-01-01",
       "title": "Observability Engineering",
+      "url": "https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/",
       "year": 2026
     },
     "market-agent-applications": {
@@ -2012,8 +2035,9 @@
     "newman-2019-monolith-microservices": {
       "citation": "Newman, S. *Monolith to Microservices*. O'Reilly Media, 2019.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Monolith to Microservices",
+      "url": "https://www.oreilly.com/library/view/monolith-to-microservices/9781492047834/",
       "year": 2019
     },
     "nist-2022-secure-software-development": {
@@ -2024,6 +2048,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.",
       "kind": "framework",
       "label": "Secure Software Development Framework",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Framework (SSDF) Version 1.1",
       "year": 2022
     },
@@ -2034,6 +2059,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.",
       "kind": "guideline",
       "label": "NIST SP 800-218A",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
       "year": 2024
     },
@@ -2047,8 +2073,9 @@
     "nygard-2011-documenting-architecture-decisions": {
       "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Documenting Architecture Decisions",
+      "url": "https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions",
       "year": 2011
     },
     "nygard-2018-release-it-design": {
@@ -2224,6 +2251,7 @@
       "kind": "article",
       "reviewed": "2027-01-01",
       "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions",
+      "url": "https://arxiv.org/abs/2108.09293",
       "year": 2022
     },
     "peng-2023-impact-ai-developer": {
@@ -2245,6 +2273,7 @@
       "kind": "article",
       "reviewed": "2027-01-01",
       "title": "Do Users Write More Insecure Code with AI Assistants?",
+      "url": "https://arxiv.org/abs/2211.03622",
       "year": 2023
     },
     "petrovi-2018-state-mutation-testing": {
@@ -2339,7 +2368,8 @@
     "richardson-2019-microservices-patterns": {
       "citation": "Richardson, C. *Microservices Patterns*. Manning, 2019.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "notes": "A second edition is in Manning early access (MEAP announced June 2025).",
+      "reviewed": "2027-01-02",
       "title": "Microservices Patterns",
       "year": 2019
     },
@@ -2395,8 +2425,9 @@
     "sculley-2015-hidden-technical-debt": {
       "citation": "Sculley, D. et al. \"Hidden Technical Debt in Machine Learning Systems\". *Advances in Neural Information Processing Systems* 28, 2015.",
       "kind": "article",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Hidden Technical Debt in Machine Learning Systems",
+      "url": "https://proceedings.neurips.cc/paper/2015/file/86df7dcfd896fcaf2674f757a2463eba-Paper.pdf",
       "year": 2015
     },
     "sekaran-2026-why-microvms-architecture": {
@@ -2464,6 +2495,7 @@
       "citation": "SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.",
       "kind": "specification",
       "label": "SPDX 3.0",
+      "reviewed": "2027-01-01",
       "title": "SPDX Specification 3.0",
       "year": 2024
     },
