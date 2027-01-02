@@ -686,7 +686,7 @@ and invoices completed the picture.
 
 : Use of AI in the checkout teams: expected and found
 
-Figure 1.6 shows that the map of the five teams listed every automatic contributor except the payment team's night job, which had made 214 commits in 17 repositories.
+Figure 1.6 shows what the map of the five teams found, that it listed no automatic contributor, so the payment team's night job with 214 commits in 17 repositories was missing, and that an identity, an owner and no right to merge for every automatic contributor was the lesson drawn later.
 
 ![Figure 1.6 — The map of the five teams, and the contributor that was not on it](../../assets/diagrams/rendered/ch01-retailer-map.png){#fig-1-6 width="100%"}
 

@@ -218,7 +218,7 @@ assessing results.
 
 **Purpose.** It decides how much benefit somebody gains from the same tools.
 
-**What it includes.** The practices of Parts II and III. Knowing which task is suitable. Recognizing
+**What it includes.** The practices of Parts III and IV. Knowing which task is suitable. Recognizing
 early when a run goes astray. Trying things out and noting what works. It can be learned within
 weeks, considerably faster than the other four. Details become outdated within months, and the
 principles do not. Therefore, less training on tools and more exchange about examples.
@@ -611,7 +611,7 @@ Figure 22.6 shows a module that nobody had read, an agent that named three wrong
 to some 130,000 euros. The output of the teams did not fall measurably. The head of engineering
 justified the expenditure with one night, which had been the occasion for the entire programme.
 
-**Failure scenario.** On this night, a Sunday in February, no orders reached the warehouse from 2:15
+**Failure scenario.** On this night, a Sunday in February, no orders reached the stores from 2:15
 am. The engineer on call was good and had five years of experience. The affected module distributed
 orders to the stores. An agent had written it eight months earlier, 2,600 lines, well tested, with a
 clear description. The colleague who had commissioned it was on parental leave. She had approved it

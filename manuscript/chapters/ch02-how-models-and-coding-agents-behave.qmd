@@ -665,7 +665,7 @@ change.
 
 : First predictions and predictions with the checklist
 
-Figure 2.6 shows that the checklist predicted 80% of the outcomes, and that one green success, with tax rounded per line, had already gone out on 5,900 invoices.
+Figure 2.6 shows that the first predictions on 60 tasks were 55% right, that with the checklist the predictions on 30 new tasks were 80% right, and that one green success, with tax rounded per line, had already gone out on 5,900 invoices.
 
 ![Figure 2.6 — From guessing to a checklist, and the success that was none](../../assets/diagrams/rendered/ch02-retailer-prediction.png){#fig-2-6 width="100%"}
 

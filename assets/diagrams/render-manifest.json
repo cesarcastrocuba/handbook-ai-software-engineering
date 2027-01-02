@@ -11,9 +11,9 @@
       "styled_source_sha256": "b2a9b28838bf608c753367d06767a8a80e346f0c96ca2b5d0d2135bafba0f9ff"
     },
     "ch01-retailer-map": {
-      "png_sha256": "193dacf7a747c86d80f136a5cc8213de5e66834d07bc4cdaa7a1885bb3b7396b",
-      "source_sha256": "947f0e06600cb45dc495c05212b961cb1d709d3cf48c7d7a966b9556eadfd6e2",
-      "styled_source_sha256": "0dc0e1e2d674c4eab1297acedb1698cb67a7f91174e0709b3bcfed97369ac86f"
+      "png_sha256": "c72d46706d55eed4f2e19fdbe0c8a3c1f1c56ae23696ff340c5474220d294759",
+      "source_sha256": "0b750c2da4882979c1332285e4099825b36370fd9273a935f10feae2c80495b6",
+      "styled_source_sha256": "3967a2fe7c4f35032787a7d9a981c5c5d1e46b63fc06906b97e2cc98dc5afcab"
     },
     "ch01-roles": {
       "png_sha256": "2f770a1964377b4ec3d22481ef5c90a635182747e428e83321ed45607a7084d5",
@@ -51,9 +51,9 @@
       "styled_source_sha256": "71abe9a8b8679cda542c866d6adc9f8f6d4ceb550df38c65c4ac6292293aabed"
     },
     "ch02-retailer-prediction": {
-      "png_sha256": "e9711dfb51d2d53de1ee6d14a930e805955e81b18cee3cee517693038989f583",
-      "source_sha256": "8a67c9256f43344a1bb8e4ad3f319c5de769b4ad55b30f22322f8aeecdc70e28",
-      "styled_source_sha256": "12babbe160e911e8c1c992aa678244805c934c74c085cf2677b9b723a76a66b0"
+      "png_sha256": "6494a95930e1f83091ac5ce28340e1ba50c63d727f45db06684e263b1cb62c29",
+      "source_sha256": "c2cc3200c310ef28e8e59efd0b530c017b0bc22cbd90ca1aeb3ac4397fb0def5",
+      "styled_source_sha256": "409b6c818b8c081d673f5f50aca6468fd56e87e8a834c81ec5252fb2d3313c8b"
     },
     "ch02-variation": {
       "png_sha256": "7d9d9db43955129194b119b51147b12b482d1e6ecc942c8bd364b76d45f83e9e",
