@@ -1,4 +1,5 @@
 digraph G { rankdir=TB;
+ {rank=same; m n i} {rank=same; a h} {rank=same; c e}
  m [label="Module by agent,\ngreen, 8 months"]; n [class="focal", label="Nobody has\nread it"]; i [label="At night:\norders stop"]; a [label="Agent: 3 wrong causes,\nthen: clear the queue"]; h [label="By four in the\nmorning, 11 people\non the line"]; c [label="Cause: queue\nfull by design"]; e [label="Two names and\nan exercise per\nmodule"];
  m -> n -> i -> a; a -> h; h -> c -> e;
 }

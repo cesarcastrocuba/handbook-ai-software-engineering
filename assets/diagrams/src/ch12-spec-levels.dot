@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- f [label="Spec-first:\nlives until the merge\n— most features"]; a [label="Spec-anchored:\nlives as long as the module\n— money, contracts, audits"]; s [label="Spec-as-source:\nreplaces the code\n— narrow areas only"]; f -> a [style=invis]; a -> s [style=invis];
+digraph G { rankdir=TB;
+ {rank=same; t0; t1; t2}
+ w [label="Specification\nwritten"]; t0 [label="Change merged"]; t1 [label="Module in use"]; t2 [label="Code replaced"];
+ f [label="Spec-first:\nmost features"]; a [label="Spec-anchored:\nmoney, contracts,\naudits"]; s [class="focal", label="Spec-as-source:\nnarrow areas only"];
+ w -> t0 [label="time"]; t0 -> t1; t1 -> t2;
+ t0 -> f [label="text matters\nuntil here", dir=back, style=dashed]; t1 -> a [label="text matters\nwhile it lives", dir=back, style=dashed]; t2 -> s [label="text generates\nthe new code", dir=back, style=dashed];
 }

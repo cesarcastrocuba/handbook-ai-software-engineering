@@ -496,6 +496,9 @@ approvers in {AIS:13.3}. Figure 5.5 shows six patterns that can be combined, fro
 
 ![Figure 5.5 — Patterns that can be combined, from the call to the effect](../../assets/diagrams/rendered/ch05-patterns.png){#fig-5-5 width="100%"}
 
+This section treats four of them. Grounded answers are checked against their sources in Section 7.2.4.
+Tool users get their tools in Section 7.3 and their loop in Chapter 8.
+
 ### 5.5.1 Router
 
 **Definition.** A router decides early which way a request takes: rule, small model, large model or
