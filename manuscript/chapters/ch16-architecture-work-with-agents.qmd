@@ -31,7 +31,7 @@ live with its consequences.
 
 ## 16.1 Exploring Options with Agents {#sec-exploring-options}
 
-Good decisions begin with more than one possibility. This section uses agents to extend the search.
+Good decisions begin with more than one possibility. This section uses agents to extend the search. Figure 16.1 shows the agent widening the options, including doing nothing, the evidence narrowing them, and a person deciding.
 
 ![Figure 16.1 — The agent widens, evidence narrows, and a person decides](../../assets/diagrams/rendered/ch16-options.png){#fig-16-1 width="100%"}
 
@@ -137,7 +137,7 @@ Decide how thoroughly options are examined.
 ## 16.2 Decision Records and Agents {#sec-decision-records-agents}
 
 A record explains to a future colleague why something is as it is. This section keeps it honest when
-an agent writes along.
+an agent writes along. Figure 16.2 shows that each claim in the agent's draft is marked as measured, sourced or assumed before a person signs the record.
 
 ![Figure 16.2 — The record separates what is known from what is assumed](../../assets/diagrams/rendered/ch16-record.png){#fig-16-2 width="100%"}
 
@@ -243,7 +243,7 @@ Drawing used to be work, and therefore diagrams were old. This section takes adv
 that this has changed.
 
 At system level, the *AI Systems Architecture Handbook* covers technical documentation generated
-from the pipeline in {AIS:22.1}.
+from the pipeline in {AIS:22.1}. Figure 16.3 shows the structure extracted from the code compared with the intended architecture, and that a difference corrects one of the two.
 
 ![Figure 16.3 — The code says what is, the model says what should be](../../assets/diagrams/rendered/ch16-diagrams.png){#fig-16-3 width="100%"}
 
@@ -262,12 +262,12 @@ possible for conversations and are photographed or thrown away.
 Agents now draw as well as write. Skills and tool servers let a coding agent produce a diagram from
 a description or from the code, check its layout and hand over an editable file.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
 | Diagram languages that agents write | [D2]{product=d2-lang}, [Mermaid]{product=mermaid}, [PlantUML]{product=plantuml}, [Structurizr]{product=structurizr} | Text in the repository, reviewed like code, one model with several views |
 | Diagram skills and tool servers for agents | [Archify]{product=archify}, draw.io (official tool server and plugins) | Archify: a skill that turns a description or a codebase into a checked diagram as one HTML file, with exports; draw.io: diagrams opened or written as editable files from Mermaid, PlantUML or its own format |
+
+: Market examples of diagram languages and tools for agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -388,12 +388,12 @@ versions and search, and adds what agents need: a Markdown version of each page,
 that a team runs itself do the same without a service; the *Solutions Architecture Handbook*
 compares them in {SA:5.3}.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Wikis generated from a repository | [Code Wiki]{product=google-code-wiki} (Google), [DeepWiki]{product=deepwiki} (Cognition), [DeepWiki-Open]{product=deepwiki-open} | Pages, diagrams and a chat written by a model; public repositories free, private ones through the provider's paid product or, for DeepWiki-Open, run in house |
 | Documentation platforms ready for agents | [Fern]{product=fern}, [GitBook]{product=gitbook}, [Mintlify]{product=mintlify}, [ReadMe]{product=readme-com} | Texts written by the team, published with Markdown pages, an `llms.txt` index and a tool server for agents |
+
+: Market examples of generated wikis and documentation platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -437,7 +437,7 @@ A review examines whether an architecture achieves its goals. This section uses 
 and people to conduct it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers when an architecture review of
-an AI system is needed in {AIG:20.2}.
+an AI system is needed in {AIG:20.2}. Figure 16.4 shows the agent finding gaps, contradictions and questions, so the people can spend their time on scenarios, risks and trade-offs.
 
 ![Figure 16.4 — Preparation by agents leaves the people time for the difficult questions](../../assets/diagrams/rendered/ch16-arch-review.png){#fig-16-4 width="100%"}
 
@@ -544,7 +544,7 @@ Some decisions could be made by a model, and quite well. This section explains w
 nevertheless not handed over.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers where AI helps architects and
-how their role changes in {AIG:20.5}.
+how their role changes in {AIG:20.5}. Figure 16.5 shows the three reasons a decision stays with people: values against each other, consequences for years and knowledge that is not written down.
 
 ![Figure 16.5 — A decision needs somebody who can carry its consequences](../../assets/diagrams/rendered/ch16-human.png){#fig-16-5 width="100%"}
 
@@ -660,9 +660,11 @@ architect was to make a decision with the team.
 | Shared cache with deletion on change | About 1 s | Low | One more system to operate |
 | Prices delivered as events, kept in memory | About 1 s | Very low | Largest conversion, not in three months |
 
+: Options compared for the pricing cache
+
 **Outcome.** The team chose the shared cache with deletion on change. In a failure, the instances
 fall back on the database, with a limit on the number of requests. The record had one page and a
-table. An agent had drafted it from the notes of two meetings. The architect signed it.
+table. An agent had drafted it from the notes of two meetings. The architect signed it. Figure 16.6 shows a hit rate of 97.4% invented in a draft, signed into a record, and falling to 81% on a sale day.
 
 ![Figure 16.6 — A precise number went from a draft to a contract without anybody measuring it](../../assets/diagrams/rendered/ch16-invented-number.png){#fig-16-6 width="100%"}
 

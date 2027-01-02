@@ -32,7 +32,7 @@ can explain it, and when somebody answers for it afterwards.
 
 ## 15.1 Review at Agent Speed {#sec-review-agent-speed}
 
-More code arrives, and the day has remained the same length. This section deals with the quantity.
+More code arrives, and the day has remained the same length. This section deals with the quantity. Figure 15.1 shows that changes are limited at the entrance by size, evidence and machine checks, and then sorted by risk into three review paths.
 
 ![Figure 15.1 — The queue shrinks at its entrance and not at its exit](../../assets/diagrams/rendered/ch15-review-flow.png){#fig-15-1 width="100%"}
 
@@ -138,7 +138,7 @@ Choose the first measure against a growing queue.
 ## 15.2 What Reviewers Must Check {#sec-what-reviewers-check}
 
 A person's attention is the most expensive check. This section spends it on questions that only
-people answer well.
+people answer well. Figure 15.2 shows the reviewer's four questions before the lines, and that style, types and known weaknesses are left to machines.
 
 ![Figure 15.2 — The person begins with the intention, and the lines come last](../../assets/diagrams/rendered/ch15-reviewers.png){#fig-15-2 width="100%"}
 
@@ -242,7 +242,7 @@ Decide how deeply a change is read.
 ## 15.3 Automated and AI-Assisted Review {#sec-automated-review}
 
 Machines can read before people do. This section describes what they are good at and when they
-become noise.
+become noise. Figure 15.3 shows deterministic checks blocking first, an agent reviewer adding few findings with evidence, and the share of its findings that led to a change as its measure.
 
 ![Figure 15.3 — Machine first, person second, and the machine must earn its place](../../assets/diagrams/rendered/ch15-automated.png){#fig-15-3 width="100%"}
 
@@ -356,7 +356,7 @@ Generated code has typical weaknesses. {SSD:10} treats the secure handling of as
 section selects what a reviewer must know.
 
 At system level, the *AI Systems Architecture Handbook* covers containing prompt injection by
-separating reading and acting in {AIS:16.2}.
+separating reading and acting in {AIS:16.2}. Figure 15.4 shows the four dangerous places in a generated change, where the scanner blocks and a person looks.
 
 ![Figure 15.4 — The dangerous places are few, and they can be named](../../assets/diagrams/rendered/ch15-security.png){#fig-15-4 width="100%"}
 
@@ -446,7 +446,7 @@ four patterns into rules of the pipeline. For the missing checks of rights, it w
 questions, and it is printed on the back of the coffee card.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"The scanner is green, therefore it is secure." Scanners find patterns. They do not know that a
+Taking a green scanner as proof of security. Scanners find patterns. They do not know that a
 store manager may not see the salaries of another store. The most serious errors concern your rules,
 and only you know those.
 :::
@@ -464,7 +464,7 @@ Decide about a new dependency that an agent proposes.
 ## 15.5 Ownership and Comprehension {#sec-ownership-comprehension}
 
 Code is not finished when it is merged. Somebody will have to understand it at three in the morning.
-This section asks who.
+This section asks who. Figure 15.5 shows generated code using up the team's shared understanding, and the explaining, reading and small rewrites that replenish it.
 
 ![Figure 15.5 — Understanding is a stock that is used up and must be replenished](../../assets/diagrams/rendered/ch15-ownership.png){#fig-15-5 width="100%"}
 
@@ -587,6 +587,8 @@ asked to propose a policy that would fit on one page and be accepted by all five
 | Automatic approval by an agent, people take samples | Quick | Rejected for now: too little experience, no responsible person |
 | Three classes by risk, assigned automatically | Attention where it is needed | Chosen |
 
+: Review policy proposals compared
+
 **Outcome.** The class is determined by folders, kind and reach. The pipeline enters it in the pull
 request. Raising is always allowed, lowering only with a second person.
 
@@ -595,6 +597,10 @@ request. Raising is always allowed, lowering only with a second person.
 | Green | Texts, internal tools, patch-level updates of dependencies | All checks, max. 400 lines | No person; 10% sample each week |
 | Yellow | Normal features | In addition evidence and agent review | One person, intention first, 4 hours |
 | Red | Money, rights, personal data, contracts, migration, new packages | In addition hidden cases, plan approved | Owner and second person, conversation |
+
+: Risk classes of changes and their review
+
+Figure 15.6 shows a change of 1,900 lines approved in four minutes with a nine-day-old package inside, and the correction that blocks both.
 
 ![Figure 15.6 — The rule was fulfilled at every step, and nobody had read the change](../../assets/diagrams/rendered/ch15-four-minutes.png){#fig-15-6 width="100%"}
 

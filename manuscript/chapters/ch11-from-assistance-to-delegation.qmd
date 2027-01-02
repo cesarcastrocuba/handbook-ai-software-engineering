@@ -31,7 +31,7 @@ and must plan time to review.
 
 ## 11.1 Completion, Conversation and Delegation {#sec-three-modes}
 
-The three modes differ in who holds the thread. This section describes them.
+The three modes differ in who holds the thread. This section describes them. Figure 11.1 shows four ways of working with an assistant, in which the person writes less and checks more from left to right.
 
 ![Figure 11.1 — From left to right, the person writes less and must check more](../../assets/diagrams/rendered/ch11-modes.png){#fig-11-1 width="100%"}
 
@@ -65,13 +65,15 @@ result is often knowledge and not code. The answers are checked by looking at th
 trying things out. Good questions ask for objections and for evidence. A long conversation is begun
 anew when it goes round in circles, with a summary of what has been learned.
 
-**Market examples (as of December 2026).** Editors and development environments with built-in agents:
+Editors and development environments with built-in agents:
 
 | Kind | Examples |
 | :--- | :--- |
 | Editors built around agents | [Cursor]{product=cursor}, [Google Antigravity]{product=google-antigravity}, [Kiro]{product=kiro}, [Windsurf]{product=windsurf}, [Zed]{product=zed} |
 | Agents added to existing environments | GitHub Copilot in Visual Studio Code, Visual Studio and JetBrains IDEs; JetBrains AI Assistant and [Junie]{product=junie} |
 | Open-source extensions | [Cline]{product=cline}, [Continue]{product=continue-dev}, [Roo Code]{product=roo-code} |
+
+: Market examples of editors with built-in agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -101,12 +103,14 @@ request. The mode demands the most preparation: a clear goal, working tests, a p
 Interventions are possible and are a sign that something was missing in the task. Hassan and
 colleagues describe this as a change of the engineer's role towards directing and judging.
 
-**Market examples (as of December 2026).** Agents that run in the terminal:
+Agents that run in the terminal:
 
 | Kind | Examples |
 | :--- | :--- |
 | Open source | [Aider]{product=aider}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli}, [Goose]{product=goose}, [OpenCode]{product=opencode} |
 | Commercial, from model or tool makers | [Amp]{product=amp}, [Antigravity CLI]{product=google-antigravity}, [Claude Code]{product=claude-code}, [Cursor CLI]{product=cursor}, [GitHub Copilot CLI]{product=github-copilot}, [Kiro CLI]{product=kiro} |
+
+: Market examples of agents in the terminal (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -135,13 +139,15 @@ broken build. Each such agent has an owner, a narrow task, a limit for the numbe
 and an end date. The results go through the same review. It is measured how many of them are
 accepted. Below half, the agent is improved or switched off. Chapter 20 describes the organization.
 
-**Market examples (as of December 2026).** Agents that work in the cloud and deliver pull requests:
+Agents that work in the cloud and deliver pull requests:
 
 | Kind | Examples |
 | :--- | :--- |
 | Offered by model and tool makers | [Claude Code on the web]{product=claude-code}, [Codex cloud]{product=openai-codex}, [Cursor background agents]{product=cursor}, [Google Jules]{product=google-jules} |
 | Built into code hosting | [GitHub Copilot cloud agent]{product=github-copilot}, which runs in GitHub Actions |
 | Independent and open-source platforms | [Devin]{product=devin}, [OpenHands]{product=openhands} |
+
+: Market examples of background agents that deliver pull requests (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -197,7 +203,7 @@ Choose the mode when you begin a task.
 
 ## 11.2 Choosing the Mode for the Task {#sec-choosing-mode}
 
-The size of a task is a poor guide. This section offers better ones.
+The size of a task is a poor guide. This section offers better ones. Figure 11.2 shows that the cost of checking the result and the harm of an unnoticed error decide how to work, more than the size of the task.
 
 ![Figure 11.2 — Two questions decide more than the size of the task](../../assets/diagrams/rendered/ch11-choosing.png){#fig-11-2 width="100%"}
 
@@ -284,7 +290,7 @@ error?" With such a test, 78% were accepted at the first attempt, and without on
 planning, there is now a small letter T beside some tasks. It means: test first.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"Too small for a check." Small tasks are delegated without thinking, and large ones are considered
+Calling a task too small for a check. Small tasks are delegated without thinking, and large ones are considered
 carefully. Yet a single changed word in a contract can reach 31 repositories. Look at the reach and
 not at the number of lines.
 :::
@@ -301,7 +307,7 @@ Decide on a task with high damage and expensive checking.
 
 ## 11.3 Sizing and Framing Tasks {#sec-sizing-framing}
 
-A good task is half of the result. This section shows how it is cut and described.
+A good task is half of the result. This section shows how it is cut and described. Figure 11.3 shows the five parts of a delegated task, ending in a pull request that a person can review in 20 minutes.
 
 ![Figure 11.3 — A task has a goal, limits and a way to check itself](../../assets/diagrams/rendered/ch11-framing.png){#fig-11-3 width="100%"}
 
@@ -409,7 +415,7 @@ Choose how to divide a larger piece of work.
 ## 11.4 Supervising an Agent {#sec-supervising-agent}
 
 Whoever delegates and then watches has not delegated. Whoever does not look at all has not
-supervised. This section looks for the middle.
+supervised. This section looks for the middle. Figure 11.4 shows where the person's attention goes during a delegated task: the plan at the start, the signals during the work and the review at the end.
 
 ![Figure 11.4 — Attention goes to the beginning, to signals and to the end](../../assets/diagrams/rendered/ch11-supervising.png){#fig-11-4 width="100%"}
 
@@ -515,7 +521,7 @@ Choose how closely an agent is accompanied.
 
 ## 11.5 Prototyping and Throwaway Code {#sec-prototyping-throwaway}
 
-When code is cheap, one can build in order to think. This section describes how, and how it ends.
+When code is cheap, one can build in order to think. This section describes how, and how it ends. Figure 11.5 shows that a prototype answers a dated question and is then deleted, and the trap of "we only need to clean it up".
 
 ![Figure 11.5 — A prototype answers a question and is then deleted](../../assets/diagrams/rendered/ch11-prototype.png){#fig-11-5 width="100%"}
 
@@ -636,6 +642,8 @@ minutes.
 | Delegate everything below three points | Simple rule | Rejected: size had predicted success badly |
 | Four questions per task, answered by show of hands | Quick, produces discussion | Chosen |
 
+: Ways compared to choose modes for a sprint
+
 **Outcome.** The questions concerned the clarity of the goal, the cost of checking, the damage of an
 error and learning. If the hands differed, the team talked about it. Nine tasks were delegated and
 six worked on in conversation. Five were done by hand, and three were sent back because nobody could
@@ -647,6 +655,10 @@ say what they meant.
 | Conversation | 6 | Search for a rare duplicate booking | 5 |
 | By hand | 5 | New rule for partial refunds | 5 |
 | Back to the product owner | 3 | "Improve the order overview" | Not applicable |
+
+: Modes used in the sprint and their first-attempt acceptance
+
+Figure 11.6 shows the "just rename" task that passed its tests while 31 repositories read the field, and the fifth question that now asks who else reads it.
 
 ![Figure 11.6 — A small word hid a large reach](../../assets/diagrams/rendered/ch11-rename.png){#fig-11-6 width="100%"}
 

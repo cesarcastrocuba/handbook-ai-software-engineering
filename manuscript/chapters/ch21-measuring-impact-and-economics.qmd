@@ -31,7 +31,7 @@ use the figures to rate people, for from that day on, they measure something els
 
 ## 21.1 What to Measure and Why {#sec-what-to-measure}
 
-A measurement serves a decision. This section starts there.
+A measurement serves a decision. This section starts there. Figure 21.1 shows the order of measurement, from the decision to the question to a few paired figures, ending in an answer with its uncertainty.
 
 ![Figure 21.1 — From the decision to the question to the figure, and not the other way round](../../assets/diagrams/rendered/ch21-gqm.png){#fig-21-1 width="100%"}
 
@@ -137,7 +137,7 @@ Two groups of figures belong together: how fast something arrives, and whether i
 section selects them.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers value and adoption indicators
-for the portfolio in {AIG:22.2}.
+for the portfolio in {AIG:22.2}. Figure 21.2 shows speed, stability and durability read together, per team and over quarters, as the start of a conversation.
 
 ![Figure 21.2 — Speed and stability are read as a pair](../../assets/diagrams/rendered/ch21-delivery-quality.png){#fig-21-2 width="100%"}
 
@@ -239,7 +239,7 @@ Choose the small set of figures for a team.
 
 ## 21.3 Developer Experience {#sec-developer-experience}
 
-Those who do the work see things that no system measures. This section asks them.
+Those who do the work see things that no system measures. This section asks them. Figure 21.3 shows figures from systems and answers from people checking each other, with their contradictions leading to one improvement per quarter.
 
 ![Figure 21.3 — Figures from systems and answers from people correct one another](../../assets/diagrams/rendered/ch21-experience.png){#fig-21-3 width="100%"}
 
@@ -345,7 +345,7 @@ At the end of the day, what counts is what a change costs that remains in place.
 calculates it.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the total cost of an AI use case
-in {AIG:4.2}.
+in {AIG:4.2}. Figure 21.4 shows that people account for four fifths of the cost, so the model is the smallest item in the cost per change that lasts.
 
 ![Figure 21.4 — The model is the smallest item on the bill](../../assets/diagrams/rendered/ch21-cost.png){#fig-21-4 width="100%"}
 
@@ -417,7 +417,7 @@ maintaining twice as many unused ones. Efficiency then accelerates the growth of
 **What it includes.** Forecast by kinds of work and quantity, not by head. Prices per token fall,
 and consumption per task rises, usually faster. Warnings at 70 and 90%. No hard stop in the middle
 of the month for people who are working. Expensive kinds of work are examined and not expensive
-persons. Contracts with a short term, since the market changes quickly.
+people. Contracts with a short term, since the market changes quickly.
 
 **Why it is needed.** The price per token has been falling for years. The bill has been rising for
 years. Both are true because we have found something to do with it.
@@ -447,7 +447,7 @@ Decide what a budget increase must be justified with.
 
 ## 21.5 Misuse of Metrics {#sec-misuse-metrics}
 
-Every figure can do harm when it is used wrongly. This section describes the most common ways.
+Every figure can do harm when it is used wrongly. This section describes the most common ways. Figure 21.5 shows the loop in which a figure that becomes a target changes behaviour until the figure improves and the work does not, and the rule that prevents it.
 
 ![Figure 21.5 — When a figure becomes a target, behaviour follows the figure](../../assets/diagrams/rendered/ch21-misuse.png){#fig-21-5 width="100%"}
 
@@ -531,7 +531,7 @@ each night and deleted the summary in the morning. "I never read it," he said. "
 eleven times."
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"We only want to look." The dashboard is introduced for learning. Half a year later, it is attached
+Introducing a dashboard only to look. The dashboard is introduced for learning. Half a year later, it is attached
 to a bonus agreement, because it is there and looks objective. Determine at the beginning who may
 use it for what, and delete what no longer has a purpose.
 :::
@@ -562,6 +562,8 @@ proposals.
 | Large study with a control group | Best evidence | Rejected: ten weeks are too short, nobody without agents left |
 | Eight figures in four pairs, with a survey, per team | Balanced, from existing data | Chosen |
 
+: Dashboard proposals compared
+
 **Outcome.** One page per team and quarter came into being. Every figure had its counterpart, a
 comparison with the previous year and one sentence by the team.
 
@@ -571,6 +573,10 @@ comparison with the previous year and one sentence by the team.
 | Is the work lasting? | Rework within 30 days | Files per feature | 9 → 12%; 6 → 8 |
 | How is it for us? | Satisfaction with tools | Understanding of own code | 3.4 → 4.3; 4.1 → 3.8 |
 | What does it cost? | Cost per lasting change | Share of dropped runs | 1,610 → 1,270 euros; – → 22% |
+
+: Dashboard for five teams: question, figure, counterpart and change in a year
+
+Figure 21.6 shows a ranking that raised runs by 210% while merged work rose by 3%, and the agreement that deleted it.
 
 ![Figure 21.6 — A figure for learning became a target, and in four weeks it was worthless](../../assets/diagrams/rendered/ch21-target.png){#fig-21-6 width="100%"}
 
@@ -653,7 +659,8 @@ count this."
 - Becker, J. et al. "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer
   Productivity". METR, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
-  Agents: A Study of Microsoft's Early 2026 Rollout". arXiv 2607.01418, 2026.
+  Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI". arXiv
+  2607.01418, 2026.
 - GitClear. *The Maintainability Gap: AI Code Quality in 2026*. 2026.
 - Basili, V. R., Caldiera, G. and Rombach, H. D. "The Goal Question Metric Approach". *Encyclopedia
   of Software Engineering*. Wiley, 1994.

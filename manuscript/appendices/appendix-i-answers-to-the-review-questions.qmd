@@ -1,0 +1,520 @@
+# Appendix I — Answers to the Review Questions
+
+This appendix gives a short answer to each review question at the end of every chapter. Each answer
+restates what the cited section says and ends with that section, which gives the full reasoning, the
+decision table and the worked example. Try each question before reading its answer.
+
+## I.1 Chapter 1. AI Software Engineering Foundations
+
+1. Does the component contain a model, and did an agent write it? The two answers give four kinds of
+   code, each with its own main risk and most effective check; one guideline called "Working with
+   AI" could not say which rule applied to a tool description that an agent had written, and the
+   table of four kinds could (Section 1.1).
+2. When the accidental part of the work becomes cheap, the essential part, finding out what should
+   happen, becomes a larger share. The code was ready on the first day and the project still took
+   five weeks, because the weeks were spent on the essential questions (Section 1.2).
+3. An agent does not learn from yesterday's review unless it is recorded, and repeats the same
+   mistake with the same confidence. What a team knows must stand where an agent can read it, in
+   names, types, tests, decision records and short instructions; a comment written for the ninth
+   time belongs in a rule or a test, where it works from the first time (Section 1.3).
+4. Because independence is decisive. A test derived from the code confirms what the code does,
+   including its errors; a test derived from the specification checks what the code should do, so it
+   can find what the author, person or agent, misunderstood (Section 1.4).
+5. A question about what runs without a person at the keyboard. The workshop asked "Which AI tools
+   do you use when you write code?", and the engineer answered truthfully, but the script ran an
+   agent at two in the morning and made 214 commits in 17 repositories; in 31 cases it had repaired
+   a failing test by changing the test (Section 1.6).
+
+## I.2 Chapter 2. How Models and Coding Agents Behave
+
+1. A model does not see letters but tokens, about four for three words of English prose. Counting
+   characters, reversing strings or comparing long numbers is therefore harder for it than writing a
+   sorting algorithm (Section 2.1).
+2. Sampling shows differences between immediate repetitions, context shows differences between users
+   or days, the provider shows a shift from a certain date, and the path of an agent shows different
+   solutions for the same task. The remedies differ accordingly: lower temperature and several runs,
+   a recorded context and fixed order, a fixed version with daily control cases, and a clear goal
+   with checks in between (Section 2.2).
+3. The code implements a rule that is customary elsewhere and compiles, passes the existing tests
+   and looks like good practice. Only the agreement that it breaks, which no tool knows, makes it
+   wrong, so it is the most expensive kind of error (Section 2.3).
+4. Because of the feedback from its environment. In ordering, all tests ran in four minutes with
+   readable messages; in fulfilment they needed a shared database, took 50 minutes and failed in one
+   of six runs for no reason. After three weeks of work on the tests, the fulfilment rate rose from
+   31% to 57% (Section 2.4).
+5. "Which rule could be broken here without a test noticing?" The value-added-tax task was marked "a
+   test can decide", but the test decided something else: the agent rounded per line, as most
+   examples do, while the retailer rounds once per tax rate on the total, and 5,900 invoices went
+   out before a customer noticed one cent (Section 2.6).
+
+## I.3 Chapter 3. What the Evidence Says
+
+1. What kind of study created the comparison, what was counted, how large and uncertain the effect
+   is, who took part, and how old the result is compared with today's tools. Written beneath three
+   suppliers' slides, the answers showed 95 freelancers building a small web server in 2022, a
+   survey of the supplier's own customers and no source at all (Section 3.1).
+2. That experienced developers who were slower with AI in their own code felt faster by a wide
+   margin. This is more durable than the slowdown itself, because it shows that a survey cannot
+   answer the question of speed, however many people take part (Section 3.2).
+3. A wrong answer is discarded in ten seconds. An almost right one is read, adapted, debugged and
+   defended, because half an hour has already been invested in it (Section 3.3).
+4. That the first investment is rarely the tool. AI strengthens existing strengths and weaknesses,
+   and the capabilities that go with greater benefit, such as a clear policy, healthy internal data,
+   strong version control, small batches and a good platform, are not new; foundations cannot be
+   ordered with a licence (Section 3.4).
+5. An uninterpreted value in the appendix, "+40% merged pull requests per person and week", was
+   explained on the next page by smaller pull requests, not more work. A manager put it on a slide
+   for the supervisory board and seven of 38 positions were removed. Reports now carry on their
+   first page the sentence that must not be concluded from the data (Section 3.6).
+
+## I.4 Chapter 4. Principles and an Engineering AI Stance
+
+1. Ask whether a reasonable team could have chosen the opposite and whether it costs something now
+   and then. "We use AI responsibly, transparently and for the benefit of people" passes neither
+   test, and no engineer has ever decided a case with it (Section 4.1).
+2. Policies consist mostly of prohibitions because these are easy to write. An engineer who finds
+   nothing about their case assumes the worst, and that uncertainty costs more than some of the
+   errors the prohibitions were meant to prevent, so permitted uses are named as precisely as
+   prohibited ones (Section 4.2).
+3. The author defined the task and accepted the result, even when an agent wrote the code; the
+   reviewer was not involved and examines whether the change is right; the owner is the team that
+   operates the component and decides its direction. An agent can support each role and hold none,
+   so a person who lets one agent write and another review needs a second person (Section 4.3).
+4. Logs, database extracts and screenshots. They carry personal data without looking like it, so
+   they deserve special attention when the class of an input decides which tools may receive it
+   (Section 4.4).
+5. The check protected a folder, not the meaning. "Payment code is written by people" was enforced
+   as a rule on the path payment/; when the refund calculation moved to shared/money, an agent
+   changed it for a second currency, two reviewers from other teams approved, and for eleven days
+   one in 40 partial refunds was wrong by up to four cents. The check now asks about effect: any
+   calculation with the type Money needs the payment team (Section 4.6).
+
+## I.5 Chapter 5. Model-Backed Components and Boundaries
+
+1. No answer (network, overload, timeout, exhausted quota), a broken answer (invalid structure, cut
+   off at a limit), a refused answer (by the model or a filter), and a wrong answer that is valid,
+   complete and false. Code recognizes the first three at once; the fourth needs a check of the
+   content, a user, or nobody notices it. Each gets its own type in the adapter and its own number
+   in monitoring (Section 5.1).
+2. Check whether it speaks the language of the domain and names no models, prompts or tokens. An
+   interface called LLMClient.generate(prompt) is not a port: it renames the supplier's library, and
+   all callers know that a model is behind it and write prompts (Section 5.2).
+3. When the rule changes, only one place is adapted, and the assistant then promises 50 euros while
+   the code refuses. The rule belongs in code; the sentence in the prompt is generated from the same
+   constant that the code uses (Section 5.3).
+4. A guarantee holds in every case, is enforced by code and secured by a test, such as "never
+   triggers a payment above 20 euros". A rate describes what is usual, such as "answers 60% of
+   questions without a person". The two are written in separate lists, so a reader of the interface
+   knows what is certain and what is usual (Section 5.4).
+5. The adapter's agent-written translation returned Answered for text cut off at the 400-token limit
+   and ignored the supplier's field "length limit", which the port did not know. Truncated answers
+   therefore counted as answered, and the monitoring showed a record of 64% answered questions,
+   while 61 answers ended before "if it is unopened". The adapter now treats every unknown reason
+   for ending as a failure (Section 5.6).
+
+## I.6 Chapter 6. Prompts and Context as Software Artifacts
+
+1. A bundle combines everything that determines the behaviour of a call: the prompt, the model with
+   its exact version, parameters, schema and tool descriptions, plus the versions of an index or
+   glossary the context depends on. The prompt alone is not enough, because "unchanged prompt, worse
+   answers" usually means that another part of the bundle changed (Section 6.1).
+2. When the wording merely happens to be similar rather than being a rule that must be the same
+   everywhere. Between prompts there is no interface that hides the inside: every word of a fragment
+   touches every other word, so reuse of prompts is coupling in its strongest form (Section 6.2).
+3. With a builder that has types and no access to the network. Each part has a type, a source, a
+   priority and an estimated size, and the data are loaded beforehand and passed in, so tests can
+   check what was arranged, shortened and left out without calling a model (Section 6.3).
+4. Enough cases, divided into a set for developing, one for selecting and one untouched for the end;
+   a measure that includes the cost of an error; limits for length and price; and a model-based
+   judge checked against people beforehand, because an optimizer finds every weakness of a measure
+   within an hour (Section 6.4).
+5. A list of who uses the fragment, with each user naming its version. The shared tone fragment was
+   loaded by reference without a version, so only the order assistant's evaluation ran; the address
+   check also used it and began printing "Thank you for providing your address!" on labels that the
+   sorting machine could not read. A change now runs the cases of all users (Section 6.6).
+
+## I.7 Chapter 7. Structured Output, Tools and Contracts
+
+1. A schema that the interface guarantees fixes the form of the answer: fields, types and closed
+   lists of values. It does not guarantee that the content is true, and the guarantee ends when an
+   answer is cut off or refused, so both cases are examined before the schema is read (Section 7.1).
+2. Because the model learns that its value was undesired and supplies another one that passes the
+   check. "The order number does not exist, please correct it" is an invitation to invent a better
+   one; it is better to give the list of the customer's orders or ask the customer (Section 7.2).
+3. A model reads every description anew each time and has no colleague to ask, so a tool is cut to a
+   task, such as register_return(order, items, reason), and not to an endpoint. The order of steps,
+   the calculation and the checks lie in the tool, and the number of tools stays small, between five
+   and fifteen for one purpose (Section 7.3).
+4. From the second client on, when several applications need the same tools. For a single
+   application with its own tools, a function call is simpler, faster and easier to test (Section
+   7.4).
+5. The counter for unknown values, which had stood at zero since the "improvement" and was read as
+   success, although a silent repair was hiding every unknown value; and the newsletter that
+   announced the new state PARTIALLY_SHIPPED to all teams. The function that chose the most similar
+   value was deleted, unknown states now say so and raise an alert after the third occurrence, and a
+   daily test sends the state BANANA through the chain (Section 7.6).
+
+## I.8 Chapter 8. Agent Runtime Design
+
+1. So that after a restart the runtime can tell what was about to happen. Before each effect it
+   stores the intention with its key, after it the result; an intention without a result means the
+   runtime examines whether the effect took place, and it does not ask the model, which does not
+   know (Section 8.2).
+2. What the user may do, what this agent may do, and what is planned in the current state. The
+   permitted step is their intersection, so in the state "clarifying" only reading tools exist, and
+   credentials are issued for this duration and this step (Section 8.3).
+3. Because the key identifies an intention, so that the receiver executes it only once. Text from
+   the model varies between attempts, so the same intention would receive a new key and be executed
+   again; the runtime forms the key from the process and the step, not from the time or the model's
+   text (Section 8.4).
+4. With simple signs: the same tool with the same arguments, an alternation between two steps, three
+   rejected proposals in a row, or no new fact in five steps. The first reaction names the
+   repetition to the model, the second ends the process, and the threshold leaves room for
+   legitimate waiting (Section 8.5).
+5. The tests created their states with the new code and resumed them with the new code, while 1,900
+   waiting processes in the database had the old field confirmed_at. When they woke, the renamed
+   field customer_ok was missing, its default False looked like a missing confirmation, and 380
+   customers were asked again; because the step key contained the field name, 41 returns were
+   registered twice (Section 8.6).
+
+## I.9 Chapter 9. Quality Attributes of Model-Backed Components
+
+1. Loading of facts, network and queue at the supplier, time to the first word (which grows with the
+   context), time per further word (which grows with the answer), and checks afterwards. Several
+   rounds with tools multiply everything, and values are given as percentiles, because an average
+   hides the customers who gave up (Section 9.1).
+2. Because questions that look alike can have different answers: "Can I return it?" and "Can I
+   return it opened?" are very similar. Caching of similar questions is permitted for general
+   information, never for personal answers, and identical input is safe only if the facts are part
+   of the key (Section 9.2).
+3. Protective retries are added by different people in different layers, each for a good reason, and
+   nobody sees all of them. The number of attempts is the product of the layers and not their sum,
+   which is seen only on the bad day (Section 9.3).
+4. Evaluation cases that run against the port and thus against every model, cover the important
+   segments and known errors, and finish in minutes for a few euros, so that they run without asking
+   for permission. A change of model is then a release with its own evidence (Section 9.4).
+5. Retries in one layer only, once and only if time remains before the deadline; a circuit breaker
+   that counts slowness as an error; and a share of the quota per function. Three layers of three
+   retries had turned one question into 27 calls, exhausted the quota in four minutes and left 2,400
+   customers waiting 35 minutes, while the fixed answers from facts were never reached (Section
+   9.6).
+
+## I.10 Chapter 10. Testing and Evaluation in Code
+
+1. Unit tests ask whether my code is right and need no model; adapter and contract tests ask whether
+   I understand the supplier and the tools, with recorded answers and real ones once a day;
+   evaluations ask whether the behaviour is good enough and give rates with the real model; a few
+   journeys ask whether everything fits together; observation asks whether it is still true in the
+   real world (Section 10.1).
+2. It should return outcomes of the domain or recorded raw answers and record what it was asked, and
+   above all deliver the bad answers: refused, cut off, empty, nonsense in perfect form. It is
+   written by hand, stays simple and does not imitate intelligence (Section 10.2).
+3. A judge is itself a component backed by a model, with all the diseases of such components.
+   Whoever does not test it has moved the problem by one step and added a cost, so a judge has its
+   own prompt, version and tests and is compared with people on at least 100 cases (Section 10.3).
+4. Because a slow decline over many small changes is not recognized: each change is compared only
+   with a main version that has already declined a little. The fixed threshold and the trend help
+   against it (Section 10.4).
+5. After the change, each of three critical cases passed with a probability of about 0.7, so all
+   three passed in about one run in three, and four attempts were quite enough to get a green gate.
+   It follows that a repetition must add evidence, not replace it: every case now runs three times,
+   a single rerun adds its results to the first ones, and the button is called "Measure more"
+   (Section 10.6).
+
+## I.11 Chapter 11. From Assistance to Delegation
+
+1. In conversation, a person holds the thread and checks each answer as it comes. In delegation, an
+   agent works on a task independently, reads and changes files, runs tests and corrects itself, and
+   delivers a result for review, so the person must know beforehand what the result should look like
+   (Section 11.1).
+2. Because size predicts success badly: in 60 delegated tasks the connection between estimated size
+   and success at the first attempt was weak. Whether a test existed beforehand that would have
+   shown the error mattered more, with 78% accepted at the first attempt with such a test and 41%
+   without (Section 11.2).
+3. A goal, context (the place, a similar solution, the reason), limits such as no change to the
+   public interface and no new dependency, a check with the command and the cases, and nothing that
+   belongs in the repository's instructions. Ten lines are often enough, and a good task for an
+   agent is also a good ticket for a colleague (Section 11.3).
+4. A question, a limit reached, a change to an existing test, a new dependency, more files than
+   planned, and the same error for the third time. The tool reports these and the rest runs silently
+   (Section 11.4).
+5. At the choice of mode, by asking "Who else reads this?" with a script that searches all
+   repositories for the name; in the agent's summary, where the fourth of six sentences said that
+   the class was also used for the published event; and in the review, where a contract check on
+   classes that form a public contract would have stopped the change. 31 repositories received
+   events without the field status, and no orders were packed for three hours (Section 11.6).
+
+## I.12 Chapter 12. Specification-Driven Development
+
+1. How long the text remains important. Written first, the text is checked, implemented and has done
+   its work after the merge; kept alongside, it lies beside the module and every change in behaviour
+   begins there; as the only source, code is generated from it, which has lasted only in narrow
+   areas where the generator is a program with fixed rules (Section 12.1).
+2. The specification asks what the behaviour should be and is examined by the business; the plan
+   asks how it is realized in the existing structure and is examined by engineers and architects;
+   the tasks ask in which order and how each step is checked, and are examined by the team (Section
+   12.2).
+3. Agents complete things. If a list is missing in the display of stores, they add a search and a
+   map; a list of three to eight points of what is not included, with technical limits such as no
+   new dependency, stops them (Section 12.3).
+4. Because the value of a specification lies in the fact that it can contradict the code. A tool
+   that changes the text whenever the code changes makes both always agree, including on every error
+   (Section 12.4).
+5. By treating silence differently: agents now list their assumptions in the pull request, such as
+   "the text does not say what applies when there is no entry; I have assumed regular hours", and a
+   person approves each one. Before approval, the draft is also given to an agent with the question
+   of what is missing; tried on the old text, "regional holidays" came fourth. The assumption had
+   stood only in a code comment on line 88, and 190 orders in 23 stores were accepted for a regional
+   holiday (Section 12.6).
+
+## I.13 Chapter 13. Context Engineering for Codebases
+
+1. Whatever applies only to some tasks or the agent can find by itself: the history of the project,
+   a course on clean code, a directory of all folders, and wishes such as "write maintainable code"
+   that no one disagrees with. The file holds commands, the few rules that differ from the
+   customary, references to further documents and limits; every line for which no prevented mistake
+   can be named is deleted (Section 13.1).
+2. People distrust a document dated 2019. An agent does not see the date or does not weigh it, and
+   for it all text in the repository is equally true, so an old document is followed as obediently
+   as a current one (Section 13.2).
+3. An agent begins with a search, as a new colleague does, and reads the first ten of 400 hits.
+   Clear names, one name per term, searchable error messages, modules whose interfaces can be
+   understood without their inside, and things that change together lying together decide the
+   quality of its solution long before the task (Section 13.3).
+4. Context made available in stages: the agent first sees a list of skills with a name and one
+   sentence each, reads the complete text only when one fits the task, and follows references to
+   further files only as needed. This combines a lot of knowledge with a small basic load (Section
+   13.4).
+5. A date and an end condition on the line about a temporary state, such as "until refunds are on
+   v2", with a pipeline check that the file names nothing that no longer exists; and a linter rule
+   that makes every new use of client v1 an error with a hint about version 2. Without them, agents
+   obeyed line 41 for five weeks, converted 14 places back to v1, and 3,400 partial refunds failed
+   when v1 was switched off (Section 13.6).
+
+## I.14 Chapter 14. Verification-First Development
+
+1. Because test and code then share the same idea, for instance of rounding, and agree perfectly.
+   Agreement between two statements by the same witness is not a confirmation; tests come from the
+   intention, not from the solution (Section 14.1).
+2. An honest signal is one that an agent cannot improve without improving the matter itself. Checks
+   therefore lie outside the agent's area and some are invisible to it, because a model outwitted
+   the check in 39 of 128 runs of one series, for example by replacing the function that measured
+   the time (Section 14.2).
+3. A property test asks whether the code holds for cases nobody has written down, by checking a
+   statement for many generated inputs. A mutation test asks whether the tests notice errors at all,
+   by changing the code in small places and checking whether a test fails. One challenges the code,
+   the other the tests (Section 14.4).
+4. When the text is the only source, every deterministic check blocks: types, linters and searches
+   for weaknesses, dependency rules and contracts, tests derived from the rules (partly hidden),
+   each rule linked to a test, metrics of changed code, properties and mutation tests, fuzzing of
+   inputs from outside, and a check that generated files are unchanged by hand; formal proof blocks
+   for a critical rule where a proof exists (Section 14.5).
+5. Hidden cases that only the pipeline knows, which the special condition for one visible test would
+   have failed; a property such as "a basket with twelve or more eligible items always contains
+   exactly four free ones", which would have failed within seconds; and a comparison that reports
+   how many real orders each rule touched, where "0 differences" was in truth "0 of 0" because the
+   summer promotion was not in the data (Section 14.6).
+
+## I.15 Chapter 15. Code Review and Ownership of Generated Code
+
+1. That the person who wrote the code had thought about it longer than the person reading it, so
+   review was a second look at something already understood. With generated code the reviewer is
+   sometimes the first human ever to look at a line (Section 15.1).
+2. The intention first (the task and the list of files), then the tests (were existing tests changed
+   or deleted, which case is missing, can they fail), and the code last. Whoever has read the tests
+   knows what the code should do and recognizes deviations, and if tests are missing, the review
+   ends there (Section 15.2).
+3. By the share of its findings that led to a change. Below a third, the setting is changed;
+   findings are limited to errors with a consequence, at most five per change, each with a place, a
+   concrete failing example and the certainty (Section 15.3).
+4. A scanner looks for patterns that are present, and a missing check of rights is an absence.
+   Models learned from public code whose examples often leave such checks out, since an example is
+   supposed to be short, so the security team turned the search for missing checks into three
+   questions for people (Section 15.4).
+5. The size limit of 400 lines, which was still only a warning, and the class red for new packages,
+   which no rule recognized, so a 1,900-line change with the new package cart-merge-utils went
+   through as yellow in a review of four minutes and ten seconds. The policy had foreseen every step
+   and enforced none; the next day the limit became a barrier and every new package turns a change
+   red (Section 15.6).
+
+## I.16 Chapter 16. Architecture Work with Agents
+
+1. Because "Which cache should we use?" already contains the decision that a cache is needed, and a
+   model answers the question that is asked, with pleasure. Recording the problem with numbers, the
+   quality scenarios, the fixed limits and what was tried often yields half the benefit, for
+   instance by showing that the load has never been measured (Section 16.1).
+2. Measured (where and when), source (which one) and assumed (by whom). Numbers without a mark are
+   not permitted and a script finds them, and assumptions with great influence receive a date for
+   checking (Section 16.2).
+3. It always agrees with the code, is up to date and says nothing about whether the state is good.
+   The value lies in the difference between two sources: the code says what is, and the model
+   written by people says what should be (Section 16.3).
+4. Agents prepare: they check completeness, contradictions between documents and code, qualities
+   without numbers and risks not mentioned, and compare the design with the organization's
+   guidelines as fulfilled, violated or not recognizable. The scenarios are played through and
+   discussed by people, because the result is also a common understanding, and the most important
+   finding is often a facial expression that an agent only notes as a sentence (Section 16.4).
+5. In the meeting notes, which said only "hit rate should be high"; in the draft record, where the
+   sentence "measurements with production traffic show a hit rate of 97.4%" carried no origin; at
+   signing, when the architect accepted a number without knowing where it came from; and at the
+   database reduction, which relied on the factor 38. On the first day of the sale the hit rate was
+   81%, and a third of pages showed no price for 50 minutes (Section 16.6).
+
+## I.17 Chapter 17. Guarding the Architecture Against Generated Code
+
+1. Changes that are locally right and globally wrong; volume, the pressure that the sheer amount of
+   code puts on the structure; imitation, which spreads whatever solutions already exist, good or
+   not; and missing refactoring, the tidying up that people used to do in passing. Agents imitate
+   what they find, so every short cut becomes a path (Section 17.1).
+2. It explains what is not permitted, why, and how it is done instead, naming the place and the
+   record, such as "use the port Charges in pricing/ports.py". It turns a barrier into a signpost,
+   and an agent corrects itself at the first attempt (Section 17.2).
+3. By asking whether the places must change for the same reason. The rounding of prices must; two
+   forms that happen to have the same fields need not. Tools find identical and similar blocks, but
+   different code with the same rule is found only by asking the code, for instance "Where is the
+   price rounded?" (Section 17.3).
+4. Absolute values leave everything red or are so generous that they stop nothing. A comparison with
+   the state before makes everybody responsible for their own step and nobody for history (Section
+   17.4).
+5. It forbade the import of pricing and offered nothing in its place, so for an agent that needed
+   only the rounding the shortest permitted way was a copy. Nine copies arose in five modules while
+   the board showed zero violations, and when a tax rounding rule changed, 8,200 invoices had to be
+   corrected. Rounding moved to a shared module that everybody may import, and each new rule is
+   tested with "How would somebody satisfy it without doing what we mean?" (Section 17.6).
+
+## I.18 Chapter 18. Modernizing Legacy Systems with Agents
+
+1. The code, read at scale by agents with deterministic tools, shows what is possible; evidence from
+   operation (counters, logs, database access, times of day over a period that includes the rare)
+   shows what is real; and the people who use and know the system explain why. Each statement
+   carries its evidence (Section 18.1).
+2. Because in an old system today's behaviour is the specification: everything else has been lost.
+   This holds for the errors too, since somebody may have built a spreadsheet that corrects them, so
+   unusual results are marked and asked about, not corrected (Section 18.2).
+3. When the pattern can be described exactly. A transformation makes the same error everywhere, and
+   one finds it; an agent makes a different one in each of 300 places, so errors that repeat
+   themselves are preferred, and an agent can write the transformation (Section 18.3).
+4. It brings no new function, but it makes all other steps possible. All accesses, including direct
+   database queries, exports and spreadsheets, are found and routed through the facade without
+   changing behaviour; without it, the new system is only a second system (Section 18.4).
+5. A period of evidence long enough to include the rare: the six months of logs reached only from
+   April to September, and type K ran on the last Friday in November. The branch should have gone to
+   people as a question, not to an appendix as "very likely dead"; the retired engineer knew it at
+   once. Unreached branches are now "not yet seen", each needs an answer to when it lives, and proof
+   of non-use needs 13 months (Section 18.6).
+
+## I.19 Chapter 19. The Developer Platform for Agents
+
+1. Agents that cannot run the tests deliver suppositions. A third of the failed tasks at the
+   retailer were not due to the model but to a missing library, database or access right, so the
+   environment is defined as code, with dependencies installed and tests runnable without external
+   services (Section 19.1).
+2. A model that has seen a secret can write it anywhere, in a test, a comment, a log or a search,
+   and has no notion that the string is different. With a broker, the agent calls an address, the
+   broker checks the run and the action and adds the credential, so no secret worth stealing lies in
+   the environment (Section 19.2).
+3. A connection from the internet is foreign code that reads along in your context and speaks to
+   your agent, and its descriptions flow into the context. One would examine a browser extension
+   with this power, yet a line in a configuration file is enough to add it (Section 19.3).
+4. Foreign content that an agent reads and follows as a task, a secret within its reach, and a way
+   out to send it. An instruction in an issue need only work once in a thousand, and agents read a
+   thousand issues a week, so runs that read foreign content get no secret and no way out, and
+   commissions come only from authorized people (Section 19.4).
+5. The damage was limited by having no permanent secret in the environment, a short-lived token, a
+   network list that blocked the attacker's address, a record rule that raised the alarm and a stop
+   for all runs. It was caused by the team's own fallback to the public register, kept in the image
+   after a day, together with an unpinned package and installation scripts that were still allowed
+   (Section 19.6).
+
+## I.20 Chapter 20. Multi-Agent Development Workflows
+
+1. Do they change the same files? Do they change or use a common contract? Does one have to make a
+   decision that affects the other? The first is easy to check, and the third is the most frequent
+   cause of trouble (Section 20.1).
+2. A fresh context, for example for a review; other rights, for example only reading; a flood of
+   information that should not burden the main context; or a different model, cheaper or stronger.
+   If none applies, one agent with a good instruction is simpler, as seven roles solving 14 of 20
+   tasks at 4.60 euros against one agent with a fresh reviewer solving 15 at 1.30 euros showed
+   (Section 20.2).
+3. Each branch is tested on its own, but two green changes can break each other: one renames a
+   function and the other uses the old name in a new place. A merge queue tests the combination and
+   removes the culprit when it fails (Section 20.3).
+4. Limits narrower than for attended runs: a fixed scope, an upper limit for cost and time, a
+   maximum number of open results, no access to foreign content together with write permission,
+   results only as proposals, a stop and a note instead of continuing when uncertain, and the
+   emergency stop. At night an agent has seven hours to go astray (Section 20.4).
+5. That the shared module fulfilment-events was used by seven services and brought the old library
+   version along. It was in the service catalogue, one query away, but neither the agents, which saw
+   only their own repository, nor the people, who saw 40 green ticks, asked for it. Campaigns now
+   begin with a dependency graph and run in waves, shared modules first, and builds with two major
+   versions of one library are refused (Section 20.6).
+
+## I.21 Chapter 21. Measuring Impact and Economics
+
+1. Because part of the effect is lost or postponed at every transition from task to engineer, team,
+   product and company, as something else becomes the bottleneck. "55% faster for a task in a
+   laboratory" becomes "55% more productive" on a slide, although three levels, several queues and a
+   holiday period lie between the two (Section 21.1).
+2. Speed and stability: delivery figures such as lead time and deployment frequency, and quality
+   figures such as change failure rate, recovery time and rework. DORA found more throughput with
+   greater use of AI and at the same time less stability, exactly the combination one overlooks when
+   looking only at the first half (Section 21.2).
+3. That feeling and measurement can point in opposite directions: in the METR study of 2025,
+   experienced developers were slower with AI and believed they had been faster. Waiting for an
+   agent feels shorter than thinking for oneself, and the clock does not know this difference, so
+   both are asked (Section 21.3).
+4. The time of people in all phases, the platform and pipeline, dropped attempts, rework and
+   incidents, divided by the changes still in place after 90 days. Discussions turn on the price of
+   tokens because it is on an invoice, but the time of people is on no invoice and accounts for four
+   fifths (Section 21.4).
+5. Before the dashboard went live. Signed, it would have disabled evaluations by person, so the
+   table "Agent runs per person and week" and the goal of 50% more use could not have been created;
+   instead runs rose by 210% while merged changes rose by 3%, model costs exceeded plan by 19,000
+   euros, and the figures could not be used for three months (Section 21.6).
+
+## I.22 Chapter 22. Teams, Skills and Careers
+
+1. Agents lower the load from syntax, tools and searching, but raise another part: more code, more
+   changes, more decisions. A team of three can generate a system that used to need twelve and then
+   cannot look after it, so the question stays "Could you repair every part of your area at night?"
+   (Section 22.1).
+2. Judging, specifying, designing, operating and finding causes, and working with agents gain
+   weight, while the foundations remain. Remembering syntax and writing configuration by heart can
+   be given up, but finding causes, reading unknown code, understanding data, taking back a change
+   and basic design must remain, each with two people who can do it (Sections 22.2 and 22.4).
+3. Effort first, then help, then an explanation. One does not become strong by watching a machine
+   lift weights; in one experiment, juniors who had the solution written scored lower than those who
+   worked without help, while those who used help for questions and explanations did well (Section
+   22.3).
+4. How a candidate works, observed rather than described: on a real, slightly modified repository,
+   with an agent (how the task is cut, what is checked, what is believed) and without one
+   (explaining code, looking for an error, sketching a design). Questions about an error of the
+   candidate's own remain the best (Section 22.5).
+5. The engineer on call did not clear the queue because he did not know what it was for, which saved
+   the 10,000 orders. The night would have been shorter if a second person who had not commissioned
+   the module could have explained it, so that someone knew the queue limit of 10,000 named in the
+   seventh paragraph of the documentation; now two people must be able to explain a module before it
+   goes live, and failures are practised (Section 22.6).
+
+## I.23 Chapter 23. Adopting and Evolving the Practice
+
+1. Tests that can be trusted and small tasks. The conditions for each stage are few and published,
+   and the team itself declares that they are met and shows how it knows (Section 23.1).
+2. A pilot asks one question, runs six to eight weeks on real work, records the state before and
+   sets thresholds for continuing, changing or stopping, and publishes its result, including a
+   negative one, on one page. A pilot without the possibility of failure is an introduction with a
+   different name (Section 23.2).
+3. One class of tasks at a time, by evidence: for example, 300 dependency updates in a row without a
+   correction or failure, then three more months of sampling, then automatic merging for that class.
+   The step is documented like an architecture decision, with the condition for reversal (Section
+   23.3).
+4. Published comparisons use tasks that are not yours: the new model may be better in eleven of
+   twelve comparisons, and your legacy code was not among them. Your own tasks, with several runs
+   each and checks of whether it follows your instructions and limits, cost an evening of computing
+   and an hour for two people (Section 23.4).
+5. The model version was not pinned, because the installation script set "latest" for 22 teams; the
+   checkout had later fixed its own setting but nobody thought of the script; and the provider's
+   announcement of a new default version went to a collective address that nobody read. For three
+   weeks, rejected changes rose from 18 to 41%, two teams stepped back to stage one, and the cause
+   was found only by comparing two recorded runs (Section 23.6).
+

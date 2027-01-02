@@ -33,7 +33,7 @@ changing it. Expect the tools to change, and build on what does not.
 An introduction has recognizable stages. This section describes them and the transitions.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers adoption and change management
-across the enterprise in {AIG:8.5}.
+across the enterprise in {AIG:8.5}. Figure 23.1 shows the four stages of adoption, each resting on the foundation the stage before supplies, and that a step back is allowed.
 
 ![Figure 23.1 — Each stage needs a foundation that the previous one supplies](../../assets/diagrams/rendered/ch23-stages.png){#fig-23-1 width="100%"}
 
@@ -135,7 +135,7 @@ Decide on the size of the next step.
 
 ## 23.2 Pilots and Communities {#sec-pilots-communities}
 
-Pilots show whether something works, and communities spread it. This section connects the two.
+Pilots show whether something works, and communities spread it. This section connects the two. Figure 23.2 shows a practice spreading from a pilot through evidence and people who show others, with each next team adapting it.
 
 ![Figure 23.2 — Practices travel through people, and evidence opens the door](../../assets/diagrams/rendered/ch23-pilots.png){#fig-23-2 width="100%"}
 
@@ -234,7 +234,7 @@ Decide what follows from a pilot.
 
 ## 23.3 Policies and Guardrails That Evolve {#sec-evolving-policies}
 
-Rules from the beginning rarely fit the second year. This section lets them grow.
+Rules from the beginning rarely fit the second year. This section lets them grow. Figure 23.3 shows that each rule has a reason, an owner and an expiry, and that evidence loosens it, tightens it or replaces it with a technical check.
 
 ![Figure 23.3 — Rules are loosened and tightened by evidence and never only by mood](../../assets/diagrams/rendered/ch23-policy.png){#fig-23-3 width="100%"}
 
@@ -338,7 +338,7 @@ Decide how a rule develops.
 
 ## 23.4 Managing Tool and Model Change {#sec-tool-model-change}
 
-Models and tools change, whether you want them to or not. This section makes the change routine.
+Models and tools change, whether you want them to or not. This section makes the change routine. Figure 23.4 shows a new model tested against the pinned one on own tasks and rolled out to a few teams first, with the old one kept reachable.
 
 ![Figure 23.4 — A change of model runs like a change of software](../../assets/diagrams/rendered/ch23-model-change.png){#fig-23-4 width="100%"}
 
@@ -444,6 +444,8 @@ certainties.
 
 At system level, the *AI Systems Architecture Handbook* covers emerging directions for AI systems in
 {AIS:23.5}.
+
+Figure 23.5 shows tools changing in months, methods and roles in years, and the three duties that do not change.
 
 ![Figure 23.5 — Tools change quickly, principles slowly, and responsibility not at all](../../assets/diagrams/rendered/ch23-emerging.png){#fig-23-5 width="100%"}
 
@@ -563,6 +565,8 @@ undisturbed. The head of engineering wanted a plan that could be changed without
 | Every team by itself | Freedom | Rejected: 34 times the same errors |
 | Waves with conditions, accompanied by people from the checkout | Learning between the waves | Chosen |
 
+: Adoption plans compared
+
 **Outcome.** The plan had a preparation, three waves and an evaluation, with conditions instead of
 only dates. Six engineers from the checkout accompanied for four weeks at a time.
 
@@ -573,6 +577,10 @@ only dates. Six engineers from the checkout accompanied for four weeks at a time
 | 6–8 | Wave 2: 14 teams; rules in the pipeline | Platform bears the load, community is active |
 | 9–10 | Wave 3: twelve teams, among them the hesitant ones | Each team has a multiplier |
 | 11–12 | Peak season: no changes; evaluation | Decision about the second year |
+
+: Twelve-month adoption plan with the condition for each step
+
+Figure 23.6 shows 22 teams on "latest" when the provider changed the default model, rejections rising from 18% to 41%, and the correction to a pinned version tested daily.
 
 ![Figure 23.6 — Nothing had been pinned, and so the ground moved in month seven](../../assets/diagrams/rendered/ch23-month-seven.png){#fig-23-6 width="100%"}
 
@@ -648,9 +656,11 @@ This is perhaps the shortest summary of this book.
 
 <!-- library:further-reading ch23 -->
 - DORA. *State of AI-assisted Software Development*. Google Cloud, 2025.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - Murphy-Hill, E., Butler, J. and Savelieva, A. "Adoption and Impact of Command-Line AI Coding
-  Agents: A Study of Microsoft's Early 2026 Rollout". arXiv 2607.01418, 2026.
+  Agents: A Study of Microsoft's Early 2026 Rollout of Claude Code and GitHub Copilot CLI". arXiv
+  2607.01418, 2026.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - McCain, M. et al. "Measuring AI Agent Autonomy in Practice". Anthropic, 2026.

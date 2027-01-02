@@ -1,0 +1,255 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Patterns for Components with a Model:
+- name: Port in the language of the domain
+  problem: The supplier's library spreads through the code
+  solution: A separate interface with a few operations, one adapter each
+  section: 5.2.1
+- name: Outcomes as types
+  match: guarantees
+  problem: Callers forget that a model can refuse or be missing
+  solution: Each possible result is a type the compiler asks about
+  section: 5.4.3
+- name: Rules in code
+  problem: A limit depends on obedience
+  solution: The model understands, the code decides
+  section: 5.3.1, 5.3.2
+- name: Path without a model
+  problem: An outage of the supplier stops the business
+  solution: A simple, tested alternative that still helps
+  section: 5.4.4
+- name: Shadow
+  problem: A new version is released on hope
+  solution: It runs beside the old one without effect, and both are compared
+  section: 5.5.4
+- name: Bundle
+  problem: Prompt, model and schema are combined at random
+  solution: One number for everything that determines behaviour
+  section: 6.1.2
+- name: Builder with types
+  problem: Context is glued together from strings
+  solution: A function with types, budget and priorities
+  section: 6.3.1, 6.3.2
+- name: Room for not knowing
+  problem: A schema forces an invented answer
+  solution: An explicit value for "unclear"
+  section: 7.1.3
+- name: Grounding against sources
+  problem: Numbers and names in the output are wrong
+  solution: Code compares them with the real data
+  section: 7.2.4
+- name: Invented value in circulation
+  match: invented value
+  problem: Nobody notices when unknown values are lost
+  solution: A test sends one through the whole chain every day
+  section: '7.6'
+Patterns for Runtime, Quality and Tests:
+- name: Tools by state
+  match: fixed steps where they are known
+  problem: The order of steps is only requested
+  solution: A table in code says what is permitted when
+  section: 8.1.3
+- name: Intention before effect
+  match: intention before the effect
+  problem: A crash leaves an unknown result
+  solution: Store what will be done, then do it
+  section: 8.2.2
+- name: Idempotency key
+  problem: Repetition causes a second effect
+  solution: The receiver recognizes the same action
+  section: 8.4.2
+- name: Limits for the whole process
+  match: budgets limit
+  problem: Loops run without end
+  solution: Steps, time and money, including repetitions
+  section: 8.5.1
+- name: Common deadline
+  problem: Each layer waits for its own time
+  solution: The remaining time is passed on with the call
+  section: 9.3.1
+- name: One place for retries
+  problem: Attempts multiply through the layers
+  solution: A single layer repeats, once
+  section: 9.3.2
+- name: Localized dependence on the model
+  match: localizing what depends
+  problem: Every change of model reaches everything
+  solution: Peculiarities stay in the adapter and the bundle
+  section: 9.4.1
+- name: Case from an error
+  match: from an error to a case
+  problem: The same error returns
+  solution: Each confirmed error becomes a case
+  section: 9.5.4
+- name: Recordings of the adapter
+  match: adapter against recordings
+  problem: Tests need the real supplier
+  solution: Stored real answers, renewed regularly
+  section: 10.2.4
+- name: Repetition with a rule
+  problem: A red gate is repeated until it is green
+  solution: Results of all runs are added up
+  section: 10.5.2
+Patterns for Work with Agents:
+- name: Mode by checking and damage
+  match: cost of checking
+  problem: Delegation follows habit
+  solution: Two questions decide how closely a person steers
+  section: '11.2'
+- name: Stopping points
+  problem: An agent continues although the assumption is wrong
+  solution: The task names situations in which it returns
+  section: 11.3.3
+- name: Fresh start
+  problem: A run goes round in circles
+  solution: Stop, improve the task and begin again
+  section: 11.4.4
+- name: Specification first
+  match: written first
+  problem: The code decides open questions
+  solution: Rules and examples that the business can read
+  section: 12.1.2, 12.3
+- name: List of assumptions
+  match: list of their assumptions
+  problem: Gaps are filled silently
+  solution: The agent hands in what it assumed, and people approve it
+  section: '12.6'
+- name: Short instructions
+  match: what the file is for
+  problem: Long files are ignored
+  solution: What a mistake has proved necessary, and nothing else
+  section: 13.1, 13.5
+- name: Good example nearby
+  match: good examples nearby
+  problem: Agents copy what they find
+  solution: One exemplary implementation, named in the file
+  section: 13.3.3
+- name: Skill on demand
+  match: loading on demand
+  problem: Everything is always in the context
+  solution: Procedures that are loaded for their task
+  section: '13.4'
+- name: Seen to fail
+  match: seeing the test fail
+  problem: A test passes for the wrong reason
+  solution: Each new test is red once before the code exists
+  section: 14.1.3
+- name: Messages that teach
+  problem: Agents wander after a failure
+  solution: What is wrong, why, and how instead
+  section: 14.2.2, 17.2.2
+- name: Hidden cases
+  match: hidden ones
+  problem: The code learns the visible tests
+  solution: Some cases are never shown to the author
+  section: '14.6'
+Patterns for Review and Architecture:
+- name: Classes of risk
+  problem: Attention is spread evenly
+  solution: Green, yellow and red, by effect
+  section: 15.1.4
+- name: Limit for open work
+  match: work in progress
+  problem: Unread changes pile up
+  solution: A maximum of open results per team
+  section: 15.1.3
+- name: Tests before code
+  problem: Weakened checks are overlooked
+  solution: Changed and deleted tests are read first
+  section: 15.2.2
+- name: Explanation as a condition
+  match: condition for merging
+  problem: Nobody understands what was merged
+  solution: Somebody can explain it, without the agent
+  section: 15.5.4
+- name: The agent as an opponent
+  problem: A favourite is confirmed
+  solution: Its task is to find reasons against
+  section: 16.1.4
+- name: Marked origin
+  match: marking the origin
+  problem: Invented numbers become facts
+  solution: Measured, source or assumed beside each number
+  section: 16.2.2
+- name: Executable boundary
+  match: from intention to rule
+  problem: Architecture exists on paper
+  solution: A rule in the pipeline for each important boundary
+  section: 17.2.1
+- name: Exception with an expiry
+  match: exceptions
+  problem: Exceptions become the rule
+  solution: Reason, owner and date, or the build fails
+  section: 17.2.4
+- name: Easy path
+  problem: The wrong way is shorter
+  solution: Templates and commands for common tasks
+  section: 17.5.1
+- name: Net from the old system
+  match: capturing what is
+  problem: The tests repeat the misunderstanding
+  solution: Recorded behaviour as the expectation
+  section: '18.2'
+- name: Slices behind a facade
+  match: a facade in front
+  problem: A single switch carries all the risk
+  solution: One use at a time, with a way back
+  section: 18.4.1, 18.4.2
+Patterns for Platform, Teams and Evolution:
+- name: Disposable environment
+  match: isolation
+  problem: An error on a laptop has no boundary
+  solution: A fresh environment for each run
+  section: '19.1'
+- name: Broker instead of secrets
+  match: brokers instead of secrets
+  problem: Agents can read credentials
+  solution: An intermediary adds them outside the environment
+  section: 19.2.3
+- name: Failing closed
+  match: fails closed
+  problem: Protection disappears during a disturbance
+  solution: Without the register, there are no packages
+  section: '19.6'
+- name: Common part first
+  problem: Parallel agents invent the same thing differently
+  solution: Interfaces and names are merged before the division
+  section: 20.1.3
+- name: Waves along the graph
+  match: in waves
+  problem: Compatible parts do not fit together
+  solution: Shared modules first, then their users
+  section: 20.3.4, 20.6
+- name: Expiry for background agents
+  match: ending removes agents
+  problem: They run although nobody needs them
+  solution: An owner and an end date for each
+  section: 20.4.5
+- name: Figure with a counterpart
+  match: figures with a counterpart
+  problem: A single number is optimized
+  solution: Two figures that restrain each other
+  section: 21.1.4
+- name: Two who can explain
+  match: two people
+  problem: Knowledge leaves with one person
+  solution: At least two people for each module
+  section: 22.1, 22.6
+- name: Exercise without tools
+  match: practising deliberately
+  problem: Skills disappear unnoticed
+  solution: Real cases, regularly, without assistance
+  section: 22.4.3
+- name: Conditions for the next stage
+  problem: A date decides about readiness
+  solution: A team proceeds when it can show something
+  section: 23.1.2
+- name: Pinned versions
+  match: pinning versions
+  problem: Behaviour changes overnight
+  solution: Exact versions and a deliberate change
+  section: 23.4.1
+- name: Own tasks as a yardstick
+  problem: Announcements decide about tools
+  solution: The same private tasks for each candidate
+  section: 23.4.2

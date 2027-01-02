@@ -31,7 +31,7 @@ a red result is written down before the first one appears.
 ## 10.1 The Test Pyramid with Models {#sec-test-pyramid-models}
 
 The familiar portfolio of tests remains. It receives one new layer, and the question is where it
-lies.
+lies. Figure 10.1 shows the layers of tests, most of them without a model, with evaluations as a separate layer and cases from operation feeding back.
 
 ![Figure 10.1 — Most tests need no model, and evaluations form a layer of their own](../../assets/diagrams/rendered/ch10-pyramid.png){#fig-10-1 width="100%"}
 
@@ -139,7 +139,7 @@ Choose the layer for a new test.
 ## 10.2 Testing the Deterministic Parts {#sec-testing-deterministic}
 
 Most of a model-backed component is ordinary software. This section makes this testable without
-calling a model.
+calling a model. Figure 10.2 shows the two places where the model is replaced in tests: fixed answers at the port, and recorded and damaged answers at the adapter.
 
 ![Figure 10.2 — The model is replaced at the port and at the adapter](../../assets/diagrams/rendered/ch10-deterministic.png){#fig-10-2 width="100%"}
 
@@ -255,7 +255,7 @@ An evaluation is a test that knows shades. This section writes it as code. The *
 Architecture Handbook* treats its content and planning.
 
 At system level, the *AI Systems Architecture Handbook* covers metrics, checks by code and models as
-judges in {AIS:14.3}.
+judges in {AIS:14.3}. Figure 10.3 shows one case with its expected and forbidden content running through the real model, and the checks and judge that give a rate per group with a range.
 
 ![Figure 10.3 — One case runs through the component, and several checks judge the result](../../assets/diagrams/rendered/ch10-evaluation.png){#fig-10-3 width="100%"}
 
@@ -305,13 +305,15 @@ cases, separately for correct and wrong answers. Shankar and colleagues show tha
 while people are judging, so the comparison is repeated. The judge does not see which version it
 judges. A change of the judge breaks the comparison with earlier values, and this is noted.
 
-**Market examples (as of December 2026).** Tools for running cases, checks and judges:
+Tools for running cases, checks and judges:
 
 | Kind | Open source | Hosted or commercial |
 | :--- | :--- | :--- |
 | Evaluation frameworks in code | [DeepEval]{product=deepeval}, [Inspect]{product=inspect-ai} (UK AI Security Institute), [OpenAI Evals]{product=openai-evals}, [promptfoo]{product=promptfoo}, [Ragas]{product=ragas} | Hosted editions of some of them |
 | Evaluation and tracing platforms | [Arize Phoenix]{product=arize-phoenix}, [Langfuse]{product=langfuse}, [MLflow]{product=mlflow} | [Braintrust]{product=braintrust}, [LangSmith]{product=langsmith}, [Weights & Biases Weave]{product=weights-biases-weave} |
 | Evaluation services of cloud platforms | — | [Amazon Bedrock Evaluations]{product=amazon-bedrock-evaluations}, the evaluation service of Gemini Enterprise Agent Platform, [Microsoft Foundry evaluations]{product=microsoft-foundry-evaluations} |
+
+: Market examples of tools for cases, checks and judges (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -384,7 +386,7 @@ An evaluation that somebody must remember to run will be forgotten on the wrong 
 puts it into the pipeline.
 
 At system level, the *AI Systems Architecture Handbook* covers graded quality gates and regression
-control for the system in {AIS:14.5}.
+control for the system in {AIS:14.5}. Figure 10.4 shows three rhythms of evaluation, from a selection in minutes on each pull request to all cases plus secret ones before a release.
 
 ![Figure 10.4 — Three rhythms with different depth and cost](../../assets/diagrams/rendered/ch10-ci.png){#fig-10-4 width="100%"}
 
@@ -495,7 +497,7 @@ Decide which part blocks a merge.
 
 ## 10.5 Flakiness, Cost and Test Data {#sec-flakiness-cost-data}
 
-Three everyday problems decide whether evaluations survive the first year. This section treats them.
+Three everyday problems decide whether evaluations survive the first year. This section treats them. Figure 10.5 shows that the cases and frequency of a red result separate a real decline, a case on the edge and a fault of the infrastructure.
 
 ![Figure 10.5 — A red result has three possible causes, and each needs another answer](../../assets/diagrams/rendered/ch10-flaky.png){#fig-10-5 width="100%"}
 
@@ -618,6 +620,8 @@ found by it. The gate was to run at each pull request without slowing down the w
 | 20 selected cases | One minute | Rejected: even a decline of ten points would have been invisible |
 | 120 cases in the pull request, all at night | 6 minutes, 3.70 euros | Chosen |
 
+: Variants compared for an evaluation gate on pull requests
+
 **Outcome.** The 120 cases contain all 44 critical ones and a sample from each group. Critical cases
 block individually. The other groups are compared with the main version. The report shows the
 changed answers. At night, all cases run three times. With 120 cases, a decline of five points is
@@ -634,6 +638,8 @@ jobs:
           evaluate --suite pull-request --compare-with main --report comment
           --only-if-changed "prompts/**" "adapters/**" "context/**" "tools/**"
 ```
+
+Figure 10.6 shows a pull request that was red three times and merged on the fourth run, which sent a wrong deadline to 1,150 customers.
 
 ![Figure 10.6 — Whoever repeats until it is green measures persistence](../../assets/diagrams/rendered/ch10-gate.png){#fig-10-6 width="100%"}
 

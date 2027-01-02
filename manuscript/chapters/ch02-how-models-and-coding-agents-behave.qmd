@@ -34,7 +34,7 @@ Three terms explain most of what surprises engineers. This section introduces th
 mathematics.
 
 At system level, the *AI Systems Architecture Handbook* covers how a language model works and the
-families of models in {AIS:4.1}.
+families of models in {AIS:4.1}. Figure 2.1 shows that the model reads the whole context anew for every token, so whatever is not in the context does not exist for it.
 
 ![Figure 2.1 — Everything the model knows about the task stands in the context](../../assets/diagrams/rendered/ch02-context.png){#fig-2-1 width="100%"}
 
@@ -121,7 +121,7 @@ visible reasoning is a useful clue and not a reliable record of how the answer c
 thinking does not replace missing information. A model that lacks the business rule will reason
 carefully towards a wrong assumption.
 
-**Market examples (as of December 2026).** How some interfaces expose the effort:
+How some interfaces expose the effort:
 
 | Interface | Control | Typical values |
 | :--- | :--- | :--- |
@@ -130,6 +130,8 @@ carefully towards a wrong assumption.
 | [OpenAI API]{product=openai-api} | Reasoning effort | Named levels from minimal to high |
 | Coding agents and editors | A choice of mode or model in the tool | Often a switch per session or per command |
 | Open-weight models run locally | A switch in the chat template or the instructions, depending on the model | On or off, sometimes levels |
+
+: Market examples of settings for reasoning effort (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -172,7 +174,7 @@ Engineers are used to the same input giving the same output. This section shows 
 that is not the case.
 
 At system level, the *AI Systems Architecture Handbook* covers results as a distribution and
-contracts at the edge of the model in {AIS:1.2}.
+contracts at the edge of the model in {AIS:1.2}. Figure 2.2 shows three runs of the same request with different results, and that only the rate, range and kinds of error over several runs support a decision.
 
 ![Figure 2.2 — One run is an anecdote, and several runs show a rate](../../assets/diagrams/rendered/ch02-variation.png){#fig-2-2 width="100%"}
 
@@ -194,6 +196,8 @@ up: a different first command leads to a different path. The table shows what he
 | Context | Differences between users or days | Record the context, fix the order |
 | Provider | Shift from a certain date | Fixed version, daily control cases |
 | Path of an agent | Different solutions for the same task | Clear goal, checks in between |
+
+: Sources of variation in agent results and their remedies
 
 **Why it is needed.** An error report says: "Sometimes the answer is in English." Developers try it
 three times, see German and close the ticket. The cause was a search result in English that appeared
@@ -286,7 +290,7 @@ Decide how many runs a statement needs.
 ## 2.3 Failure Modes of Generated Code {#sec-failure-modes-generated-code}
 
 Generated code fails in its own ways. This section names the most frequent ones, so that reviewers
-know where to look.
+know where to look. Figure 2.3 shows the five typical errors on the left and, below them, the check that finds each one.
 
 ![Figure 2.3 — Five typical errors, and the check that finds each of them](../../assets/diagrams/rendered/ch02-failures.png){#fig-2-3 width="100%"}
 
@@ -400,7 +404,7 @@ Choose the first line of defence for generated code.
 ## 2.4 How Coding Agents Work {#sec-how-coding-agents-work}
 
 An agent is a model in a loop with tools. This section explains the parts, because each of them can
-be improved.
+be improved. Figure 2.4 shows the agent's loop of reading, changing and running, and that the result of each step is the only feedback that steers the next one.
 
 ![Figure 2.4 — An agent is only as good as the feedback it receives](../../assets/diagrams/rendered/ch02-agent-loop.png){#fig-2-4 width="100%"}
 
@@ -490,6 +494,8 @@ estimate.
 | Reach | One module | Several teams |
 | Technology | Widespread | Own framework from 2009 |
 
+: Properties of a task that speak for or against an agent's success
+
 **Why it is needed.** Research on office work calls this a jagged frontier: neighbouring tasks lie
 on different sides of it. Whoever relies on a feeling will delegate the wrong things and write the
 wrong things by hand. A list of one's own results is better than any general advice.
@@ -519,7 +525,7 @@ Decide where to invest in order to improve results of agents.
 
 ## 2.5 Benchmarks and Their Limits {#sec-benchmarks-and-limits}
 
-Every new model comes with a table of scores. This section shows what can be read from it.
+Every new model comes with a table of scores. This section shows what can be read from it. Figure 2.5 shows that a public benchmark only makes the shortlist, and that the decision comes from 30 to 60 own tasks, repeated every quarter.
 
 ![Figure 2.5 — From the public score to your own decision](../../assets/diagrams/rendered/ch02-benchmarks.png){#fig-2-5 width="100%"}
 
@@ -643,6 +649,8 @@ architect proposed an experiment: engineers predict, the agent tries, and realit
 | Central test by the platform team | Little effort for teams | Rejected: nobody learns to judge |
 | Prediction by the teams on their own past tasks | Learning and data at once | Chosen: 60 tasks, twelve per team |
 
+: Ways compared to predict where an agent will fail
+
 **Outcome.** For each task, two engineers noted before the test whether the agent would solve it,
 with a reason. The agent then had three attempts, starting from the state before the original
 change. Success meant that the original tests passed and that an engineer would have accepted the
@@ -654,6 +662,10 @@ change.
 | Prediction correct | 55% | 80% |
 | Too optimistic | 9 tasks | 4 tasks |
 | Too pessimistic | 18 tasks | 2 tasks |
+
+: First predictions and predictions with the checklist
+
+Figure 2.6 shows that the first predictions on 60 tasks were 55% right, that with the checklist the predictions on 30 new tasks were 80% right, and that one green success, with tax rounded per line, had already gone out on 5,900 invoices.
 
 ![Figure 2.6 — From guessing to a checklist, and the success that was none](../../assets/diagrams/rendered/ch02-retailer-prediction.png){#fig-2-6 width="100%"}
 
@@ -733,7 +745,8 @@ then, a judgement on business logic is made with the business, using one printed
   *NeurIPS*, 2024.
 - OpenAI. "Why We No Longer Evaluate SWE-bench Verified". February 2026.
 - OpenAI. "Separating Signal from Noise in Coding Evaluations". July 2026.
-- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025.
+- Kwa, T. et al. "Measuring AI Ability to Complete Long Tasks". METR, 2025. Published as "Measuring
+  AI Ability to Complete Long Software Tasks", *NeurIPS*, 2025.
 - METR. "AI R&D-Relevant Model Capabilities Are Improving Rapidly and Are Getting Harder to
   Measure". 20 November 2026.
 - Churilov, A. "The Range Shrinks, the Threat Remains: Re-evaluating LLM Package Hallucinations on

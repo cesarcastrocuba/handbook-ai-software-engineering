@@ -32,7 +32,7 @@ each line as code: with an owner, a reason and an end.
 ## 13.1 Repository Instructions {#sec-repository-instructions}
 
 Many tools read a file at the beginning of each session, often `AGENTS.md`. This section describes
-what belongs in it.
+what belongs in it. Figure 13.1 shows the four kinds of knowledge about a repository, and that only what is always needed and not obvious goes into AGENTS.md.
 
 ![Figure 13.1 — Only a small part of what is worth knowing belongs in the file that is always read](../../assets/diagrams/rendered/ch13-instructions.png){#fig-13-1 width="100%"}
 
@@ -143,7 +143,7 @@ Decide where a piece of knowledge belongs.
 ## 13.2 Documentation Agents Can Use {#sec-documentation-agents}
 
 Documentation for agents is mostly documentation for people, with fewer pictures of the past. This
-section names the differences.
+section names the differences. Figure 13.2 shows the agent file as a short map to the documents in docs/, and that knowledge in wikis, chats and heads must first be brought into the repository.
 
 ![Figure 13.2 — A map leads from the task to the document that is needed](../../assets/diagrams/rendered/ch13-documentation.png){#fig-13-2 width="100%"}
 
@@ -251,7 +251,7 @@ Decide how knowledge from outside the repository is made available.
 ## 13.3 Codebase Structure and Discoverability {#sec-codebase-structure}
 
 The best context is code that explains itself. This section describes structures in which agents,
-and people, find their way.
+and people, find their way. Figure 13.3 shows the path an agent takes from the words of the task to a clear module, a nearby example and a fast check, and what makes it get lost.
 
 ![Figure 13.3 — Agents find the way through names, types and small neighbourhoods](../../assets/diagrams/rendered/ch13-structure.png){#fig-13-3 width="100%"}
 
@@ -355,12 +355,12 @@ files. A map lists files, classes and signatures and ranks them by how often the
 the model sees the outline before it reads details. What goes in is chosen by the task: a question
 about one module needs that module and its contracts, not the whole repository.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it produces |
 | :--- | :--- | :--- |
 | Repository packers | [Gitingest]{product=gitingest}, [Repomix]{product=repomix} | One text file with the tree, the selected files and their token count, with patterns to leave files out and checks for secrets |
 | Repository maps inside agents | Aider's repository map | A short outline of the most used classes and functions within a fixed budget of tokens, renewed as the work proceeds |
+
+: Market examples of tools that give a repository as context (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -398,7 +398,7 @@ Choose where to begin with improving the structure.
 ## 13.4 Skills, Rules and Reusable Context {#sec-skills-reusable-context}
 
 Some knowledge is needed rarely, but then in detail. For this, there are packages that are loaded
-only on demand.
+only on demand. Figure 13.4 shows that only a skill's name and one sentence are always loaded, and that its full instructions and scripts are loaded when the task matches.
 
 ![Figure 13.4 — A skill is found by its description and loaded only when needed](../../assets/diagrams/rendered/ch13-skills.png){#fig-13-4 width="100%"}
 
@@ -498,6 +498,8 @@ starts them and who decides.
 | MCP server | The model, as a tool | Access to other systems |
 | Plugin | An installation | Distributing the others together, with a version |
 
+: Extensions of an agent harness: who starts them and what they suit
+
 A hook is usually a program and not a request to the model. It starts at each matching event, and it
 can refuse a step before it happens. This suits formatting, recording and early warnings. For "never
 write to this folder", the rights of the environment come first (Section 19.2). In some tools, a
@@ -538,12 +540,12 @@ examine that method as one large extension.
 roles it plays and which events trigger hooks. Choosing one means asking which parts the team
 needs, which harnesses it supports, how updates arrive and who reviews them.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it adds |
 | :--- | :--- | :--- |
 | Workflow layers and configurators | [ECC]{product=everything-claude-code}, [Gentle AI]{product=gentle-ai}, [SuperClaude]{product=superclaude} | A workflow across planning, coding, research and review; ECC adds AgentShield, a scan of the agent's permissions, hooks and tool connections; Gentle AI adds memory across sessions, a flow sized by the risk of the change, review at the end and a list of denied commands |
 | Method and role packs | [Agent OS]{product=agent-os}, [gstack]{product=gstack}, [Superpowers]{product=superpowers} | Agent OS: the codebase's standards written down and injected into specifications; gstack: specialist roles such as product, engineering, design, quality, security and release; Superpowers: a sequence of design, plan, isolated branch, test first and review |
+
+: Market examples of layers over the agent harness (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -590,12 +592,12 @@ it brings no method of its own: it carries the team's content. Choosing one mean
 agents and which kinds of setting it covers, whether the generated files are committed and how the
 pipeline detects a file edited by hand.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What it carries |
 | :--- | :--- | :--- |
 | Configuration synchronizers | [Ruler]{product=ruler}, [Rulesync]{product=rulesync} | Ruler: rules, tool server settings and, as experiments, skills and subagents for about thirty agents; Rulesync: rules, commands, subagents, skills, tool servers, ignore files, permissions and hooks for a longer list of tools |
 | Skill installers | skills (Vercel Labs) | Skills from a repository or a public directory, installed, updated and removed in the folders of many agents |
+
+: Market examples of configuration synchronizers across agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -638,7 +640,7 @@ Choose the form for a recurring procedure.
 
 ## 13.5 Maintaining Context Files {#sec-maintaining-context}
 
-Context ages like code, but silently. This section keeps it alive.
+Context ages like code, but silently. This section keeps it alive. Figure 13.5 shows that an observed mistake becomes one dated line only if a check or script would not serve better, and that the line is deleted when it is no longer needed.
 
 ![Figure 13.5 — Each line needs evidence that it helps, and an end](../../assets/diagrams/rendered/ch13-maintenance.png){#fig-13-5 width="100%"}
 
@@ -760,6 +762,8 @@ in use, each with its own file.
 | No file | 21 of 40 | 1.20 euros |
 | New file with 74 lines | 29 of 40 | 1.05 euros |
 
+: Options for the AGENTS.md file compared on 40 past tasks
+
 **Outcome.** The new file came about by a simple procedure. The team collected 60 mistakes from past
 sessions and asked where each was best prevented. 22 became checks, nine became scripts, and seven
 led to changes to the code. The rest fit on 74 lines. The four tools were given files with one line
@@ -784,6 +788,8 @@ each that refers to the common one.
 ## Read when needed
 - Adding a payment method: docs/how-to/payment-method.md
 ```
+
+Figure 13.6 shows a line that stayed in the file after client v1 was replaced, was followed for five weeks, and put 14 places back on v1.
 
 ![Figure 13.6 — One line was true on the day it was written, and was followed longer than it was true](../../assets/diagrams/rendered/ch13-stale.png){#fig-13-6 width="100%"}
 
@@ -860,7 +866,7 @@ have 74.
 - Chatlatanagulchai, W. et al. "Agent READMEs: An Empirical Study of Context Files for Agentic
   Coding". 2025.
 - Gloaguen, T. et al. "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding
-  Agents?" arXiv, 2026.
+  Agents?" arXiv 2602.11988, 2026.
 - Agentic AI Foundation. *AGENTS.md*, open format. agents.md.
 - Agent Skills. *Specification*. agentskills.io, consulted December 2026.
 - Anthropic. "Effective Context Engineering for AI Agents". 2025.

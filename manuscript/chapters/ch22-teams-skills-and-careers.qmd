@@ -35,7 +35,7 @@ If building becomes cheaper, the reasons for the size of teams change. This sect
 remain.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers the home of each AI capability
-and its skills in {AIG:3.5}.
+and its skills in {AIG:3.5}. Figure 22.1 shows building becoming much faster while understanding and operating hardly do, which limits the size of the area one team can carry.
 
 ![Figure 22.1 — Agents raise what a team can build, not what it can carry](../../assets/diagrams/rendered/ch22-teams.png){#fig-22-1 width="100%"}
 
@@ -146,7 +146,7 @@ Decide on the area of a team whose output has increased.
 If writing loses importance, something else gains it. This section names what counts.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers roles and competencies for AI
-across the enterprise in {AIG:8.1}.
+across the enterprise in {AIG:8.1}. Figure 22.2 shows the foundation of programming, data and systems staying in place while the five skills around the code gain weight.
 
 ![Figure 22.2 — The skills around the code gain weight, and the foundation remains](../../assets/diagrams/rendered/ch22-skills.png){#fig-22-2 width="100%"}
 
@@ -218,7 +218,7 @@ assessing results.
 
 **Purpose.** It decides how much benefit somebody gains from the same tools.
 
-**What it includes.** The practices of Parts II and III. Knowing which task is suitable. Recognizing
+**What it includes.** The practices of Parts III and IV. Knowing which task is suitable. Recognizing
 early when a run goes astray. Trying things out and noting what works. It can be learned within
 weeks, considerably faster than the other four. Details become outdated within months, and the
 principles do not. Therefore, less training on tools and more exchange about examples.
@@ -253,7 +253,7 @@ Decide what is trained first.
 Beginners were taught through simple tasks. Agents now do these. This section finds a new way.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers AI literacy programmes by role
-in {AIG:8.2}.
+in {AIG:8.2}. Figure 22.3 shows the order of learning: an own attempt first, then the agent as tutor, then explaining to a person, then a little more responsibility.
 
 ![Figure 22.3 — Learning needs effort first, then help, then an explanation](../../assets/diagrams/rendered/ch22-juniors.png){#fig-22-3 width="100%"}
 
@@ -366,7 +366,7 @@ Decide on the use of agents while learning.
 Those who can do something can also forget it. This section keeps skills alive.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers task and job redesign and the
-protection of skills in {AIG:8.3}.
+protection of skills in {AIG:8.3}. Figure 22.4 shows the loop in which a reliable agent lets a rare skill fade unnoticed, and the scheduled exercise that keeps it alive.
 
 ![Figure 22.4 — What is only needed rarely must be practised on purpose](../../assets/diagrams/rendered/ch22-skill-loss.png){#fig-22-4 width="100%"}
 
@@ -469,7 +469,7 @@ Decide how a skill is preserved.
 
 ## 22.5 Hiring and Career Paths {#sec-hiring-careers}
 
-Job descriptions, interviews and career levels come from a different time. This section renews them.
+Job descriptions, interviews and career levels come from a different time. This section renews them. Figure 22.5 shows interviews with and without an agent, and levels set by responsibility and judgement, both derived from the work of the next two years.
 
 ![Figure 22.5 — What is tested should be what will be needed](../../assets/diagrams/rendered/ch22-careers.png){#fig-22-5 width="100%"}
 
@@ -587,6 +587,8 @@ and 5% of the working time.
 | Training catalogue with certificates | Easy to organize | Rejected: knowledge about tools, not about our system |
 | Practice in everyday work: learning order, exercises, map, accompanying | Concerns everybody | Chosen |
 
+: Directions compared for growing engineers in the checkout teams
+
 **Outcome.** Four habits were agreed. Everybody has two hours of practice a month. Each module has
 two names of people who can explain it. Beginners write a first version themselves in their own
 learning area. Accompanying counts in the appraisal.
@@ -599,13 +601,17 @@ learning area. Accompanying counts in the appraisal.
 | Time to the cause in exercises, median | 47 minutes | 19 minutes |
 | Beginners who want to stay | 3 of 5 | 5 of 5 |
 
+: Measures of growth before and after two quarters
+
+Figure 22.6 shows a module that nobody had read, an agent that named three wrong causes at night, and the correction of two names and an exercise per module.
+
 ![Figure 22.6 — The module had an owner in the list and nobody who had read it](../../assets/diagrams/rendered/ch22-night-call.png){#fig-22-6 width="100%"}
 
 **Costs and measures.** 5% of the working time was about 1,600 hours in the half-year, corresponding
 to some 130,000 euros. The output of the teams did not fall measurably. The head of engineering
 justified the expenditure with one night, which had been the occasion for the entire programme.
 
-**Failure scenario.** On this night, a Sunday in February, no orders reached the warehouse from 2:15
+**Failure scenario.** On this night, a Sunday in February, no orders reached the stores from 2:15
 am. The engineer on call was good and had five years of experience. The affected module distributed
 orders to the stores. An agent had written it eight months earlier, 2,600 lines, well tested, with a
 clear description. The colleague who had commissioned it was on parental leave. She had approved it
@@ -680,7 +686,7 @@ line. Everybody else had the agent summarize it.
 - Brynjolfsson, E., Chandar, B. and Chen, R. "Canaries in the Coal Mine? Six Facts about the Recent
   Employment Effects of Artificial Intelligence". Stanford Digital Economy Lab, revised 2026.
 - Dell'Acqua, F. et al. "Navigating the Jagged Technological Frontier". Harvard Business School
-  working paper 24-013, 2023.
+  working paper 24-013, 2023; published in *Organization Science*, 37(2), 2026.
 - Osmani, A. *Beyond Vibe Coding*. O'Reilly Media, 2025.
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
   Revolution, 2018.

@@ -34,7 +34,7 @@ explained well enough for an engineer to decide the next case alone.
 Principles guide when no rule fits. This section proposes five and shows how they are used.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers principles and strategic
-guardrails for AI in the enterprise in {AIG:2.5}.
+guardrails for AI in the enterprise in {AIG:2.5}. Figure 4.1 shows that five principles decide new cases, that a repeated case becomes a rule, and that a rule that matters is built into the environment.
 
 ![Figure 4.1 — Few principles decide the cases that no rule foresaw](../../assets/diagrams/rendered/ch04-principles.png){#fig-4-1 width="100%"}
 
@@ -146,7 +146,7 @@ DORA's research names a clear and communicated stance on AI as one of the capabi
 greater benefit. This section shows what makes a stance clear.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers acceptable use, data classes and
-the fast path against shadow AI in {AIG:14.5}.
+the fast path against shadow AI in {AIG:14.5}. Figure 4.2 shows the path from the enterprise policy to daily work through one page of stance, the environment and the repository's own instructions.
 
 ![Figure 4.2 — From the policy of the enterprise to the next keystroke](../../assets/diagrams/rendered/ch04-stance.png){#fig-4-2 width="100%"}
 
@@ -186,6 +186,8 @@ named.
 | Agents in the prepared environment | Agents on own machine: without credentials | Agents with access to production |
 | Generated tests | For business rules: cases by people | Merging without a responsible person |
 | Drafts of documents and decisions | Statements with numbers: with source | Unapproved tools with internal code |
+
+: What the stance allows, allows with a condition and forbids
 
 **Why it is needed.** Policies consist mostly of prohibitions, because these are easy to write. An
 engineer who finds nothing about their case assumes the worst. The uncertainty costs more than some
@@ -268,7 +270,7 @@ Choose how strict the stance is at the beginning.
 complicated.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers mandate and accountability for
-AI at the governing body in {AIG:9.1}.
+AI at the governing body in {AIG:9.1}. Figure 4.3 shows the three questions a person must answer before merging, and that a change without answers goes back smaller or explained.
 
 ![Figure 4.3 — Three questions a person answers before a change is merged](../../assets/diagrams/rendered/ch04-accountability.png){#fig-4-3 width="100%"}
 
@@ -385,7 +387,7 @@ Whoever works with a model sends something away and takes something in. This sec
 directions.
 
 At enterprise level, the *Enterprise AI Governance Handbook* covers liability, consumer, employment
-and sector rules in {AIG:11.4}.
+and sector rules in {AIG:11.4}. Figure 4.4 shows that classes and a filter decide what leaves for an approved tool, and that what comes back is checked for licences, packages and origin.
 
 ![Figure 4.4 — What leaves the building and what comes in](../../assets/diagrams/rendered/ch04-data-flow.png){#fig-4-4 width="100%"}
 
@@ -501,7 +503,7 @@ Choose the protection for highly sensitive repositories.
 ## 4.5 What Not to Delegate {#sec-what-not-to-delegate}
 
 The most interesting part of a stance is the list of things that people keep. This section offers
-criteria for it.
+criteria for it. Figure 4.5 shows the three reasons to keep work with people, judgement, learning and irreversible effect, and that agents may still prepare that work.
 
 ![Figure 4.5 — Three reasons to keep work in human hands](../../assets/diagrams/rendered/ch04-not-delegate.png){#fig-4-5 width="100%"}
 
@@ -623,6 +625,8 @@ the freeze of the peak season, in nine weeks.
 | Central working group writes, teams comment | Coherent | Rejected: the first four-page draft had shown the result |
 | Start from real questions, eight engineers write, all may change | Answers daily cases | Chosen |
 
+: Ways of writing the engineering AI stance compared
+
 **Outcome.** The stance has eight sentences, each with a reason and an example. A table with three
 columns shows what is allowed. An address for questions promises an answer within two working days.
 
@@ -636,6 +640,10 @@ columns shows what is allowed. An address for questions promises an answer withi
 | Rules of the business get tests from people | Marked test folders |
 | Say so if an agent wrote a substantial part | Line in the commit |
 | Payment code is written by people | Check on the folder `payment/` |
+
+: Sentences of the retailer's stance and how each is supported
+
+Figure 4.6 shows how a check on the payment folder missed the refund calculation once it moved to a shared folder, and that the new check looks at the effect.
 
 ![Figure 4.6 — A rule about knowledge became a rule about a folder](../../assets/diagrams/rendered/ch04-retailer-stance.png){#fig-4-6 width="100%"}
 
